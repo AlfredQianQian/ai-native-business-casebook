@@ -1,12 +1,18 @@
-# Billow — Selling Automation to Accountants, Not to Founders
+# Billow — From Close Automation to "Hire your AI accountant"
 
-> **Category:** AI-native professional services · Accounting infrastructure
-> **Status:** Active — **re-verification required before reuse**
-> **case_created:** 2026-08-14
-> **last_verified:** 2026-11-30 (reconstructed from dated research records; source pages not re-crawled)
-> **Research question:** Can automation replace the accounting work without replacing the professional who signs it?
-> **Method:** Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence).
-> **Provenance:** **Reconstructed from the author's dated work log and published note**, not from a standalone final draft. The primary sources were captured at the time and are listed below, but they should be re-checked before this case is used as current evidence.
+## Case Metadata
+
+| Field | Value |
+|---|---|
+| Category | AI-native professional services · Accounting infrastructure |
+| Company Status | Active |
+| Verification Status | Needs Re-verification |
+| Case Created | 2026-08-14 |
+| Case Updated | 2026-11-30 |
+| Sources Last Checked | 2026-11-30 — current public positioning only; August 2026 performance material not re-tested |
+| Research Question | Can automation replace the accounting work without replacing the professional who signs it — and how has the go-to-market answer changed? |
+| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Provenance | Reconstructed from the author's internal research notes and published note, not from a standalone final draft. Non-public material is labelled below. |
 
 ## 1. Company Profile
 
@@ -30,9 +36,9 @@ Billow's reported answer is "zero software for customers to use": rather than se
 | Element | Detail |
 |---|---|
 | Product / service | Automated month-end close, reconciliation, reporting, accruals, budget-versus-actual analysis |
-| Buyer | Accounting firms and finance teams — **not** the end startup founder (contrast with Gradient) |
+| Buyer | At launch: accounting firms and finance teams. Current site addresses both companies directly ("Hire your AI accountant") and accounting firms ("Offload your client accounting") — see Post-Launch Developments |
 | Delivery | Connects to 80+ systems including NetSuite, QuickBooks, Ramp, Bill.com, and Coupa; no client-side system migration |
-| Pricing | Not publicly disclosed at the time of research; do not infer a seat price |
+| Pricing | Not disclosed in the August 2026 research set. Current website shows a Core tier at **$1,500/month** (up to 2 workflows, 1–5 entities), a popular tier for 5–20 entities, and custom pricing above 20 entities — company claim, website as of 2026-11-30 |
 | Compliance posture | SOC 2 Type II, SOC 1, SOX-aligned, HIPAA-configurable; customer data not used for training — company claim |
 
 Published one-pager metrics (company-supplied, unaudited): close in 6m41s; accruals from 5 days to 0.5 days; 1,287 reconciliation lines reduced to 3 exceptions; procurement/payment work from 2–3 hours to zero. These are vendor results from selected demonstrations and are **not** representative benchmarks.
@@ -89,9 +95,26 @@ The competitive question is not "which model is best" but "who owns the client r
 ## 9. Strategic Insights
 
 1. **AI can replace the hands that do the books; it does not replace the signature that certifies them.** The Big Four's moat sits in audit opinion, professional judgement, and client trust — a layer Billow does not attack directly. In practice this is adjacent competition: it takes the calculation layer while leaving the trust layer intact.
-2. **Selling to the professional and selling to the end customer are different businesses.** Billow's customer is the accountant; Gradient's is the founder. The same underlying automation supports two incompatible go-to-market and trust models.
+2. **The professional-versus-end-customer split was a launch-era snapshot, not a permanent boundary.** At launch Billow sold to accountants and Gradient to founders; by late 2026 Billow's homepage also addressed companies directly as an AI accountant service. Both motions can coexist in one company, which makes the comparison more interesting, not less.
 3. **Exception rate, not automation coverage, is the economic variable.** A system that handles 99% of lines but escalates the expensive 1% may capture far less value than the headline suggests.
 4. **Treat founder-authored "industry press" as a company claim.** Source classification is part of the analysis, not a formality.
+5. **Track positioning drift as data.** A launch headline is not a durable business-model description. Recording the delta turns a static case into evidence about how vertical AI companies search for a go-to-market.
+
+## Post-Launch Developments
+
+> **Checked:** 2026-11-30. The August 2026 launch positioning has not stayed still. This section records the delta; it does not rewrite the historical analysis above.
+
+| Area | At case creation (Aug 2026) | Current public positioning (2026-11-30) | Evidence |
+|---|---|---|---|
+| Headline | "Killing Deloitte with AI"; automation layer for accounting firms | **"Hire your AI accountant."** | YC launch page; `thebillow.ai` homepage |
+| Buyer | Accounting firms and finance teams | Both companies directly and accounting firms ("Offload your client accounting") | `thebillow.ai` |
+| Service framing | Month-end close automation | Bookkeeping through December 31 for **$1** (promotion); AI accountants with **CPA oversight** | `thebillow.ai` |
+| Human role | Human reviews exceptions | Named human team and accountants on the site; CPA oversight in the headline | `thebillow.ai` |
+| Systems | 80+ integrations | NetSuite, Dynamics 365, QuickBooks and Xero are named specifically | `thebillow.ai` |
+
+**Research consequence.** The original Gradient–Billow dichotomy — "Gradient sells the service, Billow sells the automation" — was accurate for the launch period but is now too clean. Billow's current go-to-market combines an AI-accountant service narrative with workflow automation sold to firms. The durable comparison is not a binary split but **who owns the client relationship, who signs, and how much of the work is packaged as a service versus exposed as a tool**.
+
+This is evidence of a **GTM positioning evolution**, not proof of a revenue-model change. Pricing and customer mix across the two dates have not been reconciled; the one-dollar offer is a campaign, not a sustainable price point.
 
 ## What Would Change My Assessment?
 
@@ -99,13 +122,14 @@ The competitive question is not "which model is best" but "who owns the client r
 - **A disclosed customer count plus contract value** would allow a real unit-economic assessment; the current structural argument would then become testable.
 - **A move into audit or signed filings** would change the competitive framing from "complementary to the Big Four" to "direct substitution" and materially raise the regulatory and liability risk.
 - **Loss of the advisory Big Four link, or a public partnership with a major firm**, would respectively weaken or strengthen the trust argument.
+- **A disclosed revenue split between direct AI-accountant service and accounting-firm automation** would show whether the positioning shift is real monetisation or a marketing overlay.
 
 ## 10. Evidence Standard + Sources
 
 | Category | Examples in this case |
 |---|---|
-| **Verified facts** | YC S26 cohort and partner; two founders and their prior roles; YC seed funding only; YC launch title "Killing Deloitte with AI"; 80+ integrations as stated in company materials |
-| **Company claims** | 6m41s close; accruals 5 days to 0.5 days; 1,287 lines to 3 exceptions; 2–3 hours to zero for procurement/payment; SOC and data-training posture — all vendor-supplied, unaudited |
+| **Verified facts** | YC S26 cohort and partner; two founders and their prior roles; YC seed funding only; YC launch title "Killing Deloitte with AI"; the fact that the current homepage says "Hire your AI accountant" and advertises a $1 bookkeeping promotion |
+| **Company claims** | 80+ integrations; 6m41s close; accruals 5 days to 0.5 days; 1,287 lines to 3 exceptions; 2–3 hours to zero for procurement/payment; SOC and data-training posture; $1,500/month current pricing and named system coverage — all vendor-supplied, unaudited |
 | **Analytical hypotheses** | Exception rate determines unit economics; AI takes the calculation layer rather than the trust layer; integration breadth becomes a maintenance burden — all inference |
 
 **Source conflicts / caveats (retained):**
@@ -113,14 +137,20 @@ The competitive question is not "which model is best" but "who owns the client r
 - **Forbes article** — a Forbes Councils contributor piece written by CTO Philip Moniaga. Classified as company voice, not independent verification.
 - **No public pricing** — any seat price or ARR attributed to Billow in secondary summaries should be treated as unsupported.
 
-### Sources captured in the original research (2026-08-14)
+### Sources
 
-- YC company directory and launch page — https://www.ycombinator.com/companies/billow (launch: "Killing Deloitte with AI") — accessed 2026-08-14
-- Billow one-pager supplied in the original research set — accessed 2026-08-14
+**Current positioning (checked 2026-11-30)**
+
+- Billow homepage — https://thebillow.ai — accessed 2026-11-30 — "Hire your AI accountant", CPA oversight, accounting-firm segment, $1 promotion, current tier pricing
+
+**Captured in the original research (2026-08-14)**
+
+- YC company directory and launch page — "Killing Deloitte with AI" — captured 2026-08-14; the original directory URL no longer resolves
+- Billow one-pager — **non-public research material supplied in the original research set, not publicly distributed or independently verified** — captured 2026-08-14
 - Forbes Councils contributor article by Philip Moniaga — accessed 2026-08-14 — **company authorship**
 - Founder social account (`joanathanlmc`) — accessed 2026-08-14
 - TechCrunch Disrupt Battlefield 200 listing — accessed 2026-08-14
-- Author's research log — `.workbuddy/memory/2026-08-14.md` — written 2026-08-14
+- Author's internal research notes (not publicly distributed; retained for provenance) — written 2026-08-14
 
 ---
 

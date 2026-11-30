@@ -1,12 +1,18 @@
-# Enjamb Labs — The Connection Layer as the Wedge into Pharma
+# Enjamb Labs — From Pharma Connection Layer to Earned Intelligence
 
-> **Category:** Life-science R&D infrastructure · Vertical AI agents
-> **Status:** Active
-> **case_created:** 2026-10-17
-> **last_verified:** 2026-11-30 (source set captured 2026-10-17; conflicts preserved)
-> **Research question:** Why is a non-migration connection layer, rather than a better model, the entry point into large pharmaceutical companies?
-> **Method:** Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence).
-> **Provenance:** Converted from the author's Chinese case note `EnjambLabs_2026-10-17_final.md` and its GEO/SEO source summary; English version written 2026-11-30.
+## Case Metadata
+
+| Field | Value |
+|---|---|
+| Category | Vertical AI infrastructure · Expert knowledge capture (positioning evolving) |
+| Company Status | Active |
+| Verification Status | Current |
+| Case Created | 2026-10-17 |
+| Case Updated | 2026-11-30 |
+| Sources Last Checked | 2026-11-30 — YC page and current homepage; October 2026 source set retained with conflicts |
+| Research Question | Why did the public wedge shift from a pharma workflow overlay to Earned Intelligence — and what stayed constant? |
+| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Provenance | Converted from the author's original Chinese research notes and source summary; non-public notes are labelled below. |
 
 ## 1. Company Profile
 
@@ -89,10 +95,26 @@ The comparison is between *replacement* and *overlay*. Enjamb bets that in a val
 
 ## 9. Strategic Insights
 
-1. **In a validated industry, the integration is the product.** The model can be copied; the permissioned path into systems customers refuse to replace cannot be copied quickly.
+1. **In a validated industry, the integration was the launch-era product.** The model can be copied; the permissioned path into systems customers refuse to replace cannot be copied quickly. The current "Earned Intelligence" framing puts the expert record itself at the centre — both are attempts to own something a general model cannot copy quickly.
 2. **"Do not make the customer migrate" is a go-to-market weapon, not just a technical choice.** It converts institutional inertia from an obstacle into a moat.
 3. **The template has a boundary.** It travels to industries with old systems, fragmented work, and high switching cost — banking back office, insurance claims, industrial control. It is worth much less where systems are young and data is clean.
 4. **Accuracy claims must be read with their definition attached.** A percentage without a denominator, baseline, or sample is a marketing statement until proven otherwise.
+5. **Watch the buyer, not only the technology.** The shift from pharma teams to AI and robotics labs changes who pays and what "intuition" means, even though the underlying claim — that expert work is trapped inside companies — has not changed.
+
+## Post-Launch Developments
+
+> **Checked:** 2026-11-30. The YC launch post and the current homepage describe different products. Both are preserved rather than merged.
+
+| Area | At launch (Spring 2026 YC) | Current public positioning (2026-11-30) | Evidence |
+|---|---|---|---|
+| Headline | "Enjamb — The AI Workforce for Biopharma" | "Intelligence is earned." / "We build **Earned Intelligence**" | YC launch post; `enjamb.ai` homepage |
+| Core claim | Agents run on top of pharma's existing systems, no migration | Recover expert work buried inside companies; train **custom models** on a company's own history and deploy agents alongside teams | YC company page; `enjamb.ai` |
+| Named customers | J&J, AbbVie, BMS, Merck, Sanofi — 500+ employees in three weeks | **13 AI and robotics labs**; building data, RL environments and evals for models with intuition for the physical world | YC launch vs. current YC page / homepage — company-reported |
+| Product framing | Evidence, trial design, statistical programming, regulatory submission | Data, RL environments, custom models | YC company page |
+
+**Research consequence.** This is not evidence that pharma was abandoned; the current site still traces the founders' origin to clinical and lab data. What changed is the **abstraction level**. The launch story sold a workflow overlay into validated pharma systems; the current story sells the recovery of expert knowledge into foundation models, with AI and robotics labs as the named customer set.
+
+The earlier insight — *in a validated industry, the integration is the product* — still describes the launch period. A broader formulation covering both periods is: **the proprietary record of how experts got good is the asset; the interface to it changes with the buyer.** The 13-lab figure is a company claim, not independently verified.
 
 ## What Would Change My Assessment?
 
@@ -100,13 +122,14 @@ The comparison is between *replacement* and *overlay*. Enjamb bets that in a val
 - **Published pricing or a disclosed contract value** would turn the structural cost argument into a testable unit-economics assessment.
 - **A customer replacing a validated system in order to adopt Enjamb** would undermine the central "overlay beats replacement" thesis.
 - **A second credible source confirming the seed round**, or a larger round, would change the resourcing assessment but not the strategic argument.
+- **Confirmation that the 13 AI and robotics labs are paying customers rather than design partners** would strengthen the new GTM thesis; evidence that pharma work has been dropped would weaken the continuity argument between the two positioning periods.
 
 ## 10. Evidence Standard + Sources
 
 | Category | Examples in this case |
 |---|---|
-| **Verified facts** | YC P26 cohort, two-person team, San Francisco, YC partner; integration targets listed on the website; compliance certifications **as claimed on the website** |
-| **Company claims** | 130+ companies served; 500+ users in three weeks; 10,000+ workflows; 30+ hours saved; 70% faster draft; 48h vs eight months; 98% first-pass Pinnacle 21; ~23× fewer errors; named pharma customers; ~$500k seed (secondary source only) |
+| **Verified facts** | YC P26 cohort, two-person team, San Francisco and YC partner as shown on the checked pages; the fact that the current YC page and homepage publish the "Earned Intelligence" positioning and a 13-lab figure |
+| **Company claims** | Named integrations and their actual functionality; SOC 2 Type II / ISO 27001 / HIPAA status; 130+ companies; 500+ users in three weeks; 10,000+ workflows; 30+ hours saved; 70% faster draft; 48h vs eight months; 98% first-pass Pinnacle 21; ~23× fewer errors; named pharma customers; 13 AI and robotics labs; ~$500k seed (secondary source only) |
 | **Analytical hypotheses** | The connection layer is the moat; overlay beats replacement in validated industries; the template transfers to banking, insurance, and industrial control — all inference |
 
 **Source conflicts (retained, not reconciled):**
@@ -115,15 +138,20 @@ The comparison is between *replacement* and *overlay*. Enjamb bets that in a val
 - **Comparison model for the error-rate claim** — GPT-5.5 in the YC launch post; GPT-4.5 in a secondary article.
 - **Funding** — ~$500k seed, January 2026, YC-led, from one secondary source; not confirmed by the company.
 
-### Sources captured 2026-10-17
+### Sources
 
-- YC company page — https://www.ycombinator.com/companies/enjamb-labs — accessed 2026-10-17
-- YC launch post — https://www.ycombinator.com/launches/QYr-enjamb — accessed 2026-10-17
-- Enjamb website — https://enjamb.ai — accessed 2026-10-17
-- yespress.io founder profile and analysis — accessed 2026-10-17 — secondary, with independent verification pending
+**Current positioning (checked 2026-11-30)**
+
+- YC company page — https://www.ycombinator.com/companies/enjamb-labs — accessed 2026-11-30 — "Earned Intelligence. Data, RL environments and custom models"; 13 AI and robotics labs
+- Enjamb homepage — https://enjamb.ai — accessed 2026-11-30 — "Intelligence is earned"; custom models, agents, 13 labs
+
+**Launch-era source set (captured 2026-10-17)**
+
+- YC launch post — "Enjamb — The AI Workforce for Biopharma" — captured 2026-10-17
+- yespress.io founder profile and analysis — accessed 2026-10-17 — secondary, independent verification pending
 - gpagent.ai / techstartupslist.com directory entries — accessed 2026-10-17 — conflict source for founding year
 - neuronfeed.com funding listing — accessed 2026-10-17 — single source, unconfirmed
-- Original Chinese case note and GEO/SEO source summary — `EnjambLabs_2026-10-17_final.md`, `EnjambLabs_2026-10-17_案例总结_GEO-SEO.md` — written 2026-10-17
+- Author's internal research notes, including the original Chinese research note and source summary (not publicly distributed; retained for provenance) — written 2026-10-17
 
 ---
 

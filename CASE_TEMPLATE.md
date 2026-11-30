@@ -6,13 +6,21 @@ Copy this file to `cases/<company-slug>.md` and replace every bracketed placehol
 
 # [Company] — [one-line characterisation of the business]
 
-> **Category:** [Sector · Business model, e.g. AI-native professional services · Accounting]
-> **Status:** [Active / Acquired / Shut Down / Pivoted / Unknown]
-> **case_created:** [YYYY-MM-DD — when the research was first written]
-> **last_verified:** [YYYY-MM-DD — last date sources were checked]
-> **Research question:** [the single question this case is designed to answer, not a company overview]
-> **Method:** Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence).
-> **Provenance:** [Original research / Reconstructed from dated work records / Converted from Chinese case note — say which]
+## Case Metadata
+
+| Field | Value |
+|---|---|
+| Category | [Sector · Business model, e.g. AI-native professional services · Accounting] |
+| Company Status | [Active / Acquired / Shut Down / Pivoted / Unknown] |
+| Verification Status | [Current / Needs Re-verification / Historical Snapshot] |
+| Case Created | [YYYY-MM-DD — when research first began] |
+| Case Updated | [YYYY-MM-DD — last substantive revision to this file] |
+| Sources Last Checked | [YYYY-MM-DD — last date cited sources were actually re-checked] |
+| Research Question | [the single question this case is designed to answer, not a company overview] |
+| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Provenance | [Original research / Reconstructed from dated work records / Converted from original Chinese research] |
+
+Dates describe different things: a rewrite is not a fact check. If only part of the source set was re-checked, say which part in `Post-Launch Developments`.
 
 ## 1. Company Profile
 
@@ -89,6 +97,16 @@ Copy this file to `cases/<company-slug>.md` and replace every bracketed placehol
 2. [A second judgement that qualifies or constrains the first.]
 3. [Where the analysis stops — what cannot be concluded.]
 
+## Post-Launch Developments
+
+> **Checked:** [YYYY-MM-DD]. Record changes in public positioning after the original research. Do not silently rewrite the historical analysis — preserve the delta so positioning evolution becomes research material.
+
+| Area | At case creation | Current public positioning | Evidence |
+|---|---|---|---|
+| [Product / buyer / channel] | [...] | [...] | [Company page / YC page — accessed date] |
+
+If no material change was identified in the sources checked, say so explicitly rather than leaving this section blank.
+
 ## What Would Change My Assessment?
 
 - [A specific, observable event or data point that would make the central judgement wrong.]
@@ -111,7 +129,8 @@ Copy this file to `cases/<company-slug>.md` and replace every bracketed placehol
 
 - [Company page / filing / interview — URL — accessed YYYY-MM-DD]
 - [Press or trade source — URL — published YYYY-MM-DD]
-- [Original Chinese case note or work record — file name — written YYYY-MM-DD]
+- [Original Chinese research note — retained by the author, not publicly distributed — written YYYY-MM-DD]
+- [Author's internal research notes (not publicly distributed; retained for provenance). Do not present local file paths as reader-accessible evidence.]
 
 ---
 

@@ -1,12 +1,18 @@
 # Evos — Learning the Expert's Judgement Before Earning Autonomy
 
-> **Category:** AI operators · Physical industries
-> **Status:** Active
-> **case_created:** 2026-11-25
-> **last_verified:** 2026-11-25
-> **Research question:** How does an AI system earn operating autonomy from an experienced human, and what does it actually charge for?
-> **Method:** Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence).
-> **Provenance:** Converted from the author's Chinese case note `Evos_2026-11-25_final.md` and cross-check report; English version written 2026-11-30.
+## Case Metadata
+
+| Field | Value |
+|---|---|
+| Category | AI operators · Physical industries |
+| Company Status | Active |
+| Verification Status | Current |
+| Case Created | 2026-11-25 |
+| Case Updated | 2026-11-30 |
+| Sources Last Checked | 2026-11-25 |
+| Research Question | How does an AI system earn operating autonomy from an experienced human, and what does it actually charge for? |
+| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Provenance | Converted from the author's original Chinese research notes and cross-check report; non-public notes are labelled below. |
 
 ## 1. Company Profile
 
@@ -102,6 +108,16 @@ Evos competes on **capturing the exception judgement**, not on replacing the sys
 3. **Autonomy should be described as scoped and earned.** A vendor claim about go-live time and a claim about supervision time are different claims and should never be merged.
 4. **The "replace the veteran" framing is too simple.** The same system that copies judgement can free the expert for higher-value work; which effect dominates is an empirical question, not a slogan.
 
+## Post-Launch Developments
+
+> **Checked:** 2026-11-25. No material positioning change was identified in the sources checked for this case; the company was founded in 2026 and the observed material is early-stage.
+
+| Area | At case creation | Current public positioning | Evidence |
+|---|---|---|---|
+| Product / buyer | Operators for freight, manufacturing, energy and industrial firms; priced by task / role / function | No material change identified | Company site, funding and trade press accessed 2026-11-25 |
+
+Because the source set is early and fast-moving, this "no change identified" statement is bounded by the 2026-11-25 check date. It is not a claim that the positioning will remain stable.
+
 ## What Would Change My Assessment?
 
 - **A published accuracy definition with sample size and error classes** would turn the strongest operating claim into usable evidence.
@@ -114,8 +130,8 @@ Evos competes on **capturing the exception judgement**, not on replacing the sys
 
 | Category | Examples in this case |
 |---|---|
-| **Verified facts** | $9m pre-seed and investor list; ~20 customers (Forbes); 20–200 employee target segment; 300+ integrations as stated; published tier prices; 2026 incorporation and New York base |
-| **Company claims** | ARR above $1m after four weeks; 3,500 decisions and 97% accuracy; $600k invoice value; 77.7% → 97.3% check-call approval; 348 emails / 170 shipments / 80 days; 24-hour go-live; outcome-based pricing |
+| **Verified facts** | $9m pre-seed and investor list; ~20 customers (Forbes); 20–200 employee target segment; the fact that the website publishes tier prices and a "300+ integrations" statement; 2026 incorporation and New York base |
+| **Company claims** | 300+ integrations and their production readiness; ARR above $1m after four weeks; 3,500 decisions and 97% accuracy; $600k invoice value; 77.7% → 97.3% check-call approval; 348 emails / 170 shipments / 80 days; 24-hour go-live; outcome-based pricing |
 | **Analytical hypotheses** | Correction data is the moat; margin sits in the exception-handling gap; the model can weaken expert bargaining power as well as free the expert — all inference |
 
 **Source conflicts / caveats (retained):**
@@ -133,7 +149,7 @@ Evos competes on **capturing the exception judgement**, not on replacing the sys
 - Commercial Carrier Journal — product and operation detail — https://www.ccjdigital.com/technology/artificial-intelligence/article/15838211/evos-autonomous-freight-software-learns-from-your-team
 - Evos funding post — https://getevos.ai/resources/blog/evos-raises-9m — 2026-10
 - Unite.AI — product and boundary analysis — https://www.unite.ai/?p=485866
-- Original Chinese case note and cross-check report — `Evos_2026-11-25_final.md`, `research/Evos/report.md` — written 2026-11-25
+- Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-25
 
 ---
 

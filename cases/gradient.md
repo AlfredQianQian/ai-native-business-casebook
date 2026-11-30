@@ -1,12 +1,18 @@
 # Gradient — AI-Native Accounting with the Human in Front
 
-> **Category:** AI-native professional services · Accounting
-> **Status:** Active
-> **case_created:** 2026-11-25
-> **last_verified:** 2026-11-25
-> **Research question:** Why does an AI-native accounting firm deliberately keep a licensed human in front of the client?
-> **Method:** Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence).
-> **Provenance:** Converted from the author's Chinese case note `Gradient_2026-11-25_final.md` and cross-check report; English version written 2026-11-30.
+## Case Metadata
+
+| Field | Value |
+|---|---|
+| Category | AI-native professional services · Accounting |
+| Company Status | Active |
+| Verification Status | Current |
+| Case Created | 2026-11-25 |
+| Case Updated | 2026-11-30 |
+| Sources Last Checked | 2026-11-25 |
+| Research Question | Why does an AI-native accounting firm deliberately keep a licensed human in front of the client? |
+| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Provenance | Converted from the author's original Chinese research notes and cross-check report; non-public notes are labelled below. |
 
 ## 1. Company Profile
 
@@ -72,7 +78,7 @@ Note on claim drift: Tech Funding News reported "same-day close" and sub-five-mi
 | Player | Model | AI position | Human role |
 |---|---|---|---|
 | **Gradient** | AI-native accounting *service* | Back office | CPA in front, signs |
-| **Billow** (YC S26) | AI *tool/service layer* sold to accounting firms; connects to 80+ systems including NetSuite and QuickBooks | Front office (automated month-end close) | Human supervises exceptions |
+| **Billow** (YC S26) | At launch: automation layer sold to accounting firms; current site also offers an "AI accountant" service directly — **positioning is evolving**, see `billow.md` | Front office (automated month-end close) | Human supervises; CPA oversight claimed |
 | **Bench** | Full-service bookkeeping | — | Shut down December 2024 after $113M raised — the cautionary reference for delivery cost at scale |
 | **Software only** (QuickBooks) | Self-serve tool | No service layer | Founder does the work |
 | **Traditional firm** | Hourly billing | No automation | Human does everything |
@@ -91,9 +97,20 @@ The Billow comparison is analytically useful precisely because the two companies
 ## 9. Strategic Insights
 
 1. **The scarce asset is not the model — it is the licensed human willing to sign.** Gradient turns professional responsibility into the product rather than trying to eliminate it.
-2. **"AI-native service" is not the same as "AI tool."** Billow sells automation to professionals; Gradient sells the finished service to founders. Different customers, different unit economics, different trust models.
+2. **"AI-native service" is not the same as "AI tool" — but the boundary moves.** At launch Billow sold automation to professionals while Gradient sold the finished service to founders. Billow's later direct "AI accountant" messaging shows both motions can coexist; the durable difference is who signs and who owns the client relationship.
 3. **Business-model risk sits in the fixed fee, not in the technology.** The relevant metric is not "how much AI is used" but CPA hours per client per month as complexity rises.
 4. **Do not convert processing volume into revenue.** $40M+ reconciled is not $40M+ earned. That distinction is the line between a case study and marketing copy.
+
+## Post-Launch Developments
+
+> **Checked:** 2026-11-25 for Gradient; the paired case Billow was re-checked on 2026-11-30.
+
+| Area | At case creation | Current public positioning | Evidence |
+|---|---|---|---|
+| Gradient | Fixed monthly full-service accounting, human CPA in front, AI back office | No material change identified in the sources checked | Gradient website, accessed 2026-11-25 |
+| Comparison case (Billow) | Automation sold to accounting firms | "Hire your AI accountant"; direct service plus accounting-firm segment | `billow.md`, updated 2026-11-30 |
+
+The Gradient–Billow comparison in Section 7 is therefore a **launch-era contrast**, not a permanent industry taxonomy. The stable question is who carries the client relationship and the signing responsibility, not whether a company calls itself a tool or a service.
 
 ## What Would Change My Assessment?
 
@@ -121,8 +138,8 @@ The Billow comparison is analytically useful precisely because the two companies
 - Tech Funding News, exclusive funding report and founder interviews — https://techfundingnews.com/exclusive-gradient-raises-4m-ai-native-accounting-firm-us-startups — October 2026
 - PitchBook public company profile (team of 7) — https://pitchbook.com/profiles/company/1168753-78 — accessed 2026-11-25
 - TechCrunch, Bench shutdown — 2024-12-27 — cited via cross-check report
-- Original Chinese case note and cross-check report — `Gradient_2026-11-25_final.md`, `research/Gradient/report.md` — written 2026-11-25
-- Billow social discussion archive — 33 comments on the original Xiaohongshu post (screenshot archive; not an independently verified industry fact)
+- Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-25
+- Billow social discussion archive — 33 comments on the original Xiaohongshu post (author-retained screenshot archive, not publicly distributed; not an independently verified industry fact)
 
 ---
 

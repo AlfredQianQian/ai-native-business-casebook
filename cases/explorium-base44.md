@@ -1,12 +1,18 @@
 # Explorium × Base44 — Same Founder, Two Opposite Outcomes
 
-> **Category:** Enterprise data / AI application generation · Paired case
-> **Status:** Explorium — Shut Down; Base44 — Acquired (operating inside Wix)
-> **case_created:** 2026-11-24
-> **last_verified:** 2026-11-24
-> **Research question:** What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both?
-> **Method:** Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence).
-> **Provenance:** Converted from the author's Chinese case note `ExploriumBase44_2026-11-24_final.md` and the cross-check report built on SEC filings, company pages, and original interviews.
+## Case Metadata
+
+| Field | Value |
+|---|---|
+| Category | Enterprise data / AI application generation · Paired case |
+| Company Status | Explorium — Shut Down; Base44 — Acquired (operating inside Wix) |
+| Verification Status | Historical Snapshot |
+| Case Created | 2026-11-24 |
+| Case Updated | 2026-11-30 |
+| Sources Last Checked | 2026-11-24 |
+| Research Question | What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both? |
+| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Provenance | Converted from the author's original Chinese research notes and a cross-check built on SEC filings, company pages and original interviews; non-public notes are labelled below. |
 
 ## 1. Company Profile
 
@@ -106,6 +112,17 @@ The comparison is not "old company versus new company". It is **input product ve
 4. **Registration counts and single-customer case studies are not traction.** 350,000 registered users says nothing about paid conversion; Melio's 15% funnel improvement is one vendor-published case.
 5. **Do not build a tidy causal story from two outcomes.** The evidence supports structural differences; it does not prove that founder quality or timing was irrelevant.
 
+## Post-Launch Developments
+
+> **Checked:** 2026-11-24. This case is a dated snapshot of two companies at very different points; no source was re-checked after that date.
+
+| Area | At case creation | Current public positioning | Evidence |
+|---|---|---|---|
+| Explorium | Shutdown announced 2026-11-03 | No later operating update identified as of 2026-11-24 | Company farewell letter; Calcalist 2026-11-04 |
+| Base44 | ARR approaching $250m in Wix Q3 2026 | Unchanged as of the last check; next Wix filing may revise the figure | Wix Q3 2026 results filed with the SEC, 2026-11-10 |
+
+The two company statuses are deliberately kept separate. Merging them into one label would hide the fact that this case compares a terminal state with an acquired and still-operating business under different ownership and resources.
+
 ## What Would Change My Assessment?
 
 - **Base44 standalone audited revenue and gross margin** would replace the ARR and non-GAAP proxies and materially strengthen any economic conclusion.
@@ -139,7 +156,7 @@ The comparison is not "old company versus new company". It is **input product ve
 - TechCrunch — Base44 acquisition and team size — https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/ — 2025-06-18
 - Inc. — founder interview on early Base44 operations — https://www.inc.com/ben-sherry/vibe-coding-base44-wix-avishai-abrahami-maor-shlomo/91267959
 - Explorium pricing.md (dated 2026-08-26) and Base44 pricing guide (checked 2026-11-09) — accessed 2026-11-24
-- Original Chinese case note and cross-check report — `ExploriumBase44_2026-11-24_final.md`, `research/ExploriumBase44/report.md` — written 2026-11-24
+- Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-24
 
 ---
 
