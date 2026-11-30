@@ -4,13 +4,17 @@
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
-This is the **research layer** behind [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence), an open-source Agent Skill for evidence-driven business and investment analysis.
+## How This Project Fits into a Broader Research Practice
 
-- **The Skill** answers *how to think* — workflow, evidence standard, output structure.
-- **This Casebook** answers *what to think about* — real companies, real economics, real failure modes.
-- **Xiaohongshu @做战略的Ray** is *how it is communicated* to a broader audience.
+**AI-Native Business Casebook** and [**Business & Investment Intelligence**](https://github.com/AlfredQianQian/Business-Investment-Intelligence) are two complementary research projects within an evidence-driven approach to understanding businesses. They focus on different company populations, development stages, and analytical questions — they are **not** a method and its subordinate database.
 
-The casebook exists because methodology without cases degenerates into a template, and cases without methodology degenerate into marketing copy.
+- **[Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence)** focuses primarily on **established businesses, listed companies, and investment or M&A targets** — including private targets where sufficient financial and operating evidence exists. It examines industry dynamics, competitive positioning, business fundamentals, earnings quality, cash flow, valuation, and investment risk. Its central question is: **How does an established business perform, sustain its competitive position, and create financial value?**
+- **AI-Native Business Casebook** focuses on **emerging AI-native ventures, one-person companies (OPCs), and small-team business experiments** — from concept validation to early commercialisation. It examines AI-native operating models, human–AI division of labor, value creation and capture, monetisation, unit economics, and scalability. Its central question is: **How does a new AI-native business model work, and can it become economically sustainable and scalable?**
+- **Shared research principles.** Both projects follow an evidence-first discipline: verified facts, company-reported claims, analytical hypotheses, and evidence gaps are explicitly distinguished; every material conclusion is traceable to its sources and reasoning. The evidence requirements are adapted to each information environment — filings and data rooms for established businesses, published product/pricing evidence and founder disclosures for early-stage ventures.
+
+The two projects are **complementary, not hierarchical**. The Casebook studies emerging business models and organisational forms; BII examines business performance and financial value where a more mature operating record exists. Insights from either may inform the other, but neither is a module of the other. **Xiaohongshu @做战略的Ray** is the communication channel through which selected findings are shared with a broader Chinese-speaking audience.
+
+The Casebook exists to study what conventional business analysis may overlook: new organisational forms, changing human–AI boundaries, emerging value-capture mechanisms, and the economic conditions under which AI-native businesses can succeed or fail. Method and cases still discipline each other — without cases, a method degenerates into a template; without method, cases degenerate into marketing copy.
 
 ## Evidence standard
 
