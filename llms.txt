@@ -12,6 +12,8 @@
 
 > License: CC BY-NC 4.0. Attribution required; commercial use reserved. See LICENSE.
 
+> Human-readable site: https://alfredqianqian.github.io/ai-native-business-casebook/ — the same 24 cases as rendered pages, regenerated from this repository by scripts/build_pages.py.
+
 ## Start here
 
 - [README](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/README.md): research purpose, evidence standard, case structure, scope boundaries.
