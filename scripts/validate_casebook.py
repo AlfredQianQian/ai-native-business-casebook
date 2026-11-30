@@ -13,10 +13,13 @@ Checks:
   - each case has Quick Reference, Evidence Register and numbered Sources
   - Claim IDs are unique; register -> source and source -> claim mappings resolve
   - DATASET.dataset_version matches CITATION.cff version
+  - date fields are complete YYYY-MM-DD values and agree across DATASET.json,
+    Case Metadata, Quick Reference and INDEX.md
 
 No third-party dependencies. Run from anywhere: python scripts/validate_casebook.py
 """
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -216,6 +219,36 @@ def check_dates(data, cases):
             if match.group(1) != str(case.get(field)):
                 err(f"{cid}: {field} differs between DATASET.json ({case.get(field)}) "
                     f"and case file ({match.group(1)})")
+
+        # Quick Reference carries a compact copy of the source-check date.
+        qr = text.split("## Quick Reference")[1].split("\n## ")[0] \
+            if "## Quick Reference" in text else ""
+        qr_match = re.search(r"\*\*Last Source Check:\*\*\s*(\d{4}-\d{2}-\d{2})", qr)
+        if qr_match and "sources_last_checked" in case:
+            if qr_match.group(1) != str(case["sources_last_checked"]):
+                err(f"{cid}: sources_last_checked differs between DATASET.json "
+                    f"({case['sources_last_checked']}) and Quick Reference ({qr_match.group(1)})")
+
+    # INDEX.md groups metadata under headings rather than case IDs. Find each
+    # case by its canonical case-file link and read the date inside that block.
+    index_path = ROOT / "INDEX.md"
+    if index_path.exists():
+        index_text = index_path.read_text(encoding="utf-8")
+        for case in cases:
+            cid = case.get("id", "?")
+            filename = os.path.basename(case.get("file", ""))
+            if not filename:
+                continue
+            blocks = re.split(r"(?m)^### ", index_text)
+            for block in blocks[1:]:
+                if f"cases/{filename}" not in block:
+                    continue
+                match = re.search(r"Sources Last Checked:\s*(\d{4}-\d{2}-\d{2})", block)
+                if match and "sources_last_checked" in case:
+                    if match.group(1) != str(case["sources_last_checked"]):
+                        err(f"{cid}: sources_last_checked differs between DATASET.json "
+                            f"({case['sources_last_checked']}) and INDEX.md ({match.group(1)})")
+                break
 
 
 def check_links(markdown_file):

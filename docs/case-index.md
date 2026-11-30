@@ -207,7 +207,7 @@ This case contains **two separate company entities** with different outcomes. In
 - Deliverable: `software`
 - Core Question: What does it mean to sell the layer between coding agents and business systems?
 - Evidence Level: Mixed — YC Spring 2025 and funding structure noted; source attribution is weaker than later cases
-- Sources Last Checked: 2026-11-30
+- Sources Last Checked: 2026-08-06
 - Keywords: AI agent, control layer, API, YC, usage pricing
 - Case: [`cases/naive.md`](cases/naive.md)
 

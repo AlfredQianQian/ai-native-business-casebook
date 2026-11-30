@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v1.2.0 — expanded and reconciled.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v1.2.1 — consistency patch.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 

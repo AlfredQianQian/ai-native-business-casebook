@@ -5,7 +5,7 @@ description: "Evidence-led research on AI-native startups, one-person companies,
 
 # AI-Native Business Casebook
 
-> **Status: v1.2.0.** Twenty-four researched cases, twenty-five company entities, a seven-dimension controlled taxonomy, claim-level evidence registers, and automated structural validation.
+> **Status: v1.2.1.** Twenty-four researched cases, twenty-five company entities, a seven-dimension controlled taxonomy, claim-level evidence registers, and automated structural validation.
 
 An evidence-led research collection on emerging AI-native ventures, one-person companies (OPCs), and small-team business models, from concept validation and early commercialisation through scaling, repositioning, acquisition, and failure.
 
@@ -72,7 +72,7 @@ The three statement classes and the separate evidence-gap register are defined c
 
 ## Citation
 
-Cite the casebook as a whole at v1.2.0. Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
+Cite the casebook as a whole at v1.2.1. Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
 
 ---
 

@@ -29,7 +29,7 @@ description: "What does it mean to sell the control layer between coding agents 
 - **Economic Value Capture Mechanism:** `application-delivery` — model capability is delivered as an API that registers, funds and operates a company (see TAXONOMY §7)
 - **Key Finding:** The company sits between coding agents and real business systems, and charges for the work of setting up and running a company while cutting the customer's inference bill.
 - **Evidence Limitation:** No source URLs survive in the author's note. Funding, developer count and revenue growth are company statements relayed through summaries. An earlier "2.8 yi" figure was rejected as a conversion error.
-- **Last Source Check:** 2026-11-30
+- **Last Source Check:** 2026-08-06
 - **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/naive.md
 
 ## 1. Company Profile

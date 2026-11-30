@@ -11,6 +11,7 @@ description: "Immutable release tags and citation guidance."
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v1.2.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.2.1 | Consistency patch — Naive source-check date unified across four files; validator checks Quick Reference and INDEX |
 | v1.2.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.2.0 | Reconciled metadata and three more cases; 24 cases total; date consistency validator |
 | v1.1.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.1.0 | Expanded case collection — twelve additional cases from earlier published research; 21 cases total |
 | v1.0.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.0.0 | Stable research release — nine cases, ten value-capture values, positioning as an independent parallel research project |
@@ -30,7 +31,7 @@ There are two citation targets, and they intentionally use different tags:
 - **Cases added in v1.0.0** (`bindwell.md`, `light-anchor.md`) — cite `v1.0.0`.
 - **Cases added in v1.1.0** (twelve cases, including `unbabel.md`, `eidonai.md`, `fish-audio.md`, `copperlane.md`, `corgi.md`, `doola.md`, `june.md`, `arena.md`, `bizmark.md`, `chatbase.md`, `higgsfield.md`, `polsia.md`) — cite `v1.1.0`.
 - **Cases added in v1.2.0** (`mianbi-pineapi.md`, `fathom-ai.md`, `naive.md`) — cite `v1.2.0`.
-- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.2.0`, the current default citation (`CITATION.cff` `preferred-citation`). Earlier tags do not carry the 24-case dataset or the reconciled date fields.
+- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.2.1`, the current default citation (`CITATION.cff` `preferred-citation`). Earlier tags do not carry the fully reconciled date fields or the extended date validator.
 
 Each case's `pinned_url` in `DATASET.json` points to the tag in which it first appeared.
 
