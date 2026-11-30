@@ -114,6 +114,7 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 | [`CASE_TEMPLATE.md`](CASE_TEMPLATE.md) | Standard case structure for new additions |
 | [`VERSIONING.md`](VERSIONING.md) | Immutable tag URLs and citation format for reproducible references |
 | [`scripts/validate_casebook.py`](scripts/validate_casebook.py) | Offline structural checks: JSON, taxonomy vocabulary, seven-dimension completeness, primary/secondary shape, entity classification consistency, links, claim IDs and evidence/source mapping |
+| [`scripts/build_pages.py`](scripts/build_pages.py) | Regenerates the GitHub Pages site under `docs/` from this repository's root files and `cases/`. `docs/` is generated output; edit the sources, not the copies. |
 | [`.github/workflows/validate.yml`](.github/workflows/validate.yml) | Runs the validator on pushes to `main` and on pull requests |
 
 ## How to use this repository
