@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: AI-Native Business Casebook
+message: >-
+  If you reference this casebook or an individual case, please cite it using
+  the metadata below and include the specific case file and its last_verified
+  date.
+authors:
+  - given-names: Alfred
+    family-names: QIAN QIAN
+version: 0.1.0
+date-released: 2026-11-30
+license: CC-BY-NC-4.0
+repository-code: https://github.com/AlfredQianQian/ai-native-business-casebook
+url: https://github.com/AlfredQianQian/ai-native-business-casebook
+abstract: >-
+  An evidence-led research collection on AI-native startups, AI-enabled
+  professional services, and small-team business models. Each case separates
+  verified facts, company claims, and analytical hypotheses, and includes a
+  falsifiability check stating what would change the assessment. The casebook
+  is the research layer behind the Business & Investment Intelligence Agent
+  Skill.
+keywords:
+  - AI-native business
+  - business case study
+  - agentic operations
+  - professional services
+  - unit economics
+  - evidence standard
+  - small teams
+  - AI startups

@@ -1,0 +1,146 @@
+# Explorium × Base44 — Same Founder, Two Opposite Outcomes
+
+> **Category:** Enterprise data / AI application generation · Paired case
+> **Status:** Explorium — Shut Down; Base44 — Acquired (operating inside Wix)
+> **case_created:** 2026-11-24
+> **last_verified:** 2026-11-24
+> **Research question:** What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both?
+> **Method:** Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence).
+> **Provenance:** Converted from the author's Chinese case note `ExploriumBase44_2026-11-24_final.md` and the cross-check report built on SEC filings, company pages, and original interviews.
+
+## 1. Company Profile
+
+| Item | Detail | Status |
+|---|---|---|
+| Explorium | Founded 2017 by Omer Har, Or Tamir, Maor Shlomo; external-data platform for enterprise prediction models | Verified (company and press) |
+| Explorium funding | Seed $3.6m, Series A $15.5m, Series B $31m, Series C $75m; media summary **more than $127m cumulative** | Verified as reported |
+| Explorium status | Farewell letter dated **2026-11-03**; Calcalist reported 2026-11-04 | Verified (company + press) |
+| Headcount at closure | **Not disclosed.** The "130 people" figure belongs to the 2021 Series C and must not be used for closure | Explicitly unknown |
+| Base44 | Launched February 2025 by Maor Shlomo; natural-language generation of applications including database, auth, and deployment | Verified (company + press) |
+| Acquisition | Wix announced acquisition **2025-06-18**; approximately **$80m initial consideration**, plus performance-linked payments through 2029 | Verified (Wix / SEC) |
+| Team at acquisition | Founder plus **8 employees**; bootstrapped before acquisition | Verified (Wix confirmed to TechCrunch) |
+| Base44 ARR | **Approaching $250m** as reported in Wix Q3 2026 results filed 2026-11-10 | Verified (SEC) |
+
+## 2. Problem & Market
+
+**Explorium's job:** an internal system only knows what it has recorded. It cannot say whether a prospect company recently expanded, a contact changed role, or a market shifted. Explorium matched external business data to internal records so data scientists and analysts could test which fields improved lead scoring, default risk, fraud detection, or demand prediction. The customer bought reduced manual sourcing plus better prioritisation — not a pile of web pages.
+
+**Base44's job:** small businesses, internal teams, freelancers, and agencies need working software but lack a full development team. Base44 packages pages, business logic, database, login, permissions, hosting, and publishing into one subscription. The customer bought the removal of procurement and scheduling friction, not a model demo.
+
+The two products differ in a decisive way: Explorium's output had to be absorbed into somebody else's workflow to create value; Base44 delivered the running application itself.
+
+## 3. Business Model
+
+| Element | Explorium | Base44 |
+|---|---|---|
+| Buyer | Data science, risk, sales, and marketing teams; later AI application developers | Individuals, small businesses, internal teams, agencies, enterprises |
+| Product | External Data Platform → AgentSource / Vibe Prospecting (Fetch, Match, Enrich, Event) | Natural-language app generation and hosting |
+| Billing | Early enterprise contracts (undisclosed); later one-off credit packs | Subscription tiers plus message and integration credits |
+| Published price (as of date) | Lite $29.99/500 credits; Starter $99.99/2,500; Growth $749.99/25,000; Scale $7,499.99/500,000 — pricing.md updated **2026-08-26**; credits expire after 12 months | Free; Starter $20/mo; Builder $50; Pro $100; Elite from $200 — verified **2026-11-09**; annual equivalent $16/$40/$80/$160 |
+| Usage cost | Data sourcing and matching cost per query | Model inference cost rises with creation and live traffic — visible in the margin trend |
+| Named users | BlueVine, GlassesUSA, Melio, PepsiCo; Outreach embedded AgentSource | Not separately disclosed in the filings reviewed |
+
+Note on pricing drift: a September 2026 snapshot showed a different Explorium pack structure (Starter $149.99/5,000 credits; Growth $749.99/30,000). The case uses the dated August version and records the conflict rather than blending them.
+
+## 4. AI Architecture (Division of Labor)
+
+| Layer | Explorium | Base44 |
+|---|---|---|
+| **Core capability** | Match and enrich external records; provide business events as context | Generate and run applications from a description |
+| **Interface** | API, MCP, sales tools (Salesforce, HubSpot, ChatGPT, Claude Code, n8n, Clay), plus Vibe Prospecting | Natural-language prompt, then a running app |
+| **Human role** | Sales and data teams still decide whom to contact and run the conversation | Customer defines the need and operates the resulting tool |
+| **Where value lands** | Inside another company's workflow | In the delivered application |
+
+Explorium kept data as an input to someone else's decision. Base44 made the generated artefact the product. That distinction matters more than either company's model choice.
+
+## 5. Human Capital
+
+- Base44 at acquisition was the founder plus eight employees, with the founder personally handling sales, development, and support in the early period. Inc. records him getting up every two to three hours to check the system — **small headcount came with very high founder intensity**, which is routinely omitted from "one-person company" narratives.
+- Explorium's headcount at closure is unknown. Comparing the two on people is not supportable.
+- Maor Shlomo left Explorium as CEO in July 2023, served in reserve duty, then started Base44. The gap matters to the timeline but does not by itself explain either outcome.
+
+## 6. Unit Economics
+
+> **Arr, gross margin, and ARR are three different things. This case is unusually well documented precisely because Wix's SEC filings separate them.**
+
+- **Base44 non-GAAP gross margin moved from near zero in Q1 2026 to 58% in Q3 2026.** Wix's management attributed the improvement mainly to its in-house Base 1 model reducing inference cost. This is a management explanation in a filing, not an independently validated causal proof. **Non-GAAP gross margin is not net margin and not profit.**
+- **Base44 ARR approaching $250m is an annualised subscription run rate**, not audited revenue booked in the period.
+- Renewal evidence is more informative than the headline: the earliest Wix-era cohort renewed above expectations at month 12, later cohorts improved, and annual subscriptions exceeded 20% of new customers in September 2026 versus about 5% a year earlier. No specific retention percentage is disclosed.
+- **$250m ARR is not "eight people did it."** Post-acquisition, Base44 had Wix's channels, marketing budget, and model support.
+- **Pre-acquisition bootstrapping is not "zero funding to $250m ARR."** The zero-funding statement applies only to the period before June 2025.
+- **Explorium's revenue, cost, debt, and closure headcount were never disclosed.** Its founder said the business was still growing but not enough to sustain operations. No causal claim such as "killed by free model data" is supportable.
+- Inc. reported nearly $1.5m of subscription revenue in Base44's first month; the founder cited $189k profit in May 2025. One month of self-reported profit is not an annual earnings figure.
+
+**Verification needed for a fuller conclusion:** Base44 standalone audited revenue and cost; customer cohort retention; Explorium's final revenue and burn; contract values on both sides.
+
+## 7. Competitive Landscape
+
+| Player | Model | Value captured | Constraint |
+|---|---|---|---|
+| **Explorium** | External data + matching sold into existing workflows | An input to a customer decision | Must prove lift inside someone else's process |
+| **Base44** | Generated and hosted applications | The delivered artefact | Inference cost scales with real usage |
+| **Traditional data vendors** | Raw data licences | Data access | Customer must clean and integrate |
+| **Vertical AI app builders** | Template-driven generation | Fast prototypes | Weaker production depth and governance |
+| **In-house development** | Custom software | Full control | Slow, expensive, needs a team |
+
+The comparison is not "old company versus new company". It is **input product versus output product**.
+
+## 8. Risks
+
+| Risk | Basis | Level |
+|---|---|---|
+| Metric misreading | ARR, non-GAAP gross margin, registrations, and transaction volume are routinely converted into revenue or profit in secondary coverage | High (disclosure discipline) |
+| Attribution error | Group-level Wix figures applied to Base44 | High (disclosure discipline) |
+| Dependency on parent resources | Current ARR reflects Wix channels and marketing spend; standalone economics are not observable | Medium-High (verified structure) |
+| Inference cost sensitivity | The margin swing shows how exposed usage-priced AI products are to model cost | Medium (verified from filings) |
+| Unverifiable Explorium causal story | Public material supports growth-with-insufficient-sustainability, not a specific competitive cause | Disclosure gap |
+| Founder concentration | Early Base44 operations depended heavily on one person | Medium (verified from interview) |
+
+**Group figures explicitly excluded from the Base44 assessment:** Wix's Q3 2026 GAAP net loss of $13.7m and the cut in group FY free-cash-flow margin guidance to roughly 16% (attributed to faster Base44 sales and marketing spend). Both belong to Wix as a group.
+
+## 9. Strategic Insights
+
+1. **The useful comparison is not team size or funding — it is whether the product delivers the outcome or an input to it.** Explorium sold data that had to create lift inside someone else's workflow; Base44 sold the running application.
+2. **Usage-priced AI products live and die on inference cost per unit of delivered value.** The move from near-zero to 58% non-GAAP gross margin is the clearest publicly documented example of that mechanism available here.
+3. **ARR is a financing and reporting metric, not proof of a standalone business.** Base44's current number includes parent-company distribution; Explorium's absence of disclosure makes its true economics unknowable from outside.
+4. **Registration counts and single-customer case studies are not traction.** 350,000 registered users says nothing about paid conversion; Melio's 15% funnel improvement is one vendor-published case.
+5. **Do not build a tidy causal story from two outcomes.** The evidence supports structural differences; it does not prove that founder quality or timing was irrelevant.
+
+## What Would Change My Assessment?
+
+- **Base44 standalone audited revenue and gross margin** would replace the ARR and non-GAAP proxies and materially strengthen any economic conclusion.
+- **Disclosed Explorium final revenue and burn** would convert "growth was insufficient" from a founder statement into an analysable failure mode.
+- **Evidence that Base44's ARR growth continued after Wix marketing spend normalised** would strengthen the case for product-led demand; a reversal would strengthen the parent-resource explanation.
+- **A confirmed paid-conversion rate for Explorium's 350,000 registrations** would change the assessment of whether its late pivot had viable economics.
+
+## 10. Evidence Standard + Sources
+
+| Category | Examples in this case |
+|---|---|
+| **Verified facts** | Explorium closure letter dated 2026-11-03; >$127m cumulative funding (press summary); Wix acquisition announced 2025-06-18 at ~$80m initial consideration; team at acquisition = founder + 8; Base44 ARR near $250m and non-GAAP gross margin 58% in Wix Q3 2026 (SEC) |
+| **Company claims** | 350,000+ registered users; 15% funnel lift in the Melio case; $189k profit in May 2025; nearly $1.5m first-month subscription revenue; Wix management's attribution of margin improvement to Base 1 |
+| **Analytical hypotheses** | Output product beats input product in this comparison; usage-priced AI products are structurally exposed to inference cost; the two outcomes cannot be reduced to founder quality — all inference |
+
+**Source conflicts and exclusions (retained):**
+
+- **Cumulative funding** — >$127m in Calcalist; ~$125.1m in one database. Case uses the press summary and labels it as such.
+- **Explorium pricing** — August 2026 and September 2026 packs differ; both are recorded, August is used.
+- **Founding / exit timing** — Explorium CEO departure July 2023 per original interviews; secondary reports saying December 2024 are not used.
+- **Retention bonus** — the $25m retention award is **included in** the ~$80m initial consideration and is not added to it.
+- **Excluded claims** — "nine people built $250m ARR", "zero funding to $250m ARR", "net margin 0 → 58%", "$105m acquisition price", "killed by free model data". Each is unsupported by the cited evidence.
+
+### Sources
+
+- Explorium farewell letter — https://www.explorium.ai/?p=21615 — 2026-11-03
+- Explorium AgentSource discontinuation notice — https://www.explorium.ai/blog/news-and-updates/important-notice-agentsource-will-be-discontinued-on-december-2-2026/ — 2026-11
+- Calcalist / CTech — "Explorium shuts down after raising more than $127 million" — 2026-11-04
+- Wix Q3 2026 results filed with the SEC — https://www.sec.gov/Archives/edgar/data/1576789/000162828026072477/thirdquarter2026results.htm — 2026-11-10
+- Wix acquisition announcement — Wix Press Room / GlobeNewswire — 2025-06-18
+- TechCrunch — Base44 acquisition and team size — https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/ — 2025-06-18
+- Inc. — founder interview on early Base44 operations — https://www.inc.com/ben-sherry/vibe-coding-base44-wix-avishai-abrahami-maor-shlomo/91267959
+- Explorium pricing.md (dated 2026-08-26) and Base44 pricing guide (checked 2026-11-09) — accessed 2026-11-24
+- Original Chinese case note and cross-check report — `ExploriumBase44_2026-11-24_final.md`, `research/ExploriumBase44/report.md` — written 2026-11-24
+
+---
+
+*Prepared by Alfred QIAN QIAN — [LinkedIn](https://www.linkedin.com/in/qqian/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](../LICENSE).*
