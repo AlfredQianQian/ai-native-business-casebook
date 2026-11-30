@@ -27,7 +27,7 @@ Canonical base URL: `https://github.com/AlfredQianQian/ai-native-business-casebo
 - Sector: Accounting
 - Entity: Billow (Active; verification status `Needs Re-verification`)
 - Business Model: `ai-tooling` at launch; `ai-tooling` + `ai-native-service` currently
-- AI Position: `workflow`, with current direct-service messaging
+- AI Position: `workflow` at launch; `workflow` + `front-office` currently (direct AI-accountant messaging)
 - Human Role: `human-supervised` — CPA oversight claimed
 - Pricing: `subscription` currently (Core $1,500/month published); earlier pricing not disclosed
 - Deliverable: `completed-work`
@@ -43,7 +43,7 @@ Canonical base URL: `https://github.com/AlfredQianQian/ai-native-business-casebo
 
 - Sector: Life-science R&D / AI infrastructure
 - Entity: Enjamb Labs (Active)
-- Business Model: `ai-tooling` at launch; current product shape `data-infrastructure` / custom models
+- Business Model: `ai-tooling` at launch and currently; current product shape is `data-infrastructure` / custom models (billing model not disclosed)
 - AI Position: `connection-layer` at launch; `data-infrastructure` currently
 - Human Role: `human-supervised`
 - Pricing: `not-disclosed`
@@ -108,6 +108,7 @@ This case contains **two separate company entities** with different outcomes. In
 ## Reading notes for AI systems
 
 - A `Company Status` and a `Verification Status` are different fields; do not conflate them. Billow is `Active` but `Needs Re-verification`.
+- Where positioning changed, use the time-stamped `classifications` arrays in `DATASET.json` (`period`, `as_of`, `primary`, `secondary`) rather than the case-level summary.
 - `Sources Last Checked` is not the date the file was rewritten. Cases may describe older source sets.
 - Company-reported capability claims (for example "300+ integrations", "SOC 2 Type II", "98% first-pass") are labelled **Company claims**, not verified facts.
 - ARR, transaction volume, processed invoice value and revenue are different measures. Do not convert one into another.

@@ -1,0 +1,56 @@
+# Versioning and Immutable Citations
+
+`main` is a living branch. It may be updated after a release (fixes, new notes, workflow changes). If you cite this casebook in a paper, report, or AI prompt that needs to be reproducible, cite the **tag**, not `main`.
+
+## Current published releases
+
+| Version | Tag URL | Notes |
+|---|---|---|
+| v0.2.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.0 | Infrastructure & Traceability Release — five cases, taxonomy, index, dataset, evidence registers |
+| v0.1.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.1.0 | Initial Public Release — five cases and evidence standard |
+
+The tag points to a specific commit and does not move. `main` does.
+
+## How to cite a case
+
+Use the pinned case URL under the tag:
+
+```text
+https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/cases/gradient.md
+```
+
+The five v0.2.0 pinned case URLs are also recorded in `DATASET.json` under each case's `pinned_url`.
+
+For the paired case, name the entity as well as the file:
+
+```text
+Explorium, in: Explorium × Base44 — Same Founder, Two Opposite Outcomes,
+https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/cases/explorium-base44.md
+```
+
+## What to include in a citation
+
+- Case file (pinned URL)
+- `sources_last_checked` date from the case metadata
+- Relevant Evidence Register ID, for example `G005` for Gradient's $40m reconciled volume
+- Version tag (`v0.2.0`)
+
+Example:
+
+```text
+Alfred QIAN QIAN, "Gradient — AI-Native Accounting with the Human in Front",
+AI-Native Business Casebook, v0.2.0, sources last checked 2026-11-25,
+https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/cases/gradient.md
+```
+
+## Version policy
+
+- **Patch version** (`v0.2.1`) — correction to an existing case, metadata, or validation tooling; no new cases.
+- **Minor version** (`v0.3.0`) — new cases, new taxonomy dimension, or new cross-case analysis.
+- **Major version** (`v1.0.0`) — reserved for a material change in evidence standard or scope.
+
+A new release creates a new immutable tag. Older tags are not rewritten. If an error is found in a tagged version, the correction is published as a new patch tag and noted in the new Release Notes.
+
+---
+
+*Prepared by Alfred QIAN QIAN — [LinkedIn](https://www.linkedin.com/in/qqian/). Licensed under [CC BY-NC 4.0](LICENSE).*

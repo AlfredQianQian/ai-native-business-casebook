@@ -9,6 +9,7 @@ Use these values in `INDEX.md`, `DATASET.json`, and each case's `Quick Reference
 | Value | Meaning |
 |---|---|
 | `back-office` | AI performs internal work; the client interacts with a human |
+| `front-office` | AI interacts with the client or end user directly |
 | `workflow` | AI works inside the professional's own workflow |
 | `connection-layer` | AI connects existing systems without replacing them |
 | `execution-layer` | AI performs operating tasks inside the customer's systems |
@@ -72,14 +73,14 @@ Use these values in `INDEX.md`, `DATASET.json`, and each case's `Quick Reference
 |---|---|---|---|---|---|---|
 | Gradient | `back-office` | `ai-native-service` | `human-led` | `subscription` | `smb` | `completed-work` |
 | Billow — launch | `workflow` | `ai-tooling` | `human-supervised` | `not-disclosed` | `professional-firm` | `completed-work` |
-| Billow — current | `workflow` (+ front-office service) | `ai-tooling` + `ai-native-service` | `human-supervised` | `subscription` | `professional-firm`, `smb` | `completed-work` |
+| Billow — current | `workflow` + `front-office` | `ai-tooling` + `ai-native-service` | `human-supervised` | `subscription` | `professional-firm`, `smb` | `completed-work` |
 | Enjamb — launch | `connection-layer` | `ai-tooling` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` |
-| Enjamb — current | `data-infrastructure` | `usage-based-platform`¹ | `human-supervised` | `not-disclosed` | `research-lab` | `data` |
+| Enjamb — current | `data-infrastructure` | `ai-tooling`¹ | `human-supervised` | `not-disclosed` | `research-lab` | `data` |
 | Explorium | `data-infrastructure` | `usage-based-platform` | `human-supervised` | `usage-based` | `enterprise` | `data` |
 | Base44 | `application-delivery` | `subscription` | `human-led` | `subscription`, `usage-based` | `smb`, `individual` | `software` |
 | Evos | `execution-layer` | `outcome-based-service` | `graded-autonomy` | `outcome-based` | `smb` | `outcome` |
 
-¹ Enjamb's current revenue model is **not disclosed**. `usage-based-platform` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. Do not read it as a revenue claim.
+¹ Enjamb's current revenue model is **not disclosed**. `ai-tooling` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. The `usage-based-platform` label was removed in v0.2.1 to avoid implying an undisclosed billing model. Time-stamped records are authoritative in `DATASET.json` under each entity's `classifications` array.
 
 ## Rules for use
 

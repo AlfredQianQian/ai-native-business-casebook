@@ -14,6 +14,7 @@
 - [TAXONOMY](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/TAXONOMY.md): controlled vocabulary for AI position, business model, human relationship, pricing, customer and deliverable.
 - [CROSS_CASE_ANALYSIS](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CROSS_CASE_ANALYSIS.md): descriptive comparison of the current cases.
 - [CASE_TEMPLATE](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CASE_TEMPLATE.md): standard case structure.
+- [VERSIONING](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/VERSIONING.md): immutable tag URLs and citation format; `main` is mutable.
 
 ## Cases
 
