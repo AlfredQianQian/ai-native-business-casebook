@@ -20,7 +20,7 @@ The Casebook exists to study what conventional business analysis may overlook: n
 
 Material facts, company-reported metrics, and analytical conclusions are explicitly distinguished. Key claims are traceable to their sources, and important limitations are recorded rather than silently resolved.
 
-**Canonical definition:** the three statement classes below, the independent Unknowns / evidence-gap register, and the date semantics are defined once in the [BII Evidence Standard](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/evidence-standard.md). This repository follows that definition; it does not extend it separately. Unknowns are recorded as evidence gaps inside each case, not as a fourth kind of statement.
+**Canonical definition:** the three statement classes below, the separate Value Type and Statement Class fields, the independent Unknowns / evidence-gap register, and the date semantics are defined once in the [BII Evidence Standard](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/evidence-standard.md). This repository follows that definition; it does not extend it separately. Unknowns are recorded as evidence gaps inside each case, not as a fourth kind of statement.
 
 | Category | Meaning | Treatment |
 |---|---|---|
