@@ -92,6 +92,8 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 | `operational-outcome` | Charged against an operational result completed on the customer's behalf |
 | `borrowed-capability-arbitrage` | Revenue from the gap between model capability and user proficiency; the supplier can close it |
 | `workflow-completion` | Value from chaining a commodity capability into a complete paid workflow |
+| `ip-licensing` | AI produces an owned asset (e.g. a molecule); revenue comes from licensing the IP, not selling the tool |
+| `shared-operating-platform` | One operating record compounds across multiple units (brands, sites, teams); scale comes from reuse, not per-unit labour |
 
 ## Current case mapping
 
@@ -108,8 +110,12 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 | Jasper — launch | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `software` | `borrowed-capability-arbitrage`² |
 | Jasper — current | `workflow` | `ai-enabled-service` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` | `workflow-automation` |
 | Coconote | `front-office` | `subscription` | `human-led` | `subscription` | `individual` | `completed-work` | `workflow-completion` |
+| Bindwell | `back-office` | `ai-tooling`² | `human-supervised` | `not-disclosed` | `enterprise` | `data` | `ip-licensing` |
+| Light Anchor | `execution-layer` | `ai-native-service` | `human-supervised` | `not-disclosed` | `smb` | `completed-work` | `shared-operating-platform` |
 
-² Jasper's launch-era value capture is recorded as `borrowed-capability-arbitrage` because the reported gross margin came from a temporary gap between model capability and user proficiency, not from a proprietary asset. The current value capture moves to governance/workflow. See `cases/jasper.md`.
+² Bindwell's `ai-tooling` describes the internal product shape (Foldwell / PLAPT / APPT); billing is **not disclosed** and revenue is expected from IP licensing, not tool sales. It does not imply a verified subscription or usage model.
+
+³ Jasper's launch-era value capture is recorded as `borrowed-capability-arbitrage` because the reported gross margin came from a temporary gap between model capability and user proficiency, not from a proprietary asset. The current value capture moves to governance/workflow. See `cases/jasper.md`.
 
 ¹ Enjamb's current revenue model is **not disclosed**. `ai-tooling` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. The `usage-based-platform` label was removed in v0.2.1 to avoid implying an undisclosed billing model. Authoritative records are in `DATASET.json`: `classification` for the current state and `classification_history` for the dated launch/current comparison.
 

@@ -5,7 +5,7 @@ Checks:
   - DATASET.json parses and carries version/snapshot fields
   - case files exist and case-content pinned URLs use the immutable tag
   - taxonomy vocabulary is valid at case, entity and history-record level
-  - flat classifications declare all six dimensions; primary is scalar, secondary is an array
+  - flat classifications declare all seven dimensions; primary is scalar, secondary is an array
   - every entity has a flat current classification and a classification_history
   - the last history record equals the flat current classification
   - the case-level classification is the union of its entity classifications
@@ -289,21 +289,26 @@ def main():
     if len(cases) < 5:
         err(f"DATASET.json: expected at least 5 cases, found {len(cases)}")
 
-    # Cases added after v0.2.0 cannot be pinned to that tag; they pin to the
-    # release in which they first appeared. Accept either documented base.
-    allowed_bases = [
-        data.get("case_content_pinned_base_url", "").rstrip("/") + "/",
-        data.get("dataset_pinned_url", "").rsplit("/", 1)[0] + "/",
-    ]
-    allowed_bases = [b for b in allowed_bases if b != "/"]
+    # Each case pins to the tag in which it first appeared. Validate that the
+    # URL points to this repository's blob path under a published tag.
+    repo_base = str(data.get("repository", "")).rstrip("/") + "/blob/"
+    published_tags = set(data.get("published_tags", []))
+    if not published_tags:
+        err("DATASET.json: missing 'published_tags'")
     for case in cases:
         cid = case.get("id", "?")
         rel = case.get("file", "")
         if not (ROOT / rel).exists():
             err(f"{cid}: case file '{rel}' does not exist")
         pinned = str(case.get("pinned_url", ""))
-        if not any(pinned.startswith(b) for b in allowed_bases):
-            err(f"{cid}: pinned_url does not use a documented immutable tag base")
+        if not pinned.startswith(repo_base):
+            err(f"{cid}: pinned_url is not a blob URL under the repository")
+            continue
+        tag = pinned[len(repo_base):].split("/", 1)[0]
+        if tag not in published_tags:
+            err(f"{cid}: pinned_url uses unpublished tag '{tag}'")
+        if not pinned.endswith("/" + rel):
+            err(f"{cid}: pinned_url does not point to its own case file '{rel}'")
 
         case_flat = flatten_object(case.get("classification", {}),
                                    f"{cid}.classification", vocab, require_arrays=True)

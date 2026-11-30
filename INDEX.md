@@ -122,6 +122,40 @@ This case contains **two separate company entities** with different outcomes. In
 - Keywords: consumer subscription, study tools, creator distribution, Quizlet, acquisition
 - Case: [`cases/coconote.md`](cases/coconote.md)
 
+## Deep-Tech IP and Multi-Brand Operations
+
+### Bindwell
+
+- Sector: AI molecule discovery for agrochemicals
+- Entity: Bindwell (Active; verification status `Needs Re-verification`)
+- Business Model: IP licensing of self-discovered molecules — **no revenue disclosed**
+- AI Position: `back-office` — internal R&D, not a customer-facing tool
+- Value Capture: `ip-licensing` — owns the molecule, licenses it to incumbents
+- Human Role: `human-supervised` — lab validation, field trials, regulatory process
+- Pricing: `not-disclosed`
+- Deliverable: `data` (molecular IP)
+- Core Question: Why sell the molecule instead of the tool that finds it?
+- Evidence Level: Limited — $6m seed and pivot verified; all performance claims company-reported
+- Sources Last Checked: 2026-11-30
+- Keywords: molecule discovery, agrochemical, IP licensing, YC, pre-revenue
+- Case: [`cases/bindwell.md`](cases/bindwell.md)
+
+### Light Anchor
+
+- Sector: AI-native consumer brand operations
+- Entity: Light Anchor (Active; verification status `Needs Re-verification`)
+- Business Model: `ai-native-service` — agency, market operator, and in-house brand modes
+- AI Position: `execution-layer` — agents run marketing, logistics, inventory, back office
+- Value Capture: `shared-operating-platform` — one decision record compounds across brands
+- Human Role: `human-supervised` — brand judgement, supply chain, compliance
+- Pricing: `not-disclosed`
+- Deliverable: `completed-work`
+- Core Question: Can two people run ten brands on one shared operating memory?
+- Evidence Level: Mixed — YC facts verified; $10m product sales (not ARR) company-reported; brand count conflicts 7 vs 10
+- Sources Last Checked: 2026-11-30
+- Keywords: consumer brands, multi-brand platform, AI agents, YC, data flywheel
+- Case: [`cases/light-anchor.md`](cases/light-anchor.md)
+
 ## Physical Industries
 
 ### Evos

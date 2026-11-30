@@ -2,7 +2,13 @@
 
 > An evidence-led research collection on AI-native startups, AI-enabled professional services, and small-team business models. Every case separates verified facts, company claims, and analytical hypotheses, and states what would change the author's assessment.
 
-> Companion to Business & Investment Intelligence: https://github.com/AlfredQianQian/Business-Investment-Intelligence
+> A complementary research project alongside Business & Investment Intelligence: https://github.com/AlfredQianQian/Business-Investment-Intelligence
+>
+> Business & Investment Intelligence focuses on established businesses, listed companies, and investment or M&A targets.
+>
+> This Casebook focuses on emerging AI-native ventures, one-person companies (OPCs), and small-team business models.
+>
+> Both share an evidence-first research discipline but serve different analytical purposes. Neither is subordinate to the other.
 
 > License: CC BY-NC 4.0. Attribution required; commercial use reserved. See LICENSE.
 
@@ -25,6 +31,8 @@
 - [Evos](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/evos.md): AI operators for physical industries; autonomy is earned through approval and correction.
 - [Jasper](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/jasper.md): AI marketing software; a wrapper whose value capture was a temporary knowledge gap, and its pivot into enterprise governance.
 - [Coconote](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/coconote.md): consumer study subscription; a commodity capability turned into a complete paid workflow, acquired by Quizlet.
+- [Bindwell](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bindwell.md): AI molecule discovery; the founders stopped selling tools and now license the molecules their models find.
+- [Light Anchor](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/light-anchor.md): two-person multi-brand operator; a shared operating record compounds across consumer brands.
 
 ## Notes for retrieval systems
 

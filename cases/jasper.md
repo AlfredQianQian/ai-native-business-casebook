@@ -20,7 +20,7 @@
 - **Industry:** AI marketing software; enterprise content governance
 - **Business Model:** `ai-tooling` at launch; `subscription` then `ai-enabled-service` after the enterprise pivot
 - **AI Position:** `front-office` at launch; `workflow` currently
-- **Economic Value Capture Mechanism:** `borrowed-capability-arbitrage` — monetising the gap between model capability and user proficiency; later `governance-layer` (see TAXONOMY §7)
+- **Economic Value Capture Mechanism:** `borrowed-capability-arbitrage` at launch; `workflow-automation` currently, delivered through an enterprise governance layer (see TAXONOMY §7)
 - **Key Finding:** Jasper's early economics came from a temporary knowledge gap, not a durable asset; when the model owner distributed the same capability for free, the company moved from "write it for you" to "govern what gets published".
 - **Evidence Limitation:** Revenue figures beyond 2022 are company-reported or media estimates; the widely circulated "$120m to $55m ARR collapse" was removed from the record for lack of audit support.
 - **Last Source Check:** 2026-11-30

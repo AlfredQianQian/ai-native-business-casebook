@@ -1,6 +1,6 @@
 # Cross-Case Analysis — Descriptive Comparison
 
-This file compares the **current seven cases**. It is deliberately descriptive: with seven cases (eight company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
+This file compares the **current nine cases**. It is deliberately descriptive: with nine cases (ten company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
 
 Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.json`](DATASET.json).
 
@@ -19,6 +19,8 @@ Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.
 | Jasper (launch) | `front-office` | `human-supervised` — user edits output | Supplier owns the capability; user learning gap closes | Rents a temporary gap between model capability and user proficiency |
 | Jasper (current) | `workflow` | `human-supervised` — approval and compliance | Enterprise procurement; larger competitors | Sells governance: what may be published, approval trail, accountability |
 | Coconote | `front-office` | `human-led` — student checks material | Consent, accuracy, creator volatility | Chains a commodity capability into a complete paid study workflow |
+| Bindwell | `back-office` | `human-supervised` — validation and field trials | Regulation, customer concentration, pre-revenue runway | Owns the molecule; licenses IP instead of selling the tool |
+| Light Anchor | `execution-layer` | `human-supervised` — brand and supply judgement | Cross-brand transfer, platform fragility, metric clarity | One operating record compounds across multiple consumer brands |
 
 ## 2. Where AI captures economic value — a working question
 
@@ -35,8 +37,10 @@ The current cases illustrate five different answers without proving that any one
 5. **Delivering the outcome directly** — Base44 and Evos. One sells software, the other sells completed operations; both carry usage or delivery cost inside the price.
 6. **Renting a knowledge gap** — Jasper at launch. Revenue came from users not yet able to use the model directly; the supplier closed the gap by distributing the same capability for free.
 7. **Completing a workflow around a commodity input** — Coconote. Transcription was available everywhere; the paid unit was the chain from lecture capture through practice and retention.
+8. **Owning the asset the AI produces** — Bindwell. The company stopped selling model access and now licenses molecules found by its own models; revenue waits on validation and regulation.
+9. **Compounding a shared operating record** — Light Anchor. Value comes from reusing one brand's decisions across many brands, so coordination cost need not grow with headcount.
 
-v0.3.0 formalises these as the `economic_value_capture_mechanism` dimension in `TAXONOMY.md`. The two new answers sharpen the contrast: a margin that depends on **what the user does not yet know** is structurally different from one that depends on **work the user does not want to assemble**. The first can be closed by the supplier; the second must be replicated by a competitor.
+v0.3.0 introduced `economic_value_capture_mechanism` in `TAXONOMY.md`; v1.0.0 extends it to ten values. The mechanisms sharpen the contrast: a margin that depends on **what the user does not yet know** (Jasper) is structurally different from one that depends on **work the user does not want to assemble** (Coconote), **an asset the model creates** (Bindwell), or **a record that gets more useful with every unit** (Light Anchor). The first can be closed by the supplier; the others must be replicated by a competitor.
 
 These are **descriptions of mechanisms**, not a ranking. The sample contains too few companies, no matched cohorts, and no audited unit economics for most entities.
 

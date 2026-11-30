@@ -1,12 +1,12 @@
 {
-  "dataset_version": "0.3.0",
-  "schema_version": "0.3.0",
+  "dataset_version": "1.0.0",
+  "schema_version": "1.0.0",
   "snapshot_date": "2026-11-30",
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
   "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
-  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v0.3.0",
-  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.3.0/DATASET.json",
+  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v1.0.0",
+  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.0.0/DATASET.json",
   "case_content_pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
   "license": "CC-BY-NC-4.0",
   "author": "Alfred QIAN QIAN",
@@ -823,6 +823,205 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bindwell",
+      "title": "Bindwell — From Selling Shovels to Licensing the Gold",
+      "file": "cases/bindwell.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bindwell.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.0.0/cases/bindwell.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "sources_last_checked_note": "Funding and model pivot verified; performance claims company-reported.",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "Why did two teenage founders abandon selling AI tools and switch to licensing molecules they discover themselves?",
+      "key_finding": "The AI is now the means of production, not the product sold; incumbents become licensees rather than tool buyers.",
+      "evidence_limitation": "No ARR or revenue disclosed; all performance claims company-reported; first licence not signed at reporting.",
+      "evidence_level": "Limited — funding verified, economics undisclosed",
+      "keywords": [
+        "molecule discovery",
+        "agrochemical",
+        "IP licensing",
+        "YC",
+        "pre-revenue",
+        "molecular IP"
+      ],
+      "classification": {
+        "ai_position": [
+          "back-office"
+        ],
+        "business_model": [
+          "ai-tooling"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "enterprise"
+        ],
+        "deliverable": [
+          "data"
+        ],
+        "economic_value_capture_mechanism": [
+          "ip-licensing"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Bindwell",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "back-office"
+            ],
+            "business_model": [
+              "ai-tooling"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "enterprise"
+            ],
+            "deliverable": [
+              "data"
+            ],
+            "economic_value_capture_mechanism": [
+              "ip-licensing"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "back-office",
+                "business_model": "ai-tooling",
+                "human_relationship": "human-supervised",
+                "pricing": "not-disclosed",
+                "customer_type": "enterprise",
+                "deliverable": "data",
+                "economic_value_capture_mechanism": "ip-licensing"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-anchor",
+      "title": "Light Anchor — Two People, Ten Brands, and a Shared Operating Memory",
+      "file": "cases/light-anchor.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/light-anchor.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.0.0/cases/light-anchor.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "sources_last_checked_note": "YC pages verified; revenue figures company-reported; brand count conflicts across sources.",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "Can a two-person team run a portfolio of consumer brands by compressing coordination into a shared agent platform?",
+      "key_finding": "The claimed asset is a Company World Model in which every brand's operating decisions become reusable by the others.",
+      "evidence_limitation": "$10m is annualised product sales, not ARR/profit; brand count conflicts 7 vs 10; no revenue split disclosed.",
+      "evidence_level": "Mixed — YC facts verified; economics company-reported",
+      "keywords": [
+        "consumer brands",
+        "multi-brand platform",
+        "AI agents",
+        "YC",
+        "data flywheel",
+        "two-person team"
+      ],
+      "classification": {
+        "ai_position": [
+          "execution-layer"
+        ],
+        "business_model": [
+          "ai-native-service"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "smb"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "shared-operating-platform"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Light Anchor",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "execution-layer"
+            ],
+            "business_model": [
+              "ai-native-service"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "smb"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "shared-operating-platform"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "execution-layer",
+                "business_model": "ai-native-service",
+                "human_relationship": "human-supervised",
+                "pricing": "not-disclosed",
+                "customer_type": "smb",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "shared-operating-platform"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
     }
+  ],
+  "published_tags": [
+    "v1.0.0",
+    "v0.3.0",
+    "v0.2.3",
+    "v0.2.2",
+    "v0.2.1",
+    "v0.2.0",
+    "v0.1.0"
   ]
 }

@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v0.3.0 — research-content release.** Seven researched cases, a seven-dimension controlled taxonomy including `economic_value_capture_mechanism`, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v1.0.0 — stable research release.** Nine researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
@@ -77,10 +77,12 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Evos](cases/evos.md) | AI operators for physical industries | How does an AI system earn autonomy from an experienced operator? | Active | Current | 2026-11-25 |
 | [Jasper](cases/jasper.md) | AI marketing software / enterprise governance | What happens when the model you rent becomes your competitor? | Active (repositioned) | Needs Re-verification | 2026-11-30 |
 | [Coconote](cases/coconote.md) | Consumer study subscription | How does a commodity capability become a paid workflow, and what does an acquirer buy? | Acquired by Quizlet | Needs Re-verification | 2026-11-30 |
+| [Bindwell](cases/bindwell.md) | AI molecule discovery / IP licensing | Why sell the molecule instead of the tool that finds it? | Active | Needs Re-verification | 2026-11-30 |
+| [Light Anchor](cases/light-anchor.md) | AI-native multi-brand operator | Can two people run ten brands on one shared operating memory? | Active | Needs Re-verification | 2026-11-30 |
 
 Two cases make an intentional pairing. **Gradient** and **Billow** operate in the same industry and at launch placed AI on opposite sides of the client relationship: Gradient kept the human in front and automated the back office; Billow sold automation to accounting firms. Billow's later "Hire your AI accountant" messaging means that contrast is now a **dated snapshot**, not a permanent taxonomy. The durable question is who owns the client relationship and who signs.
 
-**Jasper** and **Coconote** were added in v0.3.0 to extend the value-capture comparison. Jasper monetised a temporary gap between model capability and user proficiency — a rent the model owner could and did close. Coconote took a commodity capability (transcription) and charged for the complete workflow around it. Neither is presented as a template for success; both are recorded with their source conflicts and rejected claims.
+**Jasper** and **Coconote** were added in v0.3.0 to extend the value-capture comparison. Jasper monetised a temporary gap between model capability and user proficiency — a rent the model owner could and did close. Coconote took a commodity capability (transcription) and charged for the complete workflow around it. **Bindwell** and **Light Anchor** were added in v1.0.0: one stopped selling AI tools and now licenses molecules its models discover; the other compresses multi-brand coordination into a shared operating record. Each is recorded with its source conflicts, rejected claims and disclosure gaps — none is presented as a template for success.
 
 A note on provenance: the Billow case was reconstructed from the author's dated research logs and published note rather than from a standalone final draft. It is included because the underlying sources were captured at the time, but it carries a re-verification flag. This is stated in the case itself.
 
@@ -95,7 +97,7 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 | [`CROSS_CASE_ANALYSIS.md`](CROSS_CASE_ANALYSIS.md) | Descriptive comparison of the current cases, with explicit limits on what the sample supports |
 | [`CASE_TEMPLATE.md`](CASE_TEMPLATE.md) | Standard case structure for new additions |
 | [`VERSIONING.md`](VERSIONING.md) | Immutable tag URLs and citation format for reproducible references |
-| [`scripts/validate_casebook.py`](scripts/validate_casebook.py) | Offline structural checks: JSON, taxonomy vocabulary, six-dimension completeness, primary/secondary shape, entity classification consistency, links, claim IDs and evidence/source mapping |
+| [`scripts/validate_casebook.py`](scripts/validate_casebook.py) | Offline structural checks: JSON, taxonomy vocabulary, seven-dimension completeness, primary/secondary shape, entity classification consistency, links, claim IDs and evidence/source mapping |
 | [`.github/workflows/validate.yml`](.github/workflows/validate.yml) | Runs the validator on pushes to `main` and on pull requests |
 
 ## How to use this repository
@@ -115,11 +117,13 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 - The author has no known commercial relationship with the companies covered. Where a source is a paid or sponsored article, the case says so.
 - The research text is licensed under [CC BY-NC 4.0](LICENSE). **Commercial reuse is not permitted.** Third-party names, logos, screenshots, and quoted media remain the property of their owners and are not covered by this licence.
 
-## Relationship to the Skill
+## How the Projects Interact
 
-The casebook supplies the empirical material that the [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) skill analyses. Cases are written using the same evidence discipline the skill teaches: disclosed facts, derived figures, and assumptions are separated; conclusions are traceable; and an analytical judgement is stated in a form that can be wrong.
+The two projects share an evidence-first research discipline but retain independent analytical purposes.
 
-In practical terms: use the skill to structure your own analysis of a company, and use the casebook to see how that structure behaves on real businesses — including where the evidence runs out.
+[Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) provides a structured approach to evaluating established businesses and investment targets. The Casebook documents emerging AI-native business models, organisational forms, and their economic foundations.
+
+Research insights may flow in both directions: emerging business models can inform how established businesses are evaluated, while established-business analysis can provide reference points for assessing early-stage ventures. Neither project is a module, database, or subordinate component of the other.
 
 ## Citation
 

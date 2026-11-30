@@ -6,6 +6,7 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v1.0.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.0.0 | Stable research release — nine cases, ten value-capture values, positioning as an independent parallel research project |
 | v0.3.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.3.0 | Research-content release — two new cases (Jasper, Coconote), `economic_value_capture_mechanism` taxonomy dimension, seven-case dataset |
 | v0.2.3 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.3 | Consistency patch — Enjamb current classification aligned with human-facing files, version-reference fields split, stricter validator |
 | v0.2.2 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.2 | Entity-level classification fix — flat current `classification` plus `classification_history` per company, with cross-field validation |
@@ -18,8 +19,11 @@ The tag points to a specific commit and does not move. `main` does.
 There are two citation targets, and they intentionally use different tags:
 
 - **The original five case texts** — cite `v0.2.0`. Those five files have not changed since that release, and their Evidence Register IDs are stable.
-- **New cases added in v0.3.0** (`jasper.md`, `coconote.md`) — cite `v0.3.0`; they did not exist at earlier tags. Their `pinned_url` in `DATASET.json` reflects this.
-- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v0.3.0`. This is the current default citation (`CITATION.cff` `preferred-citation`), because earlier tags do not carry the seven-case dataset or the `economic_value_capture_mechanism` dimension.
+- **Cases added in v0.3.0** (`jasper.md`, `coconote.md`) — cite `v0.3.0`.
+- **Cases added in v1.0.0** (`bindwell.md`, `light-anchor.md`) — cite `v1.0.0`.
+- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.0.0`, the current default citation (`CITATION.cff` `preferred-citation`). Earlier tags do not carry the nine-case dataset or the full value-capture vocabulary.
+
+Each case's `pinned_url` in `DATASET.json` points to the tag in which it first appeared.
 
 `DATASET.json` records both targets separately: `dataset_release_url` / `dataset_pinned_url` for the dataset, and `case_content_pinned_base_url` plus each case's `pinned_url` for case text. Do not read the case-content tag as the dataset version.
 
