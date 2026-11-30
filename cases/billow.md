@@ -14,12 +14,23 @@
 | Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
 | Provenance | Reconstructed from the author's internal research notes and published note, not from a standalone final draft. Non-public material is labelled below. |
 
+## Quick Reference
+
+- **Company:** Billow
+- **Industry:** Accounting / close automation
+- **Business Model:** `ai-tooling` at launch; currently `ai-tooling` + `ai-native-service`
+- **AI Position:** `workflow`, with direct AI-accountant service messaging
+- **Key Finding:** Billow's launch-era automation positioning has expanded into a combined AI-accountant service and professional-workflow automation narrative; the professional-versus-end-customer split is no longer a stable binary.
+- **Evidence Limitation:** Performance metrics come from a non-public one-pager and were not re-tested; revenue, margin and retention are undisclosed.
+- **Last Source Check:** 2026-11-30 (current positioning only)
+- **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/billow.md
+
 ## 1. Company Profile
 
 | Item | Detail | Status |
 |---|---|---|
 | Company | Billow — AI-native accounting firm / close automation layer | Verified (YC directory, company site) |
-| Founders | Joanathan McIntosh (CEO, repeat founder; previously built an accounting/ERP platform serving 45,000 small businesses over four years; ex-Merrill Lynch, StreetLight Data) and Philip Moniaga (CTO, YC W22; Bloomberg financial-data infrastructure, CTO of a $1bn trading platform) | Verified (YC and company materials) |
+| Founders | Joanathan McIntosh (CEO, repeat founder; previously built an accounting/ERP platform serving 45,000 small businesses over four years; ex-Merrill Lynch, StreetLight Data) and Philip Moniaga (CTO, YC W22; Bloomberg financial-data infrastructure, CTO of a $1bn trading platform). **"Joanathan" is the spelling on the official team page — not a typo for Jonathan** | Verified (YC and company materials) |
 | Cohort | Y Combinator S26, San Francisco; partner Gustaf Alströmer | Verified (YC directory) |
 | Stage / funding | YC seed only (~$500k). **No larger round was found or assumed.** | Verified as reported |
 | Team | Two founders; advisory group includes a listed biopharma finance executive and a Big Four firm | Company / YC materials |
@@ -135,22 +146,37 @@ This is evidence of a **GTM positioning evolution**, not proof of a revenue-mode
 **Source conflicts / caveats (retained):**
 
 - **Forbes article** — a Forbes Councils contributor piece written by CTO Philip Moniaga. Classified as company voice, not independent verification.
-- **No public pricing** — any seat price or ARR attributed to Billow in secondary summaries should be treated as unsupported.
+- **Pricing** — no price was public in the August 2026 research set; the current homepage publishes tiers. Do not project the current Core price backwards to 2026-08.
+- **Reconciliation figures** — the one-pager says 1,287 lines reduced to 3 exceptions; the current site shows 1,284 of 1,287 matched with 3 exceptions. Both are company-reported; neither is independently tested.
+
+### Evidence Register
+
+Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
+
+| ID | Claim | Evidence Type | Source | Source Date |
+|---|---|---|---|---|
+| B001 | YC S26 cohort and partner Gustaf Alströmer | Verified | S02 | 2026-08-14 |
+| B002 | Founder names and prior roles; "Joanathan" spelling | Verified | S01 / S02 | 2026-11-30 |
+| B003 | YC seed only (~$500k); no larger round found | Verified as reported | S02 | 2026-08-14 |
+| B004 | 80+ integrations | Company claim | S03 | 2026-08-14 |
+| B005 | 6m41s close; accruals 5 days to 0.5 days; 2–3 hours to zero | Company claim | S03 | 2026-08-14 |
+| B006 | 1,284 of 1,287 lines matched, 3 exceptions | Company claim | S01 | 2026-11-30 |
+| B007 | SOC 2 Type II, HIPAA, GDPR and control posture | Company claim | S01 | 2026-11-30 |
+| B008 | Core tier at $1,500/month; custom tier above 20 entities | Verified as published | S01 | 2026-11-30 |
+| B009 | "Hire your AI accountant" headline and $1 bookkeeping promotion | Verified as published | S01 | 2026-11-30 |
+| B010 | CPA oversight / AI accountants | Company claim | S01 | 2026-11-30 |
+| B011 | Forbes Councils article authored by the CTO | Verified | S04 | 2026-08-14 |
+| B012 | Exception rate determines unit economics | Hypothesis | Derived | 2026-11-30 |
 
 ### Sources
 
-**Current positioning (checked 2026-11-30)**
-
-- Billow homepage — https://thebillow.ai — accessed 2026-11-30 — "Hire your AI accountant", CPA oversight, accounting-firm segment, $1 promotion, current tier pricing
-
-**Captured in the original research (2026-08-14)**
-
-- YC company directory and launch page — "Killing Deloitte with AI" — captured 2026-08-14; the original directory URL no longer resolves
-- Billow one-pager — **non-public research material supplied in the original research set, not publicly distributed or independently verified** — captured 2026-08-14
-- Forbes Councils contributor article by Philip Moniaga — accessed 2026-08-14 — **company authorship**
-- Founder social account (`joanathanlmc`) — accessed 2026-08-14
-- TechCrunch Disrupt Battlefield 200 listing — accessed 2026-08-14
-- Author's internal research notes (not publicly distributed; retained for provenance) — written 2026-08-14
+- **S01** — Billow homepage — https://thebillow.ai — accessed 2026-11-30 — primary source — supports B002, B006, B007, B008, B009, B010
+- **S02** — YC company directory and launch page, "Killing Deloitte with AI" — captured 2026-08-14; original directory URL no longer resolves — third-party directory — supports B001, B002, B003
+- **S03** — Billow one-pager — **non-public research material, not publicly distributed or independently verified** — captured 2026-08-14 — supports B004, B005
+- **S04** — Forbes Councils contributor article by Philip Moniaga — accessed 2026-08-14 — company authorship — supports B011
+- **S05** — Founder social account (`joanathanlmc`) — accessed 2026-08-14 — context only
+- **S06** — TechCrunch Disrupt Battlefield 200 listing — accessed 2026-08-14 — context only
+- **S07** — Author's internal research notes (not publicly distributed; retained for provenance) — written 2026-08-14 — provenance only
 
 ---
 

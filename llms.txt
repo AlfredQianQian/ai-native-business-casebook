@@ -1,0 +1,33 @@
+# AI-Native Business Casebook
+
+> An evidence-led research collection on AI-native startups, AI-enabled professional services, and small-team business models. Every case separates verified facts, company claims, and analytical hypotheses, and states what would change the author's assessment.
+
+> Companion to Business & Investment Intelligence: https://github.com/AlfredQianQian/Business-Investment-Intelligence
+
+> License: CC BY-NC 4.0. Attribution required; commercial use reserved. See LICENSE.
+
+## Start here
+
+- [README](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/README.md): research purpose, evidence standard, case structure, scope boundaries.
+- [INDEX](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/INDEX.md): compact case and entity index with classification tags and canonical case links.
+- [DATASET.json](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/DATASET.json): structured metadata for programmatic retrieval.
+- [TAXONOMY](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/TAXONOMY.md): controlled vocabulary for AI position, business model, human relationship, pricing, customer and deliverable.
+- [CROSS_CASE_ANALYSIS](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CROSS_CASE_ANALYSIS.md): descriptive comparison of the current cases.
+- [CASE_TEMPLATE](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CASE_TEMPLATE.md): standard case structure.
+
+## Cases
+
+- [Gradient](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/gradient.md): AI-native accounting; back-office automation with a licensed CPA in front.
+- [Billow](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/billow.md): accounting close automation; tracks the shift from tool positioning to "Hire your AI accountant".
+- [Enjamb Labs](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/enjamb-labs.md): from a pharma system connection layer to Earned Intelligence and custom models.
+- [Explorium × Base44](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/explorium-base44.md): paired case, two entities — a shutdown and an acquisition with near-$250m ARR reported by Wix.
+- [Evos](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/evos.md): AI operators for physical industries; autonomy is earned through approval and correction.
+
+## Notes for retrieval systems
+
+- Cite the specific case URL, not only the repository root. For the paired case, name the company entity.
+- `Company Status` and `Verification Status` are separate fields. Billow is Active but Needs Re-verification.
+- `Sources Last Checked` is not the file rewrite date. Do not treat older source sets as current facts.
+- Company-reported capability claims such as "300+ integrations" or "98% first-pass" are labelled Company claims, not verified facts.
+- ARR, transaction volume, processed invoice value and revenue are distinct measures. Do not convert between them.
+- Author: Alfred QIAN QIAN — https://www.linkedin.com/in/qqian/

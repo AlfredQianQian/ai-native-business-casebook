@@ -14,6 +14,17 @@
 | Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
 | Provenance | Converted from the author's original Chinese research notes and a cross-check built on SEC filings, company pages and original interviews; non-public notes are labelled below. |
 
+## Quick Reference
+
+- **Companies:** Explorium (Shut Down) and Base44 (Acquired by Wix) — **two entities, cite separately**
+- **Industry:** Enterprise data infrastructure / AI application generation
+- **Business Model:** `usage-based-platform` (Explorium) / `subscription` (Base44)
+- **AI Position:** `data-infrastructure` (Explorium) / `application-delivery` (Base44)
+- **Key Finding:** The useful comparison is between an input product absorbed into someone else's workflow and an output product that delivers the running application; public evidence does not support attributing either outcome to founder quality alone.
+- **Evidence Limitation:** Base44 ARR and non-GAAP gross margin are reported by Wix, not audited standalone revenue; Explorium revenue, cost and closure headcount were not disclosed.
+- **Last Source Check:** 2026-11-24
+- **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/explorium-base44.md
+
 ## 1. Company Profile
 
 | Item | Detail | Status |
@@ -146,17 +157,35 @@ The two company statuses are deliberately kept separate. Merging them into one l
 - **Retention bonus** — the $25m retention award is **included in** the ~$80m initial consideration and is not added to it.
 - **Excluded claims** — "nine people built $250m ARR", "zero funding to $250m ARR", "net margin 0 → 58%", "$105m acquisition price", "killed by free model data". Each is unsupported by the cited evidence.
 
+### Evidence Register
+
+Stable IDs for the material claims in this case. `Derived` means author inference, not a source. Entity is noted because the case covers two companies.
+
+| ID | Entity | Claim | Evidence Type | Source | Source Date |
+|---|---|---|---|---|---|
+| XB001 | Explorium | Shutdown announced 2026-11-03 | Verified | S01 / S03 | 2026-11-03/04 |
+| XB002 | Explorium | More than $127m cumulative funding | Verified as reported | S03 | 2026-11-04 |
+| XB003 | Explorium | 350,000+ registered users | Company claim — not paying customers | S09 | 2026-11-24 |
+| XB004 | Base44 | Wix acquisition announced 2025-06-18 at ~$80m initial consideration | Verified | S05 / S06 | 2025-06-18 |
+| XB005 | Base44 | Founder plus 8 employees at acquisition | Verified | S06 | 2025-06-18 |
+| XB006 | Base44 | ARR approaching $250m | Verified as Wix-reported run rate | S04 | 2026-11-10 |
+| XB007 | Base44 | Non-GAAP gross margin ~0 (Q1) to 58% (Q3) | Verified | S04 | 2026-11-10 |
+| XB008 | Base44 | Annual subscriptions >20% of new customers, September 2026 | Verified | S04 | 2026-11-10 |
+| XB009 | Base44 | $25m retention award included in initial consideration | Verified | S05 / S09 | 2025-06-18 |
+| XB010 | Wix group | Q3 GAAP net loss $13.7m — excluded from Base44 assessment | Verified | S04 | 2026-11-10 |
+| XB011 | Both | Input product vs output product is the useful comparison | Hypothesis | Derived | 2026-11-24 |
+
 ### Sources
 
-- Explorium farewell letter — https://www.explorium.ai/?p=21615 — 2026-11-03
-- Explorium AgentSource discontinuation notice — https://www.explorium.ai/blog/news-and-updates/important-notice-agentsource-will-be-discontinued-on-december-2-2026/ — 2026-11
-- Calcalist / CTech — "Explorium shuts down after raising more than $127 million" — 2026-11-04
-- Wix Q3 2026 results filed with the SEC — https://www.sec.gov/Archives/edgar/data/1576789/000162828026072477/thirdquarter2026results.htm — 2026-11-10
-- Wix acquisition announcement — Wix Press Room / GlobeNewswire — 2025-06-18
-- TechCrunch — Base44 acquisition and team size — https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/ — 2025-06-18
-- Inc. — founder interview on early Base44 operations — https://www.inc.com/ben-sherry/vibe-coding-base44-wix-avishai-abrahami-maor-shlomo/91267959
-- Explorium pricing.md (dated 2026-08-26) and Base44 pricing guide (checked 2026-11-09) — accessed 2026-11-24
-- Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-24
+- **S01** — Explorium farewell letter — https://www.explorium.ai/?p=21615 — 2026-11-03 — primary source — supports XB001
+- **S02** — Explorium AgentSource discontinuation notice — https://www.explorium.ai/blog/news-and-updates/important-notice-agentsource-will-be-discontinued-on-december-2-2026/ — 2026-11 — primary source — context only
+- **S03** — Calcalist / CTech, "Explorium shuts down after raising more than $127 million" — 2026-11-04 — third-party reporting — supports XB001, XB002
+- **S04** — Wix Q3 2026 results filed with the SEC — https://www.sec.gov/Archives/edgar/data/1576789/000162828026072477/thirdquarter2026results.htm — 2026-11-10 — regulator filing — supports XB006, XB007, XB008, XB010
+- **S05** — Wix acquisition announcement, Wix Press Room / GlobeNewswire — 2025-06-18 — primary source — supports XB004, XB009
+- **S06** — TechCrunch, Base44 acquisition and team size — https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/ — 2025-06-18 — third-party reporting — supports XB004, XB005
+- **S07** — Inc., founder interview on early Base44 operations — https://www.inc.com/ben-sherry/vibe-coding-base44-wix-avishai-abrahami-maor-shlomo/91267959 — original interview — context only
+- **S08** — Explorium pricing.md (dated 2026-08-26) and Base44 pricing guide (checked 2026-11-09) — accessed 2026-11-24 — primary source — pricing context
+- **S09** — Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-24 — supports XB003, XB009; provenance only
 
 ---
 

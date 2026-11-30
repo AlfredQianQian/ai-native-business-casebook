@@ -14,6 +14,17 @@
 | Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
 | Provenance | Converted from the author's original Chinese research notes and cross-check report; non-public notes are labelled below. |
 
+## Quick Reference
+
+- **Company:** Evos (Evolutionary Operating System, Inc.)
+- **Industry:** Freight, manufacturing, energy and industrial operations
+- **Business Model:** `outcome-based-service` — task / role / function tiers
+- **AI Position:** `execution-layer` — works inside existing TMS, ERP and email
+- **Key Finding:** Autonomy is earned and revocable, not switched on at deployment; approvals and corrections turn expert judgement into scoped operating authority.
+- **Evidence Limitation:** Accuracy definition, audited revenue, team size, retention and human review minutes are not disclosed.
+- **Last Source Check:** 2026-11-25
+- **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/evos.md
+
 ## 1. Company Profile
 
 | Item | Detail | Status |
@@ -142,14 +153,31 @@ Because the source set is early and fast-moving, this "no change identified" sta
 - **Founder biography** — the "23-year-old, four startups, two exits" label was dropped as unverified.
 - **24 hours** — deployment/start-of-work claim, not autonomous operation.
 
+### Evidence Register
+
+Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
+
+| ID | Claim | Evidence Type | Source | Source Date |
+|---|---|---|---|---|
+| V001 | $9m pre-seed announced 2026-10-14; Uncork and Field Ventures co-lead | Verified | S01 / S04 | 2026-10-14 |
+| V002 | Approximately 20 customers at time of Forbes report | Verified as reported | S02 | 2026-10-14 |
+| V003 | 300+ integrations | Company claim — published statement, capability untested | S07 | 2026-11-25 |
+| V004 | Task / Role / Function tiers at $1,000 / $2,500 / $5,000 per month; $0.003 overage | Verified as published | S07 | 2026-11-25 |
+| V005 | ARR above $1m four weeks after launch | Company claim — annualised run rate | S02 / S07 | 2026-11-25 |
+| V006 | ~3,500 audit decisions, 97% accuracy, $600k invoice value | Company claim — accuracy definition undisclosed; value is not savings or revenue | S07 | 2026-11-25 |
+| V007 | Check-call approval 77.7% → 97.3%; 348 emails / 170 shipments / 80 days | Company claim — founding GTM lead quoted in trade press | S03 | 2026-10 |
+| V008 | "24-hour go-live" | Company claim — start of work, not full autonomy | S07 | 2026-11-25 |
+| V009 | Autonomy is earned and revocable through approval and correction | Descriptive observation + Hypothesis | S03 / S07 / Derived | 2026-11-25 |
+
 ### Sources
 
-- TNW — $9m pre-seed announcement, 2026-10-14 — https://thenextweb.com/news/evos-9m-pre-seed-autonomous-operators-physical-economy
-- Forbes — original report on industrial businesses, 2026-10-14 — https://forbes.com/sites/davidprosser/2026/10/14/startup-evos-raises-funding-to-target-industrial-businesses
-- Commercial Carrier Journal — product and operation detail — https://www.ccjdigital.com/technology/artificial-intelligence/article/15838211/evos-autonomous-freight-software-learns-from-your-team
-- Evos funding post — https://getevos.ai/resources/blog/evos-raises-9m — 2026-10
-- Unite.AI — product and boundary analysis — https://www.unite.ai/?p=485866
-- Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-25
+- **S01** — TNW, $9m pre-seed announcement — https://thenextweb.com/news/evos-9m-pre-seed-autonomous-operators-physical-economy — 2026-10-14 — third-party reporting — supports V001
+- **S02** — Forbes, original report on industrial businesses — https://forbes.com/sites/davidprosser/2026/10/14/startup-evos-raises-funding-to-target-industrial-businesses — 2026-10-14 — third-party reporting — supports V002, V005
+- **S03** — Commercial Carrier Journal, product and operation detail — https://www.ccjdigital.com/technology/artificial-intelligence/article/15838211/evos-autonomous-freight-software-learns-from-your-team — trade press — supports V007, V009
+- **S04** — Evos funding post — https://getevos.ai/resources/blog/evos-raises-9m — 2026-10 — primary source — supports V001
+- **S05** — Unite.AI, product and boundary analysis — https://www.unite.ai/?p=485866 — secondary analysis — context only
+- **S06** — Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-25 — provenance only
+- **S07** — Evos website — https://getevos.ai — accessed 2026-11-25 as recorded in the original research — primary source — supports V003, V004, V005, V006, V008, V009
 
 ---
 

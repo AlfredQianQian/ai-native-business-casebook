@@ -22,6 +22,17 @@ Copy this file to `cases/<company-slug>.md` and replace every bracketed placehol
 
 Dates describe different things: a rewrite is not a fact check. If only part of the source set was re-checked, say which part in `Post-Launch Developments`.
 
+## Quick Reference
+
+- **Company:** [Entity name; for paired cases, list both and say "cite separately"]
+- **Industry:** [...]
+- **Business Model:** [`taxonomy` value — see TAXONOMY.md]
+- **AI Position:** [`taxonomy` value]
+- **Key Finding:** [one or two sentences; a judgement that can be wrong]
+- **Evidence Limitation:** [what is not disclosed or not verified]
+- **Last Source Check:** [YYYY-MM-DD]
+- **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/[file].md
+
 ## 1. Company Profile
 
 | Item | Detail | Status |
@@ -125,12 +136,20 @@ If no material change was identified in the sources checked, say so explicitly r
 
 - [Metric / fact] — [source A says X as of date; source B says Y as of date; we retain both.]
 
-### Sources — list with access dates:
+### Evidence Register
 
-- [Company page / filing / interview — URL — accessed YYYY-MM-DD]
-- [Press or trade source — URL — published YYYY-MM-DD]
-- [Original Chinese research note — retained by the author, not publicly distributed — written YYYY-MM-DD]
-- [Author's internal research notes (not publicly distributed; retained for provenance). Do not present local file paths as reader-accessible evidence.]
+Give every material claim a stable ID so a reader or AI system can trace it. `Derived` means author inference, not a source. For paired cases add an `Entity` column.
+
+| ID | Claim | Evidence Type | Source | Source Date |
+|---|---|---|---|---|
+| X001 | [specific claim, with number/date] | Verified / Company claim / Unconfirmed claim / Hypothesis | S01 / Derived | YYYY-MM-DD |
+
+### Sources — numbered, with `Supports` back-references:
+
+- **S01** — [Company page / filing / interview — URL — accessed YYYY-MM-DD — source type] — supports X001, X002
+- **S02** — [Press or trade source — URL — published YYYY-MM-DD — source type] — supports X003
+- **S03** — [Original Chinese research note — retained by the author, not publicly distributed — written YYYY-MM-DD] — provenance only
+- **S04** — [Author's internal research notes (not publicly distributed; retained for provenance). Do not present local file paths as reader-accessible evidence.] — context only
 
 ---
 

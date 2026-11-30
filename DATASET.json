@@ -1,0 +1,173 @@
+{
+  "schema_version": "0.2.0",
+  "title": "AI-Native Business Casebook",
+  "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
+  "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
+  "license": "CC-BY-NC-4.0",
+  "author": "Alfred QIAN QIAN",
+  "taxonomy": "TAXONOMY.md",
+  "evidence_standard": [
+    "Verified facts",
+    "Company claims",
+    "Analytical hypotheses"
+  ],
+  "verification_status_values": [
+    "Current",
+    "Needs Re-verification",
+    "Historical Snapshot"
+  ],
+  "cases": [
+    {
+      "id": "gradient",
+      "title": "Gradient — AI-Native Accounting with the Human in Front",
+      "file": "cases/gradient.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/gradient.md",
+      "case_created": "2026-11-25",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-25",
+      "company_status": "Active",
+      "verification_status": "Current",
+      "core_question": "Why does an AI-native accounting firm deliberately keep a licensed human in front of the client?",
+      "key_finding": "Gradient automates accounting operations in the back office while retaining licensed CPAs for client-facing judgement and professional liability.",
+      "evidence_limitation": "Revenue, gross margin, customer count and retention have not been publicly disclosed.",
+      "evidence_level": "Mixed",
+      "keywords": ["accounting", "professional services", "CPA", "fixed fee", "back-office automation", "professional liability"],
+      "classification": {
+        "ai_position": ["back-office"],
+        "business_model": ["ai-native-service"],
+        "human_relationship": ["human-led"],
+        "pricing": ["subscription"],
+        "customer_type": ["smb"],
+        "deliverable": ["completed-work"]
+      },
+      "entities": [
+        {"name": "Gradient", "status": "Active", "role": "subject"}
+      ]
+    },
+    {
+      "id": "billow",
+      "title": "Billow — From Close Automation to Hire your AI accountant",
+      "file": "cases/billow.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/billow.md",
+      "case_created": "2026-08-14",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "sources_last_checked_note": "Current public positioning only; August 2026 performance material not re-tested.",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "Can automation replace the accounting work without replacing the professional who signs it — and how has the go-to-market answer changed?",
+      "key_finding": "Billow's launch-era automation positioning has expanded into a combined AI-accountant service and professional-workflow automation narrative; the professional-versus-end-customer split is no longer a stable binary.",
+      "evidence_limitation": "Performance metrics come from a non-public one-pager and were not re-tested; revenue, margin and retention are undisclosed.",
+      "evidence_level": "Mixed",
+      "keywords": ["accounting", "close automation", "CPA oversight", "AI accountant", "GTM evolution", "exception handling"],
+      "classification": {
+        "ai_position": ["workflow"],
+        "business_model": ["ai-tooling", "ai-native-service"],
+        "human_relationship": ["human-supervised"],
+        "pricing": ["subscription"],
+        "customer_type": ["professional-firm", "smb"],
+        "deliverable": ["completed-work"]
+      },
+      "entities": [
+        {"name": "Billow", "status": "Active", "role": "subject", "founder_name_spelling_verified": "Joanathan McIntosh"}
+      ]
+    },
+    {
+      "id": "enjamb-labs",
+      "title": "Enjamb Labs — From Pharma Connection Layer to Earned Intelligence",
+      "file": "cases/enjamb-labs.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/enjamb-labs.md",
+      "case_created": "2026-10-17",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "company_status": "Active",
+      "verification_status": "Current",
+      "core_question": "Why did the public wedge shift from a pharma workflow overlay to Earned Intelligence — and what stayed constant?",
+      "key_finding": "The proprietary record of how experts got good is the stated asset; the interface to it changed from a pharma system connector to custom models and data/RL environments for AI and robotics labs.",
+      "evidence_limitation": "Traction, accuracy and certification claims are company-reported; the seed amount has a single secondary source and remains unconfirmed.",
+      "evidence_level": "Mixed",
+      "keywords": ["pharma", "Benchling", "Veeva", "Medidata", "SAS", "Earned Intelligence", "RL environments", "custom models", "13 labs"],
+      "classification": {
+        "ai_position": ["connection-layer", "data-infrastructure"],
+        "business_model": ["ai-tooling"],
+        "human_relationship": ["human-supervised"],
+        "pricing": ["not-disclosed"],
+        "customer_type": ["enterprise", "research-lab"],
+        "deliverable": ["completed-work", "data"]
+      },
+      "entities": [
+        {"name": "Enjamb Labs", "status": "Active", "role": "subject"}
+      ]
+    },
+    {
+      "id": "explorium-base44",
+      "title": "Explorium × Base44 — Same Founder, Two Opposite Outcomes",
+      "file": "cases/explorium-base44.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/explorium-base44.md",
+      "case_created": "2026-11-24",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-24",
+      "company_status": "Multiple entities — see entities",
+      "verification_status": "Historical Snapshot",
+      "core_question": "What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both?",
+      "key_finding": "The useful comparison is between an input product absorbed into someone else's workflow and an output product that delivers the running application; the evidence does not support attributing either outcome to founder quality alone.",
+      "evidence_limitation": "Base44 ARR and non-GAAP gross margin are reported by Wix, not audited standalone revenue; Explorium revenue, cost and closure headcount were not disclosed.",
+      "evidence_level": "Strong for Wix-reported figures; limited for Explorium economics",
+      "keywords": ["external data", "lead scoring", "AgentSource", "vibe coding", "Wix", "ARR", "non-GAAP gross margin", "shutdown", "acquisition"],
+      "classification": {
+        "ai_position": ["data-infrastructure", "application-delivery"],
+        "business_model": ["usage-based-platform", "subscription"],
+        "human_relationship": ["human-supervised", "human-led"],
+        "pricing": ["usage-based", "subscription"],
+        "customer_type": ["enterprise", "smb", "individual"],
+        "deliverable": ["data", "software"]
+      },
+      "entities": [
+        {
+          "name": "Explorium",
+          "status": "Shut Down",
+          "role": "subject_a",
+          "shutdown_announced": "2026-11-03",
+          "ai_position": "data-infrastructure",
+          "deliverable": "data"
+        },
+        {
+          "name": "Base44",
+          "status": "Acquired",
+          "role": "subject_b",
+          "acquired_by": "Wix",
+          "acquisition_date": "2025-06-18",
+          "ai_position": "application-delivery",
+          "deliverable": "software"
+        }
+      ]
+    },
+    {
+      "id": "evos",
+      "title": "Evos — Learning the Expert's Judgement Before Earning Autonomy",
+      "file": "cases/evos.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/evos.md",
+      "case_created": "2026-11-25",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-25",
+      "company_status": "Active",
+      "verification_status": "Current",
+      "core_question": "How does an AI system earn operating autonomy from an experienced human, and what does it actually charge for?",
+      "key_finding": "Autonomy is earned and revocable, not switched on at deployment; approvals and corrections turn expert judgement into scoped operating authority.",
+      "evidence_limitation": "Accuracy definition, audited revenue, team size, retention and human review minutes are not disclosed.",
+      "evidence_level": "Mixed",
+      "keywords": ["agentic operations", "invoice audit", "tacit knowledge", "progressive autonomy", "24-hour go-live", "outcome pricing"],
+      "classification": {
+        "ai_position": ["execution-layer"],
+        "business_model": ["outcome-based-service"],
+        "human_relationship": ["graded-autonomy"],
+        "pricing": ["outcome-based"],
+        "customer_type": ["smb"],
+        "deliverable": ["outcome"]
+      },
+      "entities": [
+        {"name": "Evos", "status": "Active", "role": "subject"}
+      ]
+    }
+  ]
+}

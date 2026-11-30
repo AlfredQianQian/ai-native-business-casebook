@@ -14,6 +14,17 @@
 | Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
 | Provenance | Converted from the author's original Chinese research notes and cross-check report; non-public notes are labelled below. |
 
+## Quick Reference
+
+- **Company:** Gradient
+- **Industry:** AI-native accounting for US startups
+- **Business Model:** `ai-native-service` — fixed monthly fee, no hourly billing
+- **AI Position:** `back-office` — licensed CPA faces the client and signs
+- **Key Finding:** Gradient automates accounting operations in the back office while retaining licensed CPAs for client-facing judgement and professional liability.
+- **Evidence Limitation:** Revenue, gross margin, customer count and retention have not been publicly disclosed.
+- **Last Source Check:** 2026-11-25
+- **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/gradient.md
+
 ## 1. Company Profile
 
 | Item | Detail | Status |
@@ -131,15 +142,33 @@ The Gradient–Billow comparison in Section 7 is therefore a **launch-era contra
 
 - **Close time** — Tech Funding News (Oct 2026): same-day close; current website (2026-11-24): five business days. The case uses the website figure and records both.
 
+### Evidence Register
+
+Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
+
+| ID | Claim | Evidence Type | Source | Source Date |
+|---|---|---|---|---|
+| G001 | $4M pre-seed financing, October 2026 | Verified | S02 | 2026-10-20 |
+| G002 | Investor list: VentureFriends, Acadian, TinyVC, Heartfelt, Kima | Verified | S02 | 2026-10-20 |
+| G003 | Starting price $500/month; no setup fee, no hourly billing | Verified | S01 | 2026-11-24 |
+| G004 | Five-business-day close commitment | Verified (published text) | S01 | 2026-11-24 |
+| G005 | More than $40M in transactions reconciled | Company claim | S02 | 2026-10-20 |
+| G006 | Team experience with 300+ startups — not Gradient customer count | Company claim | S01 | 2026-11-24 |
+| G007 | Founder identities and prior roles | Verified | S02 | 2026-10-20 |
+| G008 | Team of 7 at reporting date | Verified | S02 / S03 | 2026-10-20 |
+| G009 | Under-one-hour onboarding | Company claim | S01 | 2026-11-24 |
+| G010 | Customer data not used for model training | Company claim | S01 | 2026-11-24 |
+| G011 | Bench ceased operations 2024-12-27 after $113M raised | Verified | S04 | 2024-12-27 |
+| G012 | Fixed-fee economics depend on CPA hours per client | Hypothesis | Derived | 2026-11-25 |
+
 ### Sources
 
-- Gradient service and pricing page — https://withgradient.co/startup — accessed 2026-11-24/25
-- Gradient homepage — https://withgradient.co/ — accessed 2026-11-24
-- Tech Funding News, exclusive funding report and founder interviews — https://techfundingnews.com/exclusive-gradient-raises-4m-ai-native-accounting-firm-us-startups — October 2026
-- PitchBook public company profile (team of 7) — https://pitchbook.com/profiles/company/1168753-78 — accessed 2026-11-25
-- TechCrunch, Bench shutdown — 2024-12-27 — cited via cross-check report
-- Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-25
-- Billow social discussion archive — 33 comments on the original Xiaohongshu post (author-retained screenshot archive, not publicly distributed; not an independently verified industry fact)
+- **S01** — Gradient startup service and pricing page — https://withgradient.co/startup — accessed 2026-11-24/25 — primary source — supports G003, G004, G006, G009, G010
+- **S02** — Tech Funding News, exclusive funding report and founder interviews — https://techfundingnews.com/exclusive-gradient-raises-4m-ai-native-accounting-firm-us-startups — published 2026-10-20 — third-party reporting — supports G001, G002, G005, G007, G008
+- **S03** — PitchBook public company profile (team of 7) — https://pitchbook.com/profiles/company/1168753-78 — accessed 2026-11-25 — third-party database — supports G008
+- **S04** — TechCrunch, Bench shutdown — 2024-12-27 — third-party reporting — supports G011
+- **S05** — Author's internal research notes, including the original Chinese research note and cross-check report (not publicly distributed; retained for provenance) — written 2026-11-25 — provenance only
+- **S06** — Billow social discussion archive — 33 comments on the original Xiaohongshu post (author-retained screenshot archive, not publicly distributed; not an independently verified industry fact) — context only
 
 ---
 

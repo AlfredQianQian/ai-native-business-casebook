@@ -1,0 +1,68 @@
+# Cross-Case Analysis — Descriptive Comparison
+
+This file compares the **current five cases**. It is deliberately descriptive: with five cases (six company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
+
+Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.json`](DATASET.json).
+
+## 1. Comparison table
+
+| Entity | AI position | Human role | Main constraint | Value capture path |
+|---|---|---|---|---|
+| Gradient | `back-office` | `human-led` — CPA judgement and signature | Professional liability and CPA hours per client | Sells finished work; keeps the licensed human as the trust-bearing interface |
+| Billow (launch) | `workflow` | `human-supervised` — exception review | Exception rate and integration maintenance | Sells automation into the professional's workflow |
+| Billow (current) | `workflow` + direct service | `human-supervised` — CPA oversight claimed | Same, plus a second go-to-market motion | Combines tool positioning with an AI-accountant service narrative |
+| Enjamb (launch) | `connection-layer` | `human-supervised` — pharma specialists | Validation, access and trust in closed systems | Sells the path into systems the customer will not replace |
+| Enjamb (current) | `data-infrastructure` | `human-supervised` | Proprietary expert record; buyer shift to labs | Sells custom models, data, environments and evals |
+| Explorium | `data-infrastructure` | `human-supervised` — analysts and sales teams | Value must be proved inside somebody else's workflow | Sells an input to a customer decision |
+| Base44 | `application-delivery` | `human-led` — customer operates the result | Inference cost per unit of use | Sells the running artefact by subscription plus credits |
+| Evos | `execution-layer` | `graded-autonomy` — earned and revocable | Stale rules, exception drift and human review minutes | Sells a completed operational outcome by task / role / function |
+
+## 2. Where AI captures economic value — a working question
+
+The most useful question emerging from these cases is:
+
+> **Where does AI capture economic value in an AI-native business — by replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome?**
+
+The current cases illustrate five different answers without proving that any one is superior:
+
+1. **Augmenting a professional whose responsibility cannot be automated** — Gradient. The scarce asset is the licensed human willing to sign.
+2. **Automating inside a professional workflow** — Billow. The economic variable is how much work closes without human exception handling.
+3. **Connecting systems the customer refuses to migrate** — Enjamb at launch. Institutional inertia becomes the entry ramp.
+4. **Supplying an input to someone else's decision** — Explorium. Value depends on lift inside a workflow the vendor does not own.
+5. **Delivering the outcome directly** — Base44 and Evos. One sells software, the other sells completed operations; both carry usage or delivery cost inside the price.
+
+These are **descriptions of mechanisms**, not a ranking. The sample contains too few companies, no matched cohorts, and no audited unit economics for most entities.
+
+## 3. Observations bounded by this sample
+
+- **Human responsibility does not disappear when AI enters the workflow.** It moves. Gradient keeps it in front, Billow retains CPA oversight, Enjamb keeps specialist approval, and Evos makes it a gate that governs autonomy. Only Base44 places the artefact directly with the user, and its invoice cost still appears in gross margin.
+- **Pricing follows what is delivered.** Fixed monthly fees appear where the deliverable is professional work; usage credits where the deliverable is a tool; task / role tiers where the deliverable is an operation. This is an observed alignment in five cases, not a general rule.
+- **Positioning is not a stable classification input.** Billow and Enjamb both changed their public story within months. Any taxonomy row therefore carries a date, and a change creates a second row rather than overwriting the first.
+- **A negative case prevents a success-only narrative.** Explorium's closure and Base44's growth under Wix are kept together precisely so that outcome cannot be reduced to one founder trait. The public evidence supports structural differences, not a causal proof.
+- **The most transferable single observation comes from Evos:** autonomy is earned and revocable, not switched on at deployment. This is a design principle visible in one case, not an industry finding.
+
+## 4. What this sample does NOT support
+
+- Which AI-native model achieves better margins at scale.
+- Whether professional firms or end customers are the better buyer.
+- Whether AI position correlates with valuation or growth.
+- Whether the companies described will sustain their current economics.
+- Any causal claim about why Explorium shut down or why Base44 grew.
+
+Each of these needs more cases, comparable definitions, and audited financial evidence.
+
+## 5. Research questions for future cases
+
+As the collection grows, add cases that help answer:
+
+1. Which business models remain dependent on scarce licensed humans, and which remove that dependency?
+2. How does the exception rate affect delivered margin in workflow automation?
+3. When does a connection layer become a durable asset versus a maintenance burden?
+4. How does pricing shift as autonomy moves from supervised to graded?
+5. In input products, how is value measured inside the customer's workflow — and who captures it?
+
+Do not promote these from questions to findings until the sample and evidence standards support it.
+
+---
+
+*Prepared by Alfred QIAN QIAN — [LinkedIn](https://www.linkedin.com/in/qqian/). Licensed under [CC BY-NC 4.0](LICENSE).*

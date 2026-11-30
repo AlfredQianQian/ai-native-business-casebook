@@ -1,0 +1,94 @@
+# AI-Native Business Taxonomy
+
+A controlled vocabulary for describing cases consistently as the collection grows. Tags are **descriptive**, not evaluative: assigning `back-office` or `outcome-based` does not imply that a model is better or that a business works.
+
+Use these values in `INDEX.md`, `DATASET.json`, and each case's `Quick Reference`. Where a company spans two categories, record one `primary` value and one or more `secondary` values; explain the reason in the case.
+
+## 1. AI Position in the Value Chain (`ai_position`)
+
+| Value | Meaning |
+|---|---|
+| `back-office` | AI performs internal work; the client interacts with a human |
+| `workflow` | AI works inside the professional's own workflow |
+| `connection-layer` | AI connects existing systems without replacing them |
+| `execution-layer` | AI performs operating tasks inside the customer's systems |
+| `application-delivery` | AI produces and runs the artefact the customer buys |
+| `data-infrastructure` | AI-enabled data is an input to someone else's decision |
+| `end-to-end` | AI covers the full process from request to delivered result |
+
+## 2. Business Model (`business_model`)
+
+| Value | Meaning |
+|---|---|
+| `ai-native-service` | Service delivered by an AI-native organisation, with humans retaining judgement |
+| `ai-enabled-service` | Existing service model with AI improving delivery cost or speed |
+| `ai-tooling` | Automation sold to professionals or enterprises |
+| `usage-based-platform` | Access metered by calls, credits, or volume |
+| `subscription` | Recurring access to a product |
+| `outcome-based-service` | Charged against a task, role, or completed outcome |
+
+## 3. Human Relationship (`human_relationship`)
+
+| Value | Meaning |
+|---|---|
+| `human-led` | A named human owns judgement and responsibility; AI supports |
+| `human-supervised` | AI acts; humans review exceptions or outputs |
+| `graded-autonomy` | Autonomy is earned progressively and remains revocable |
+| `ai-led` | AI acts within a scoped domain with limited human intervention |
+
+## 4. Pricing (`pricing`)
+
+| Value | Meaning |
+|---|---|
+| `subscription` | Fixed recurring fee |
+| `usage-based` | Credits, calls, or metered consumption |
+| `outcome-based` | Task, role, or result based |
+| `transaction-based` | Fee tied to a transaction or processed value |
+| `not-disclosed` | No reliable public price available |
+
+## 5. Customer Type (`customer_type`)
+
+| Value | Meaning |
+|---|---|
+| `enterprise` | Large organisations |
+| `smb` | Small and mid-size businesses |
+| `individual` | Individual users or founders |
+| `professional-firm` | Accountancy, law, audit, or similar firms |
+| `research-lab` | AI / robotics or R&D laboratories |
+
+## 6. Deliverable (`deliverable`)
+
+| Value | Meaning |
+|---|---|
+| `software` | A tool or running application |
+| `completed-work` | Finished professional work product |
+| `decision` | An input to a customer decision |
+| `outcome` | An operational result completed on the customer's behalf |
+| `data` | Records, environments, or evaluations |
+
+## Current case mapping
+
+| Case / entity | AI position | Business model | Human relationship | Pricing | Customer | Deliverable |
+|---|---|---|---|---|---|---|
+| Gradient | `back-office` | `ai-native-service` | `human-led` | `subscription` | `smb` | `completed-work` |
+| Billow — launch | `workflow` | `ai-tooling` | `human-supervised` | `not-disclosed` | `professional-firm` | `completed-work` |
+| Billow — current | `workflow` (+ front-office service) | `ai-tooling` + `ai-native-service` | `human-supervised` | `subscription` | `professional-firm`, `smb` | `completed-work` |
+| Enjamb — launch | `connection-layer` | `ai-tooling` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` |
+| Enjamb — current | `data-infrastructure` | `usage-based-platform`¹ | `human-supervised` | `not-disclosed` | `research-lab` | `data` |
+| Explorium | `data-infrastructure` | `usage-based-platform` | `human-supervised` | `usage-based` | `enterprise` | `data` |
+| Base44 | `application-delivery` | `subscription` | `human-led` | `subscription`, `usage-based` | `smb`, `individual` | `software` |
+| Evos | `execution-layer` | `outcome-based-service` | `graded-autonomy` | `outcome-based` | `smb` | `outcome` |
+
+¹ Enjamb's current revenue model is **not disclosed**. `usage-based-platform` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. Do not read it as a revenue claim.
+
+## Rules for use
+
+1. Assign tags from **public evidence at `sources_last_checked`**, not from the company's self-description alone.
+2. A positioning change creates a second tag row with a date, as with Billow and Enjamb — it does not erase the earlier row.
+3. For paired cases, classify each entity separately; see Explorium and Base44 above.
+4. Do not aggregate tags into rankings. Cross-case patterns belong in `CROSS_CASE_ANALYSIS.md` and must stay descriptive until the sample supports more.
+5. When adding a tag that is not in this vocabulary, add it to this file first with a definition and the date introduced.
+
+---
+
+*Prepared by Alfred QIAN QIAN — [LinkedIn](https://www.linkedin.com/in/qqian/). Licensed under [CC BY-NC 4.0](LICENSE).*

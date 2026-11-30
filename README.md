@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v0.1.0 — opening set of five cases.** One evidence standard, one case template, five researched cases. Cross-case pattern analysis is deliberately deferred until the sample is large enough to support it.
+> **Status: v0.2.0 — five cases with a traceability layer.** One evidence standard, one case template, five researched cases, plus a taxonomy, entity index, structured dataset, machine-reading entry point, and a descriptive cross-case comparison. Cross-case conclusions beyond description are deliberately deferred until the sample is large enough to support them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
@@ -35,7 +35,7 @@ Operational rules that apply across all cases:
 
 ## Case structure
 
-Each case follows ten modules plus a falsifiability check, a post-launch watch note, and a source register:
+Each case opens with a **Quick Reference** (company, industry, taxonomy tags, key finding, evidence limitation, last source check, canonical URL) and follows ten modules plus a falsifiability check, a post-launch watch note, and a source register:
 
 1. **Company Profile** — entity, founders, stage, funding, team, status
 2. **Problem & Market** — the actual job to be done, with the buyer's context
@@ -46,7 +46,7 @@ Each case follows ten modules plus a falsifiability check, a post-launch watch n
 7. **Competitive Landscape** — alternatives compared on delivery model, not buzzwords
 8. **Risks** — each tied to a basis and a level, with inference marked as such
 9. **Strategic Insights** — the transferable judgement, stated narrowly
-10. **Evidence Standard + Sources** — classification table, dated source list, conflicts
+10. **Evidence Standard + Sources** — classification table, an **Evidence Register** with stable claim IDs, numbered sources with `Supports` back-references, and recorded conflicts
 
 ### Dates and status fields
 
@@ -70,9 +70,20 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Explorium × Base44](cases/explorium-base44.md) | Enterprise data / AI app generation | What actually differs between a shutdown and a near-$250m ARR? | Explorium: Shut Down / Base44: Acquired | Historical Snapshot | 2026-11-24 |
 | [Evos](cases/evos.md) | AI operators for physical industries | How does an AI system earn autonomy from an experienced operator? | Active | Current | 2026-11-25 |
 
-Two cases make an intentional pairing. **Gradient** and **Billow** operate in the same industry but place AI on opposite sides of the client relationship: Gradient keeps the human in front and automates the back office; Billow sells automation directly to accounting firms. The comparison is more informative than either case alone.
+Two cases make an intentional pairing. **Gradient** and **Billow** operate in the same industry and at launch placed AI on opposite sides of the client relationship: Gradient kept the human in front and automated the back office; Billow sold automation to accounting firms. Billow's later "Hire your AI accountant" messaging means that contrast is now a **dated snapshot**, not a permanent taxonomy. The durable question is who owns the client relationship and who signs.
 
 A note on provenance: the Billow case was reconstructed from the author's dated research logs and published note rather than from a standalone final draft. It is included because the underlying sources were captured at the time, but it carries a re-verification flag. This is stated in the case itself.
+
+## Repository map
+
+| File | Purpose |
+|---|---|
+| [`INDEX.md`](INDEX.md) | Compact case and entity index with classification tags, keywords and canonical case links |
+| [`DATASET.json`](DATASET.json) | Structured metadata for programmatic retrieval, including two separate entities for the paired case |
+| [`TAXONOMY.md`](TAXONOMY.md) | Controlled vocabulary for AI position, business model, human relationship, pricing, customer and deliverable |
+| [`llms.txt`](llms.txt) | Low-cost machine-reading entry point; not a guarantee of AI indexing |
+| [`CROSS_CASE_ANALYSIS.md`](CROSS_CASE_ANALYSIS.md) | Descriptive comparison of the current cases, with explicit limits on what the sample supports |
+| [`CASE_TEMPLATE.md`](CASE_TEMPLATE.md) | Standard case structure for new additions |
 
 ## How to use this repository
 
@@ -80,6 +91,8 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 - Use `CASE_TEMPLATE.md` when adding a case. Keep the module order so cases remain comparable.
 - When a source contradicts a case, update the source register and the `sources_last_checked` date rather than silently changing a sentence.
 - New cases should be added only when there is enough public evidence to support at least three *Verified facts* and a clearly labelled set of claims.
+- For AI-assisted retrieval, start from `INDEX.md` or `DATASET.json`, then open the case's `Quick Reference` and `Evidence Register`. Do not treat a company-reported capability as a verified fact.
+- Cite the canonical case URL, not only the repository root. For the paired case, name the specific entity (Explorium or Base44).
 
 ## Scope and boundaries
 
@@ -97,7 +110,7 @@ In practical terms: use the skill to structure your own analysis of a company, a
 
 ## Citation
 
-A machine-readable [`CITATION.cff`](CITATION.cff) is included. If you reference a case in a paper or report, cite the specific case file together with its `sources_last_checked` date.
+A machine-readable [`CITATION.cff`](CITATION.cff) is included. If you reference a case in a paper or report, cite the specific case file together with its `sources_last_checked` date and, where useful, the relevant Evidence Register ID (for example `G005` for Gradient's reconciled transaction volume).
 
 ## Author
 
