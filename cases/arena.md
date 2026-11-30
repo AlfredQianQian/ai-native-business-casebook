@@ -43,9 +43,9 @@
 
 Buyers of AI models face a selection problem. Building an internal evaluation capability means constructing benchmarks, assembling test sets and writing scoring rules, taking weeks without a guarantee of correctness. Arena sells the output of that work as a service: a client submits a real use case and receives a comparative evaluation, or a vendor privately tests an unreleased model before launch.
 
-The supply side of the market is the model-release cycle. Because Arena charges per evaluation run rather than by subscription, its revenue is tied to how frequently labs release models and how confused enterprises become by the number of options. The source states this linkage explicitly as an analytical observation, not a disclosed company metric.
+The project began as Chatbot Arena, a 2023 UC Berkeley research effort by two doctoral students, Anastasios Angelopoulos and Wei-Lin Chiang, with professor Ion Stoica as advisor. It later took the name LMArena and then Arena. The free leaderboard supplies the raw material: a visitor submits a prompt, two anonymous models answer, the visitor picks the better answer without knowing which model produced it, and the vote is revealed only afterwards. The Series B announcement gives 350m sessions and 62m votes and describes the ranking as the industry's default reference point; an Arena post dated 2026-07 instead gives 700m conversations and 82m votes. The case keeps the announcement figures and flags the conflict, and no independent measurement of the "default reference point" claim is provided.
 
-Arena's free layer supplies the raw material. A visitor submits a prompt; two anonymous models answer; the visitor picks a better answer without knowing which model produced it; the vote is revealed only afterwards. The accumulated votes produce a ranking that the source describes as the industry's default reference point. No independent measurement of that claim is provided.
+Because Arena charges per evaluation run rather than by subscription, its revenue is tied to how frequently labs release models and how confused enterprises become by the number of options. The source states this linkage explicitly as an analytical observation, not a disclosed company metric.
 
 ## 3. Business Model
 
@@ -72,7 +72,7 @@ This is not a zero-marginal-cost software business. The gross-margin thesis in t
 | Agent Arena | Seven million sessions in its first five months | Company claim |
 | Human role | Voters supply preference ground truth; doctoral staff author methodology and review borderline cases | Verified as necessary; not automatable per the source |
 
-The AI does not replace the humans here; humans grade the AI. The substitution claimed in the source is of the client's own internal evaluation stack, not of Arena's staff. The AI's main internal role is grading assistance, which lowers the manual component of a labour-heavy process.
+Humans grade the AI here. Voters supply preference ground truth, and doctoral staff author the methodology and review borderline cases; the AI assists with grading, lowering the manual share of a labour-heavy process. The substitution the source describes is of the client's internal evaluation stack, not of Arena's staff.
 
 ## 5. Human Capital
 
@@ -85,8 +85,8 @@ The AI does not replace the humans here; humans grade the AI. The substitution c
 
 > **The company reports an annualised run-rate, not ARR. No audited revenue, gross margin, customer count or contract values are disclosed.**
 
-- $100m+ is a company-reported run-rate for June 2026, measured roughly eight to nine months after the paid product launched. The founder's insistence on "run-rate, not ARR" is recorded because per-run charges are not strictly recurring.
-- Each user question triggers two model calls paid for by Arena. This is a variable cost, not a fixed cost; the source warns against treating the business as zero-marginal-cost SaaS.
+- $100m+ is a company-reported run-rate for June 2026, measured roughly eight to nine months after the paid product launched. The founder insists on "run-rate, not ARR" because per-run charges are not strictly recurring. The $3.1b Series B valuation is an announcement figure and is not used as a revenue measure.
+- Each user question triggers two model calls paid for by Arena. That is a variable cost, not a fixed cost, and the source warns against treating the business as zero-marginal-cost SaaS.
 - The structural margin claim is that lower inference prices widen gross margin while methodology labour grows. No actual margin number is published.
 - Two potential revenue figures were explicitly rejected during research and are not used: an enterprise price band of $50k–$500k per year (secondhand rumour) and a customer count of 100 (a third-party estimate).
 
@@ -102,7 +102,7 @@ The AI does not replace the humans here; humans grade the AI. The substitution c
 | **OpenRouter** | Ranking by real call volume | Harder to game than voting |
 | **Frontier labs' internal eval teams** | Private data and synthetic judges | The most material demand risk: a lab that stops needing an external exam |
 
-The source identifies the referee identity as the least copyable asset. A leaderboard can be reproduced; the willingness of a lab to hand an unreleased model to a third party, and to trust that it will not leak, cannot be assumed.
+The source identifies the referee identity as the least copyable asset. A leaderboard can be reproduced. A lab's willingness to hand an unreleased model to a third party, and to trust that it will not leak, cannot be assumed.
 
 ## 8. Risks
 
@@ -117,14 +117,14 @@ The source identifies the referee identity as the least copyable asset. A leader
 
 ## 9. Strategic Insights
 
-1. **A free layer can be a factory.** Visitors believe they are testing models; the company collects a preference vote that becomes the input to a paid product. The cost of that data production is borne by the user.
-2. **Metered pricing links revenue to industry churn.** Selling exams rather than seats means growth follows model-release frequency. The founder's refusal to call it ARR is a correct description of the cash pattern.
-3. **Open methodology is a credibility device, not charity.** Publishing the ranking method and 375,000 data points allows audit; a leaderboard that can be inspected and survives inspection is worth more than an opaque one.
-4. **The referee cannot be funded by the players without a rule.** The source draws an explicit parallel to credit rating agencies and notes that the conflict of interest is structural, not a matter of individual misconduct. This question is described as unavoidable rather than resolved.
+1. A free layer can be a factory. Visitors believe they are testing models; the company collects a preference vote that becomes the input to a paid product. The user bears the cost of producing that data.
+2. Metered pricing links revenue to industry churn. Selling exams rather than seats means growth follows model-release frequency. The founder's refusal to call it ARR is a correct description of the cash pattern.
+3. Open methodology is a credibility device. Publishing the ranking method and 375,000 data points allows audit; a leaderboard that can be inspected and survives inspection is worth more than an opaque one.
+4. The referee cannot be funded by the players without a rule. The source draws an explicit parallel to credit rating agencies and treats the conflict of interest as structural rather than a matter of individual misconduct. The source calls the question unavoidable and leaves it unresolved.
 
 ## Post-Launch Developments
 
-> **Checked:** 2026-11-30 against the Series B announcement and same-day research release.
+> Checked on 2026-11-30 against the Series B announcement and same-day research release.
 
 | Area | At case creation | Current public positioning | Evidence |
 |---|---|---|---|
@@ -134,11 +134,11 @@ The source identifies the referee identity as the least copyable asset. A leader
 
 ## What Would Change My Assessment?
 
-- **An audited revenue figure with customer concentration** would turn a run-rate narrative into an observable business.
-- **An independent test of whether payment or private access affects rankings** would resolve the central structural risk in either direction.
-- **Disclosed gross margin after model API spend** would show whether falling inference costs actually accrue to Arena.
-- **A frontier lab discontinuing external evaluation**, or a credible call-volume competitor overtaking the vote-based board, would weaken the referee thesis.
-- **A reconciliation of the 62m/82m vote and 350m/700m session figures** would make the platform-scale claims usable as verified data.
+- An audited revenue figure with customer concentration would turn a run-rate narrative into an observable business.
+- An independent test of whether payment or private access affects rankings would resolve the central structural risk in either direction.
+- Disclosed gross margin after model API spend would show whether falling inference costs actually accrue to Arena.
+- A frontier lab discontinuing external evaluation, or a credible call-volume competitor overtaking the vote-based board, would weaken the referee thesis.
+- A reconciliation of the 62m/82m vote and 350m/700m session figures would make the platform-scale claims usable as verified data.
 
 ## 10. Evidence Standard + Sources
 

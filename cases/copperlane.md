@@ -43,9 +43,11 @@
 
 ## 2. Problem & Market
 
-Originating a mortgage in the United States is document-heavy and expensive. The reported figure for a single origination is **$11,800 according to the YC launch post** and **approximately $12,000 according to the company blog** — the two numbers are kept side by side rather than reconciled. A loan officer can spend about four hours on document review alone.
+Originating a mortgage in the United States is document-heavy and expensive. The YC launch post reports $11,800 per origination; the company blog reports approximately $12,000. Both figures are kept side by side rather than reconciled. A loan officer can spend about four hours on document review alone, the most expensive human step in the process.
 
-The addressable market is framed by the company as roughly eight million mortgages originated per year in the US, with a market above $2 trillion; the company blog puts the figure at $2.4 trillion. These are sector context figures cited by the company, not an independently verified serviceable market.
+Copperlane's product, Penny, takes that step: it reads borrower documents, checks them, chases missing items, drafts the explanation letter and hands the loan officer a clean file. The officer keeps the final decision. The company closed a $4.1m seed in June 2026 led by TQ Ventures. Both founders came to the problem through family: Athan Zhang's parents worked at Freddie Mac and Fannie Mae, and Brianna Lin's family is in housing finance. Zhang studied computer science at Princeton and was a quant developer at Five Rings; Lin studied computer science and real estate at Penn and worked as a Wall Street trader. They entered Y Combinator's Winter 2026 batch (W26) with separate projects, dissolved those partnerships within weeks and merged inside the batch.
+
+The company frames the addressable market as roughly eight million US mortgages a year, above $2 trillion, with the company blog giving $2.4 trillion. These are sector context figures cited by the company, not an independently verified serviceable market.
 
 ## 3. Business Model
 
@@ -71,7 +73,7 @@ The unit of sale is a step inside the lender's workflow, not a replacement of th
 | Human role | Final review and approval remain with the human loan officer | Verified as necessary |
 | System integration | Connects to the lender's existing borrower portal and systems without migration | Company claim |
 
-The strategic claim is that the AI takes the dirty work — read, verify, chase, write — which is exactly the class of task an agent handles well. The scarce human input is the final judgement and regulatory accountability, which the design deliberately does not automate.
+Penny handles the document work: reading statements and returns, checking them, chasing missing items and drafting explanation letters. The company assigns these to an agent. Final judgement and regulatory accountability stay with the human loan officer and are not automated.
 
 ## 5. Human Capital
 
@@ -82,7 +84,7 @@ The strategic claim is that the AI takes the dirty work — read, verify, chase,
 
 ## 6. Unit Economics
 
-> **The company has NOT disclosed ARR, gross margin, customer count, pricing, or contract terms. There is no revenue series to discuss.**
+> **The company has not disclosed ARR, gross margin, customer count, pricing or contract terms. There is no revenue series to discuss.**
 
 - The anchor figure is the per-origination cost: **$11,800 (YC launch post) vs ~$12,000 (company blog)**. Both are retained; the source conflict is not resolved.
 - The operating claim is that four hours of document review are compressed to minutes, reported by the company as **25× efficiency**. This is a company self-report, unaudited.
@@ -112,15 +114,15 @@ The strategic claim is that the AI takes the dirty work — read, verify, chase,
 
 ## 9. Strategic Insights
 
-1. **The fattest AI business can sit in the least glamorous process.** Copperlane targets one expensive, error-prone step of origination rather than the whole mortgage.
-2. **The unit economics are a scissors gap, not a productivity miracle.** Falling inference cost against rising human wages is the mechanism; the company keeps the API-cost slice while the lender keeps the rest of the saving.
-3. **The moat is domain knowledge plus placement, not the model.** Freddie/Fannie rules, explanation-letter conventions and direct integration into lender systems are inherited and operational; the source itself concedes the moat is not deep.
-4. **Selling quality and speed, not replacement.** By leaving the final decision with a human, Penny is positioned as a quality-of-life tool for the loan officer rather than a substitute lender — a design that also manages regulatory risk.
-5. **An origin story can be an asset.** Being the first company born from an in-batch YC merger is a reported fact used as trust and differentiation signalling, not evidence of a technical edge.
+1. Copperlane targets one expensive, error-prone step of origination instead of the whole mortgage: document review and file preparation. That single step carries most of the labour cost.
+2. Falling inference cost against rising loan-officer wages is the mechanism. The company keeps the API-cost slice; the lender keeps the rest of the saving.
+3. Freddie/Fannie rules, explanation-letter conventions and direct integration into lender systems are the stated barriers. The source concedes the moat is not deep.
+4. Penny leaves the final decision with the loan officer and is sold as a quality-and-speed tool. The design also manages regulatory risk.
+5. YC's blog and the Penn student paper report that Copperlane was the first company formed from an in-batch merger. The company uses that story as trust and differentiation signalling; the sources show no technical edge from it.
 
 ## Post-Launch Developments
 
-> **Checked:** 2026-11-30 against the YC launch post, the company blog and seed-round coverage.
+> Checked 2026-11-30 against the YC launch post, the company blog and seed-round coverage.
 
 | Area | At case creation | Current public positioning | Evidence |
 |---|---|---|---|
@@ -131,11 +133,11 @@ The strategic claim is that the AI takes the dirty work — read, verify, chase,
 
 ## What Would Change My Assessment?
 
-- **A disclosed pricing model and audited revenue** would move this from a claim-based case to an observable business model.
-- **Independent measurement of minutes-per-file and the human rework rate** would upgrade the 25× figure from company claim to verified fact.
-- **A named lender with a disclosed contract value** would confirm the embedded-volume claim.
-- **A single reconciled origination-cost figure from the company** would resolve the $11,800 / $12,000 conflict.
-- **Automation of the final credit decision** would change both the risk profile and the AI-position taxonomy, overturning the "human signs off" thesis.
+- A disclosed pricing model and audited revenue would move this from a claim-based case to an observable business model.
+- Independent measurement of minutes-per-file and the human rework rate would upgrade the 25× figure from company claim to verified fact.
+- A named lender with a disclosed contract value would confirm the embedded-volume claim.
+- A single reconciled origination-cost figure from the company would resolve the $11,800 / $12,000 conflict.
+- Automation of the final credit decision would change both the risk profile and the AI-position taxonomy, overturning the "human signs off" thesis.
 
 ## 10. Evidence Standard + Sources
 

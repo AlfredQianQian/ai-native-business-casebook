@@ -41,9 +41,9 @@
 
 ## 2. Problem & Market
 
-Professional video production is slow and expensive. The company claims to cut enterprise video production cost to 3% of the previous level, a 97% reduction, with no baseline disclosed (founder claim, unaudited). The reported ARR sequence is approximately $200M at end-2025, $500M in 2026-06, $700M in 2026-08 and above $1B in 2026-09. "Eighteen months from platform launch to $1B ARR" is the founder's own framing, counted from 2025-03 rather than from the 2023 founding.
+Professional video production is slow and expensive. Founder Alex Mashrabov is a former Snap executive; his company AI Factory built Snapchat's Cameos before Snap acquired it for $166M (verified as reported). The browser platform launched in 2025-03 (verified as published). The company claims 32M creator users, close to 1M paying subscribers and 390 of the Fortune 500 (company claims, unaudited). It also reports that subscriptions fell from more than 90% of revenue to roughly 60% as the API line grew (company claim).
 
-These figures describe a market opportunity as claimed by the company; they are not a verified measure of the generative-video market.
+The company claims to cut enterprise video production cost to 3% of the previous level, a 97% reduction, with no baseline disclosed (founder claim, unaudited). Its reported ARR sequence runs approximately $200M at end-2025, $500M in 2026-06, $700M in 2026-08 and above $1B in 2026-09 (company claim, unaudited). The company defines that $1B run rate as the latest four weeks of revenue multiplied by 13, explicitly not trailing-twelve-month revenue (company's own definition). "Eighteen months from platform launch to $1B ARR" is the founder's framing, counted from the 2025-03 launch; the company was founded in 2023. In 2026-08 it raised a $400M Series B led by DST Global at a reported $5.4B post-money valuation (company claim / media-cited, unaudited). These figures remain company claims, not a verified measure of the generative-video market.
 
 ## 3. Business Model
 
@@ -68,7 +68,7 @@ The progression from a $20 light subscription to multimillion-dollar enterprise 
 | Human role | Enterprise buyers supply briefs and approvals; humans remain accountable for published creative work | Analytical hypothesis based on the described workflow |
 | Moat | Coordinating multiple models under one brief, not model ownership | Hypothesis |
 
-The notes describe the deep asset as the workflow that makes a set of models produce a coherent film from a single brief. The cost is dependency on Google, ByteDance and others that are simultaneously suppliers and competitors. The reported shutdown of Sora is described as an unexpected demand windfall; that is a company/media claim, not a verified causal attribution.
+The claimed asset is the workflow that turns a single brief into a coherent film across several models. The dependency is on Google, ByteDance and others that act as both suppliers and competitors. The reported shutdown of Sora is described as an unexpected demand windfall; that is a company/media claim, not a verified causal attribution.
 
 ## 5. Human Capital
 
@@ -86,7 +86,7 @@ The notes describe the deep asset as the workflow that makes a set of models pro
 - Gross margin is claimed at roughly 80% after the switch from closed pay-per-call models to fine-tuned open models. No cost line or accounting basis is disclosed.
 - The 97% production-cost reduction is a company claim with no stated baseline.
 - Revenue mix is claimed as more than 60% subscription, the remainder API usage-based; 300% enterprise NRR is claimed with no cohort definition.
-- The "cost scissors" — falling inference cost against rising professional video wages — is the author's analytical framing, not a reported metric.
+- The "cost scissors" describes falling inference cost against rising professional video wages. This is the author's analytical framing, not a reported metric.
 
 **Verification needed:** audited ARR; gross margin by product line; compute cost per generated video and by model; NRR cohort definition; enterprise ACV; revenue share of the largest accounts; terms of access to third-party models.
 
@@ -113,10 +113,10 @@ The notes describe the deep asset as the workflow that makes a set of models pro
 
 ## 9. Strategic Insights
 
-1. **Orchestration is a real value layer when models are interchangeable and the workflow is not.** The moat claim is coordination under one brief, not model quality.
-2. **Where capability is sourced is a P&L decision.** Margin turned only after the model-sourcing approach changed; that is an operating decision, not a technical detail.
-3. **Not owning the model removes capex and creates concentration.** The same partners that supply the capability can compete with the layer built on top of it.
-4. **The leverage is in orchestration, not headcount.** With several hundred employees, this is not a one-person case; the internal notes explicitly flag that misreading.
+1. The models are interchangeable; the workflow is what the company claims as its own. The moat claim rests on coordinating several models under one brief. Model quality comes from the vendors.
+2. Sourcing decisions show up in gross margin. Margin turned positive only after the company moved from closed pay-per-call models to fine-tuned open models; that is an operating decision with no disclosed cost line.
+3. Renting the model cuts capex and concentrates supplier risk. The same partners that supply the capability can compete with the layer built on top of it.
+4. Orchestration is the claimed leverage. The company employs several hundred people, including an enterprise sales team of fewer than 20 (company claim).
 
 ## Post-Launch Developments
 
@@ -131,10 +131,10 @@ The notes describe the deep asset as the workflow that makes a set of models pro
 
 ## What Would Change My Assessment?
 
-- **Audited revenue and margin statements** would convert the ARR sequence from company claim to verified fact.
-- **Disclosed model-access agreements** would quantify the supplier/competitor risk rather than leaving it as inference.
-- **Evidence that the proprietary layer outperforms the rented models** would change the "orchestration, not model" thesis.
-- **A public restatement of the ARR sequence** would require reopening the growth record; the current figures are not an audited series.
+- Audited revenue and margin statements would move the ARR sequence from company claim to verified fact.
+- Disclosed model-access agreements would put a number on the supplier/competitor risk.
+- Evidence that the proprietary layer outperforms the rented models would change the "orchestration, not model" thesis.
+- A public restatement of the ARR sequence would require reopening the growth record; the current figures do not form an audited series.
 
 ## 10. Evidence Standard + Sources
 

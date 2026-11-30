@@ -33,7 +33,7 @@
 | Company | Unbabel — enterprise translation / LangOps, Lisbon | Verified (press + company integration documentation) |
 | Founded | 2013, Lisbon; reported as the first Portuguese company admitted to Y Combinator (W14) | Verified as reported |
 | Founders | Vasco Pedro (CEO) plus four others; five founders at formation | Verified as reported (aggregator) |
-| Founder age | Not disclosed in any located source | Disclosure gap — not estimated |
+| Founder age | Not disclosed in any located source | Disclosure gap, not estimated |
 | Funding | About $91m cumulative, including a $23m Series B (2018) and a $60m Series C (2019) led by Point72; a separate account says over $100m | Conflicting — see §10 |
 | Peak valuation | About €300m (2025) | Verified as reported |
 | Product shape | Plugin embedded in Zendesk, Salesforce and Intercom; per-segment quality score routes output either straight to the customer or to a human post-editor | Verified as published |
@@ -42,9 +42,9 @@
 
 ## 2. Problem & Market
 
-In 2013 the translation market had a stable shape: machine translation was cheap but unreliable, and professional translation was reliable but expensive. Enterprises running multilingual customer support could not use raw MT output, so they bought a human-in-the-loop layer. Unbabel's wedge was the measurement and routing of that gap: a segment was machine-translated, scored, and either shipped or sent to a human post-editor.
+In 2013 machine translation was cheap and unreliable. Professional translation was accurate and expensive. Enterprises running multilingual support could not ship raw MT output to customers, so they paid for a human layer to sit between the two. Unbabel built its business on measuring that gap segment by segment: each piece of text was machine-translated, scored, and either sent straight to the customer or routed to a human post-editor.
 
-The founder's own public prediction, reported by industry media in 2023, was that human involvement in translation would fall from 95% to zero within three years. That prediction is reproduced here as a reported statement, not as a verified industry statistic. By 2024-2025 general-purpose LLMs pushed direct translation above the "good enough" threshold for standard support content, and enterprise buyers could call a model API at a fraction of the per-word quote. The segment Unbabel priced — the human fix — was the segment LLMs removed first.
+The company's bet rested on a prediction the founder made in public. In 2023 he told industry media that human involvement in translation would fall from 95% to zero within three years. That figure is his forecast, reproduced here as a reported statement, not a measured industry statistic. Events moved close to it. By 2024 and 2025 general-purpose LLMs were producing support copy that was good enough for routine tickets, and any enterprise could call a model API for a small fraction of Unbabel's per-word rate. The work Unbabel charged for was the correction step, and that was the first thing the models removed.
 
 ## 3. Business Model
 
@@ -57,7 +57,7 @@ The founder's own public prediction, reported by industry media in 2023, was tha
 | What was not monetised | COMET, an open-source quality metric available to everyone; TowerLLM, a model whose lead over general models was described as temporary |
 | Stated peak scale | A network of 55,000 freelance translators (company claim); about €300m valuation (2025) |
 
-The unit of sale was not software and not a model. It was a labour buffer positioned between a model's output and a customer's tolerance for error. That distinction explains both the original margin and its disappearance.
+What Unbabel sold was neither software nor model access. It sold a labour buffer between a model's output and a customer's tolerance for error. The margin came from that buffer, and so did the collapse.
 
 ## 4. AI Architecture (Division of Labor)
 
@@ -69,13 +69,13 @@ The unit of sale was not software and not a model. It was a labour buffer positi
 | Human post-editing | Freelance translators corrected the flagged segments; 55,000 at peak | Company claim |
 | Human role | The paid, scalable-by-headcount layer that carried the chargeable margin | Verified as structurally necessary to the model |
 
-The routing logic was sound for its period: let the machine absorb the volume, pay humans only where the model failed. The flaw was not the design but what it assumed. Every model improvement reduced the fraction of segments needing a human, and at the threshold the pipeline lost its reason to exist. COMET made the whole industry better at measuring which model translates well — effectively a scoreboard for model iteration. That the company helped build the measuring stick that closed its own gap is an analytical observation, not a disclosed fact.
+The routing logic worked for its period. Machines handled the volume, and humans were paid only where the model failed. The design was sound; its assumption was not. Each improvement in model quality reduced the share of segments a human had to touch. At a high enough share of clean output, the pipeline had nothing left to do. COMET, the quality metric Unbabel released as open source, made the entire industry better at judging which model translates well. It functioned as a scoreboard for model iteration. The company helped build the measuring stick that closed its own gap, an observation drawn from the sequence of events rather than a disclosed fact.
 
 ## 5. Human Capital
 
 - Vasco Pedro served as CEO throughout; his age is not disclosed in any located source and is deliberately not estimated.
 - Five founders at formation; identities beyond Pedro are not consistently reported across sources.
-- The 55,000-strong translator network at peak was a contractor base, not employees — a variable cost until the volume fell.
+- The 55,000 translators at peak were contractors, not employees. That kept the line variable in form, though the rates stayed fixed while volume fell.
 - No full-time employees remained at liquidation (reported by two sources).
 - No headcount-efficiency multiple is calculated: there are no audited accounts, and the network's size is a company claim.
 
@@ -83,13 +83,15 @@ The routing logic was sound for its period: let the machine absorb the volume, p
 
 > **No audited accounts were located. All financial figures below are media transcriptions of court files or aggregator estimates and are labelled accordingly.**
 
-- Revenue: about €15.7m (2024-06) falling to €8.541m (2025-06), a decline of 45.6% — reported by ECO News citing court files.
-- Customer count: "nearly halved" over the same period, reported by a different outlet. The revenue decline and the customer decline are the same direction but different measures; both original wordings are retained.
-- Peak valuation: about €300m (2025); the TransPerfect sale price was undisclosed and described as relatively low by multiple sources.
-- Liquidation debt: €15.5m. Creditor count is in conflict: about 36 (Lusa / AMAN) versus 31 (a separate transcription of court documents). Both are media-transcribed, not primary, and both are unconfirmed.
-- A €12.75m *pauliana* (creditor-avoidance) claim was filed in December 2025 by creditor Buenavista, alleging the sale undervalued the company to the detriment of creditors. Outcome not located.
-- Four consecutive quarters of negative EBITDA and SVB-linked debt were reported before bankruptcy.
-- Roughly $91m of cumulative financing was deployed into a cost structure — translator network plus enterprise sales — that became obsolete. That is an analytical reading of the funding and cost descriptions, not a disclosed post-mortem.
+- Revenue went from about €15.7m in June 2024 to €8.541m in June 2025, a 45.6% fall. ECO News reported the figures from court files.
+- A different outlet described the customer count as "nearly halved" over the same period. Revenue and customer count moved in the same direction but measure different things, so both wordings stay here.
+- Peak valuation was about €300m in 2025. TransPerfect bought the technology in August 2025 for an undisclosed price that several sources described as low.
+- Liquidation debt was €15.5m. Sources disagree on the creditor count: Lusa / AMAN reported about 36, while another transcription of the court documents lists 31. Both are media transcriptions rather than the court file itself, and neither is confirmed. The gap comes from the same Lusa report describing "about 36 creditors" in one passage and naming a list of 31 in another, with IAPMEI appearing on the shorter list as a preferential creditor.
+- The creditors' committee was proposed by the two largest holders, Iberis Bluetech Fund II and III, with claims of €4.2m and €7.2m. Wuessen, a Luxembourg financial firm holding a €2.4m claim and a pledge over a Unbabel bank account, contested both the committee composition and the preferential status given to IAPMEI.
+- Buenavista Equity Partners filed a *pauliana* claim in December 2025 for €12.75m, arguing the TransPerfect sale undervalued the company and harmed creditors. The claim also sought to void the asset transfer. Wuessen argued Buenavista was not itself a creditor, while the insolvency practitioner recognised its claim. No ruling was located.
+- The company had received €14.1m from Portugal's Recovery and Resilience Plan for an AI translation project. Reporting says the certified spend fell short of the contracted amount, leaving roughly €1.3m to return. IAPMEI managed part of the funds.
+- Reporting before the bankruptcy described four consecutive quarters of negative EBITDA and debt linked to Silicon Valley Bank.
+- Roughly $91m of financing went into a translator network and an enterprise sales force. Both were built for a per-word margin that disappeared. This is a reading of the funding and cost descriptions, not a company post-mortem.
 
 **Verification needed:** the original court file resolving the creditor count; the TransPerfect sale price and audited accounts to 2025; the outcome of the *pauliana* claim; the RRP public-fund audit referenced in liquidation reporting; and a primary source for the $91m versus over-$100m funding discrepancy.
 
@@ -98,12 +100,12 @@ The routing logic was sound for its period: let the machine absorb the volume, p
 | Player | Model | Position |
 |---|---|---|
 | **Unbabel** | Machine translation plus paid human post-editing, per word | Occupied the quality gap between model and enterprise acceptance |
-| **General-purpose LLM APIs** | Direct translation, "good enough" for standard support | Did not compete for the customers — the customers left on their own |
+| **General-purpose LLM APIs** | Direct translation, "good enough" for standard support | No rival won the accounts; customers left on their own |
 | **TransPerfect** | The world's largest human language-services firm | Acquired the technology, not the operating business |
 | **Other LangOps vendors** | Similar human-in-the-loop pipelines | Shared the same structural exposure to model improvement |
 | **In-house enterprise localisation teams** | Buy API capacity directly | Removed the intermediary entirely |
 
-No competitor took the customer list. That is the distinguishing feature of this case: the displacement came from the supply side of the model, not from a rival's go-to-market.
+No rival took the customer list. Customers left because a model API did the work more cheaply. That separates this case from a normal competitive loss: the displacement came from the supply side of the model.
 
 ## 8. Risks
 
@@ -119,10 +121,10 @@ No competitor took the customer list. That is the distinguishing feature of this
 
 ## 9. Strategic Insights
 
-1. **Ask which side of model capability your business sits on.** If the work exists because the model is not good enough, each model improvement shortens the business's life. If it exists because the model is powerful, improvements extend it.
-2. **A free technical contribution can be genuine and still be a poor moat.** COMET is a real industry contribution; its availability is precisely why it could not defend the revenue line.
-3. **The number that matters is the fraction of segments still routed to humans.** The routing graph was the whole business. Once that fraction approached zero, there was nothing left to charge for — the customer did not need replacing, the layer did.
-4. **Financing can convert a business-model failure into a larger liability.** The funding bought network scale and enterprise-sales capacity; when revenue fell, the same scale set the size of the creditor pool.
+1. **Which side of model capability is the business on?** Work that exists because the model is not good enough gets shorter-lived with every model release. Work that exists because the model is powerful gets longer-lived. Unbabel was on the first side.
+2. **COMET was a genuine contribution and a weak moat at the same time.** It was useful to the industry precisely because it was free and open. That same openness meant it could not defend the revenue line.
+3. **Watch the share of segments still routed to humans.** That share was the whole business. As it approached zero, the chargeable layer lost its purpose even though the customers were unchanged.
+4. **Funding set the size of the loss.** The money bought translator scale and an enterprise sales force. When per-word revenue fell, that same scale became the base the creditors were chasing.
 
 ## Post-Launch Developments
 
@@ -154,12 +156,12 @@ No competitor took the customer list. That is the distinguishing feature of this
 
 **Source conflicts and rejected claims (retained, not reconciled):**
 
-- **Creditor count** — about 36 (Lusa / AMAN) versus 31 (a separate transcription of court documents). Both are media-transcribed, neither is primary, and neither is confirmed. The case does not adopt either number.
-- **Funding total** — about $91m (aggregator and local final draft) versus over $100m (devs.com.pt). Both retained; the case uses $91m with the alternative noted.
-- **Duration descriptors** — the cloud draft describes twelve years on AI translation; the local final draft describes thirteen years of cumulative funding. Both descriptions exist; the case records the founding year (2013) instead of choosing between them.
-- **Revenue decline versus customer decline** — −45.6% revenue (ECO News) and "nearly halved" customers (devs.com.pt) are different measures with the same direction. Both original wordings are kept.
+- Creditor count: about 36 (Lusa / AMAN) versus 31 (a separate transcription of court documents). Both are media-transcribed, neither is primary, and neither is confirmed. The case does not adopt either number.
+- Funding total: about $91m (aggregator and local final draft) versus over $100m (devs.com.pt). Both retained; the case uses $91m with the alternative noted.
+- Duration descriptors: the cloud draft describes twelve years on AI translation; the local final draft describes thirteen years of cumulative funding. Both descriptions exist; the case records the founding year (2013) instead of choosing between them.
+- Revenue decline versus customer decline: −45.6% revenue (ECO News) and "nearly halved" customers (devs.com.pt) are different measures with the same direction. Both original wordings are kept.
 - **Date of the founder's court statement** — court reporting spans the March 2026 bankruptcy declaration and the July 2026 liquidation; the precise date of "I am defeated by Artificial Intelligence" is not confirmed.
-- **Undisclosed items** — founder age; TransPerfect sale price; current team destination; COMET citation count. None is estimated.
+- Undisclosed items: founder age; TransPerfect sale price; current team destination; COMET citation count. None is estimated.
 
 ### Evidence Register
 
@@ -190,12 +192,17 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | UB021 | No full-time employees remained at liquidation; four quarters of negative EBITDA; SVB-linked debt | Verified as reported | S01 / S02 | 2026-07 |
 | UB022 | Value capture was a rent on the gap between MT quality and enterprise trust; the gap closed | Hypothesis | Derived | 2026-11-30 |
 | UB023 | COMET helped accelerate the commoditisation the business depended on | Hypothesis | Derived | 2026-11-30 |
+| UB024 | Creditors' committee proposed by Iberis Bluetech Fund II and III with claims of €4.2m and €7.2m | Verified as reported | S03 | 2026-07-02 |
+| UB025 | Wuessen held €2.4m claim and a pledge over a Unbabel bank account; contested committee and IAPMEI status | Verified as reported | S03 | 2026-07-02 |
+| UB026 | IAPMEI listed as preferential creditor on the 31-creditor list | Verified as reported | S03 | 2026-07-02 |
+| UB027 | €14.1m RRP grant received; certified spend short, about €1.3m to return | Verified as reported | S03 | 2026-07-02 |
+| UB028 | Buenavista was not a creditor per Wuessen; insolvency practitioner recognised its claim | Verified as reported | S03 | 2026-07-02 |
 
 ### Sources
 
 - **S01** — ECO News (econews.pt), report on Unbabel's financials — published 2026-01-08 — third-party reporting citing court files — supports UB012, UB014, UB021
 - **S02** — devs.com.pt, report on the bankruptcy and liquidation — published 2026-07 — third-party reporting — supports UB005, UB013, UB017, UB020, UB021
-- **S03** — Lusa / AMAN, report on the creditors' liquidation vote — published 2026-07-02 — third-party reporting citing court documents — supports UB018, UB019
+- **S03** — Lusa / AMAN, report on the creditors' liquidation vote — published 2026-07-02 — third-party reporting citing court documents — supports UB018, UB019, UB024–UB028
 - **S04** — TransPerfect acquisition announcement — published 2025-08-22 — primary-source company statement — supports UB015
 - **S05** — getmacha.com company profile and a LinkedIn long-form account by Arthur Wetzel — checked 2026-10-16 — third-party aggregator and secondary account — supports UB001, UB002, UB004, UB006, UB007, UB008, UB010
 - **S06** — Slator and industry media coverage of the 2023 founder prediction — 2023 — third-party reporting — supports UB011

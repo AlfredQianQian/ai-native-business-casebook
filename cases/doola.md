@@ -42,9 +42,9 @@
 
 ## 2. Problem & Market
 
-A non-US founder without a US identity or Social Security number cannot easily open a US company, obtain an Employer Identification Number (EIN), open a bank account, or sign contracts without personal liability. The traditional route — a lawyer plus an accountant — costs thousands to tens of thousands of dollars and bills by the hour, and takes weeks.
+A non-US founder without a US identity or Social Security number cannot easily open a US company, obtain an Employer Identification Number (EIN), open a bank account, or sign contracts without personal liability. The usual route is a lawyer plus an accountant, billed by the hour at thousands to tens of thousands of dollars, and it takes weeks.
 
-doola's starting insight came from its founder's own failed venture: the hard part was not building the product but being unable to get paid without a US legal entity. The company packages that entire sequence into one back office. Market context cited by the company is more than 50 million independent creators globally and over 400,000 new US business applications per month — the latter explicitly a **2022 official figure**, not 2026 data.
+The insight came from founder Arjun Mahadevan's own failed venture, Standups, which cost him about $30,000 by his own account. Mahadevan built the product but could not get paid without a US legal entity. doola packages that sequence into one back office. The company cites more than 50 million independent creators globally and over 400,000 new US business applications per month as market context; the latter is explicitly a 2022 official figure, not 2026 data.
 
 ## 3. Business Model
 
@@ -68,7 +68,7 @@ The unit of sale is a completed workflow, not a tool licence. The company moneti
 | Human role | Remote accounting and tax team, mainly in Bangalore, handles compliance work and judgement | Verified as reported |
 | Regulatory trust | EIN, registered agent and foreign-owner Form 5472 require accuracy; errors carry institutional consequences | Verified as necessary |
 
-The strategic claim is that the AI does not need to be a better model: it needs to be installed where founders already work. The scarce asset is regulatory trust and placement, not model capability.
+The strategic claim is that placement is the scarce asset. doola names six AI environments for its MCP and Formation API, with dated rollouts for Claude, Replit, ChatGPT, Lovable and Vercel in 2026. The formation workflow has to be installed where founders already work; model capability is secondary to regulatory trust around EINs, registered agents and foreign-owner Form 5472.
 
 ## 5. Human Capital
 
@@ -82,11 +82,11 @@ The strategic claim is that the AI does not need to be a better model: it needs 
 
 > **The company has NOT disclosed ARR, gross margin, or current unit economics. The only positive statement is from the 2021 seed round and has never been updated.**
 
-- Published prices anchor the model: $297/year for formation and $1,999/year for the compliance tier. Traditional legal-plus-accounting delivery is described as thousands to tens of thousands of dollars at hourly rates.
-- The claimed cost structure is a scissors gap: AI automation cost falls year over year while US compliance labour cost rises. doola's spread sits between those curves, with a lower-cost remote accounting team in Bangalore.
-- At the 2021 seed round the CEO said publicly that doola was "growing profitably on its unit economics." This is the only direct public statement on unit economics in the sources; the source notes explicitly decline to claim it still holds.
-- Acquisition is the sharper edge: embedding in ChatGPT and Vercel delivers AI-native founders to the doorstep at near-zero marginal cost, the main contrast with Stripe Atlas.
-- ARR estimates from third parties span $8m–$22m — a range too wide to quote as a single figure; the case records no ARR.
+- The published prices set the range: $297/year for formation and $1,999/year for the compliance tier. Traditional legal-plus-accounting delivery is described as thousands to tens of thousands of dollars at hourly rates.
+- The claimed cost structure has AI automation cost falling year over year while US compliance labour cost rises. doola's spread sits between those curves, with a lower-cost remote accounting team in Bangalore.
+- At the 2021 seed round the CEO said publicly that doola was "growing profitably on its unit economics." The sources contain no other direct public statement, and the source notes explicitly decline to claim it still holds.
+- Embedding in ChatGPT and Vercel brings AI-native founders to doola at near-zero marginal cost, which is the main contrast with Stripe Atlas.
+- Third-party ARR estimates span $8m–$22m, a range too wide to quote as a single figure; the case records no ARR.
 
 **Verification needed:** audited revenue and gross margin; the current unit-economics position; the share of revenue from the recurring compliance tier; the accuracy rate of EIN and Form 5472 filings; customer count by date; and whether the valuation is $40m or $100m.
 
@@ -111,15 +111,15 @@ The strategic claim is that the AI does not need to be a better model: it needs 
 
 ## 9. Strategic Insights
 
-1. **Own the obligatory step, not the exciting product.** doola monetises an action every AI-native founder must take — turning a product into a legal entity — rather than the product itself.
-2. **Distribution can be the moat.** Being callable inside six AI environments gives near-zero marginal acquisition cost and places the relationship where the founder already works.
-3. **Placement is a half-step lead.** MCP and API integrations are replicable; the source explicitly concedes that competitors could catch up within half a year.
-4. **Trust is the deeper asset.** EINs, registered agent duties and foreign-owner Form 5472 punish errors, which is why customers hand over the entity at all — a regulatory-trust asset rather than a feature asset.
-5. **Recurrence comes after formation.** Registration is one-off; bookkeeping and tax filing are what sustain the subscription.
+1. doola monetises an action every AI-native founder must take: turning a product into a legal entity. The billable step is registration, not the product.
+2. Distribution can be the moat. Being callable inside six AI environments gives near-zero marginal acquisition cost and places the relationship where the founder already works.
+3. Placement is a half-step lead. MCP and API integrations are replicable; the source explicitly concedes that competitors could catch up within half a year.
+4. Trust is the deeper asset. EINs, registered agent duties and foreign-owner Form 5472 punish errors, which is why customers hand over the entity at all. The asset is regulatory trust rather than a feature.
+5. Recurrence comes after formation. Registration is one-off; bookkeeping and tax filing sustain the subscription.
 
 ## Post-Launch Developments
 
-> **Checked:** 2026-11-30 against company announcements and the source notes' correction log.
+> Checked on 2026-11-30 against company announcements and the source notes' correction log.
 
 | Area | At case creation | Current public positioning | Evidence |
 |---|---|---|---|
@@ -130,11 +130,11 @@ The strategic claim is that the AI does not need to be a better model: it needs 
 
 ## What Would Change My Assessment?
 
-- **Audited ARR and a current unit-economics statement** would replace an eight-year-old seed-round claim with an observable business.
-- **A confirmed valuation** resolving the ~$40m / ~$100m conflict would upgrade either figure from unconfirmed to reported.
-- **Evidence of a competitor embedding formation in the same environments** would test the half-step-moat thesis.
-- **A platform owner launching native company formation** would directly validate the encapsulation risk.
-- **A published filing-accuracy rate** would confirm or undermine the regulatory-trust moat.
+- Audited ARR and a current unit-economics statement would replace an eight-year-old seed-round claim with an observable business.
+- A confirmed valuation resolving the ~$40m / ~$100m conflict would upgrade either figure from unconfirmed to reported.
+- Evidence of a competitor embedding formation in the same environments would test the half-step-moat thesis.
+- A platform owner launching native company formation would directly validate the encapsulation risk.
+- A published filing-accuracy rate would confirm or undermine the regulatory-trust moat.
 
 ## 10. Evidence Standard + Sources
 

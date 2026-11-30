@@ -42,9 +42,9 @@
 
 ## 2. Problem & Market
 
-The stated problem was narrow: companies wanted AI to answer questions from their own documents, but nobody had built a clean, usable shell around the newly available model capability. The first version was written in two weeks and posted as a demo. The market claim is more than 10,000 businesses in more than 80 countries, in the founder's own wording.
+Companies wanted AI to answer questions from their own documents, and early products exposed the raw model without a usable interface. The first version was built in two weeks and posted as a demo; other accounts put the build at six weeks or two months. The first paying customer arrived 30 minutes after the demo tweet, while one account says within two hours. The founder's own market claim is more than 10,000 businesses in more than 80 countries.
 
-The original "chat with PDF" category is being compressed by native model capabilities. According to the internal notes, the founder recognised this and rebuilt the product in 2026 as a "harness" for customer-service AI agents. Whether that rebuild holds is an open question, not a reported outcome.
+The original "chat with PDF" category is being compressed by native model capabilities. According to the internal notes, the founder rebuilt the product in 2026 as a "harness" for customer-service AI agents. No traction after that rebuild has been reported.
 
 ## 3. Business Model
 
@@ -69,7 +69,7 @@ The unit of sale is access to a running bot, not professional time and not an ou
 | Agent harness (2026) | Executes actions such as changing subscriptions and appointments; channels include web, WhatsApp, Messenger, Slack and email | Company claim |
 | Human role | Founder owns product and growth; written retrospectives name the growth levers; no sales team | Verified as reported |
 
-The internal notes judge "chat with PDF" to be non-proprietary: retrieval-augmented generation is not exclusive to this product. The moat, if any, is described as three stacked assets — being first to turn the category into a brand term during an 18-month window, the migration cost of 10,000+ business customers, and the claimed 92% retention. Each is fragile alone; the combination is the claim.
+The internal notes judge "chat with PDF" to be non-proprietary; retrieval-augmented generation is available in other products. The claimed moat rests on three assets: an 18-month head start in turning the category into a brand term, the migration cost of 10,000+ business customers, and 92% retention as reported by the founder. Each is fragile on its own, and the combination remains a claim.
 
 ## 5. Human Capital
 
@@ -114,10 +114,10 @@ The internal notes judge "chat with PDF" to be non-proprietary: retrieval-augmen
 
 ## 9. Strategic Insights
 
-1. **Distribution was the product.** With no sales payroll, growth is attributed to content, SEO, influencer marketing and paid spend. This is a PLG case, not a technology-moat case.
-2. **Timing is an input, not a repeatable method.** The founder explicitly credited timing; the Meta rejection and the ChatGPT release fell in the same winter, and the demo was published within two weeks.
-3. **Watch the rebuild, not the ARR headline.** If native capability absorbs document chat, the agent harness — not the $10M claim — determines the ceiling.
-4. **A snapshot is not a current number.** The $19.2M cumulative and $863,632 MRR figures describe a read-only Stripe view that stopped updating on 2026-07-31. Treating them as present figures would manufacture a clean number the evidence does not support.
+1. Distribution was the growth engine. With no sales payroll, the company attributes growth to content, SEO, influencer marketing and paid spend. The team went from one person at launch to 18 by end-2025, with no sales headcount claimed. No proprietary edge in the technology is disclosed.
+2. Timing was the founder's own explanation. The Meta rejection and the ChatGPT release fell in the same winter, and the demo was published within two weeks. He offered no method for repeating that timing.
+3. The ceiling depends on the 2026 agent harness. If native capability absorbs document chat, the founder-reported $10M ARR says nothing about what comes next; no post-rebuild traction is disclosed.
+4. Three revenue figures sit side by side on different bases: $10M ARR reported by the founder for 2026-05, a $9M figure for 2026-01, and a Stripe read-only snapshot showing $863,632 MRR and $19.2M cumulative. The snapshot stopped updating on 2026-07-31, so its figures describe that date only. The sources do not combine these into one growth series.
 
 ## Post-Launch Developments
 
@@ -132,10 +132,10 @@ The internal notes judge "chat with PDF" to be non-proprietary: retrieval-augmen
 
 ## What Would Change My Assessment?
 
-- **Audited financials** (Stripe statements or reviewed accounts) would upgrade the revenue sequence from company claim to verified fact.
-- **Disclosed cohort retention and channel-level CAC** would allow the PLG thesis to be tested on economics rather than narrative.
-- **Post-rebuild agent-harness revenue** would settle whether the 2026 repositioning actually works.
-- **A technical explanation of "trained on website content"** would distinguish retrieval from fine-tuning and clarify what is proprietary.
+- Audited financials, either Stripe statements or reviewed accounts, would move the revenue sequence from company claim to verified fact.
+- Disclosed cohort retention and channel-level CAC would put the PLG thesis on an economic footing.
+- Post-rebuild agent-harness revenue would show whether the 2026 repositioning works.
+- A technical explanation of "trained on website content" would separate retrieval from fine-tuning and show what, if anything, is proprietary.
 
 ## 10. Evidence Standard + Sources
 

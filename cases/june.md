@@ -41,9 +41,9 @@
 
 ## 2. Problem & Market
 
-June sold product analytics to B2B SaaS companies. Its premise was that these companies did not primarily need to know what an individual user clicked; they needed to know which customer companies were actually adopting the product and likely to renew. June therefore made the account, not the user, the unit of analysis: adoption and renewal reporting per company, pre-built templates, and charts available within minutes of connecting Segment.
+June sold product analytics to B2B SaaS companies. Its premise was that these companies did not primarily need to know what an individual user clicked; they needed to know which customer companies were adopting the product and likely to renew. June made the account the unit of analysis: adoption and renewal reporting per company, pre-built templates, and charts available within minutes of connecting Segment.
 
-The origin story is a capability gap in the founder, not a market study. Avigo has described waiting half a day for the data team each time a colleague asked for a number, and leaving Intercom with a colleague to build the tool himself. The strategic narrowness was later justified empirically: the heaviest users spent their time on company-profile pages, with some opening twenty different company profiles in a day. The conclusion drawn was that this audience cared only about the company unit, and the whole product should be built around it. This is a company claim about user behaviour, not independently observed data.
+The company grew out of founder Enzo Avigo's own gap: he could not write SQL at Intercom and waited half a day for the data team each time a colleague asked for a number, then left with a colleague to build the tool himself. June went through Y Combinator's Winter 2021 batch. The company later pointed to usage data in support of the narrow focus: the heaviest users spent their time on company-profile pages, with some opening twenty different company profiles in a day. The company concluded that this audience cared only about the company unit and built the product around it. This is a company claim about user behaviour, not independently observed data.
 
 The addressable market is B2B SaaS teams without dedicated analysts. No third-party market sizing for June's segment is disclosed in the sources.
 
@@ -69,7 +69,7 @@ The unit of sale remained software access throughout. Unlike a tool vendor pivot
 | Human role | The user reviews and may edit the generated SQL; the founder remained the primary distribution channel through writing, podcasts and developer communities | Company claim / verified as reported |
 | Onboarding | Team members personally onboarded more than 1,000 startups over five years, per the shutdown letter | Company claim |
 
-The AI did one job: it removed SQL as an entry barrier. In the author's framing, that single change addressed both acquisition (non-technical users could become users) and retention (users stayed once they could ask their own questions). A usage-based cost exposure is noted in the source: with metered billing, an intensive user can consume inference spend faster than the price recovers. The sources do not state that June actually billed by usage; this is an analytical risk attached to the product category, not a verified June pricing term.
+From 2023 the product added a natural-language query layer on top of the company-level analytics: a plain-language question was translated into SQL by GPT-4, a chart was rendered, and the generated SQL stayed visible and editable. Founder statements specify GPT-4; Amplitude's Q2 2025 earnings call refers to LLMs generally and names no model. In the author's framing, removing SQL as an entry barrier helped both acquisition and retention, since non-technical users could ask their own questions. A usage-based cost exposure is noted in the source: with metered billing, an intensive user can consume inference spend faster than the price recovers. The sources do not state that June actually billed by usage; this is an analytical risk attached to the product category, not a verified June pricing term.
 
 ## 5. Human Capital
 
@@ -82,9 +82,9 @@ The AI did one job: it removed SQL as an entry barrier. In the author's framing,
 
 > **June did not disclose ARR, gross margin, customer count, invoice values or acquisition price. There is no audited financial series to discuss.**
 
-- The only financing figure is roughly $2m of seed capital, itself founder-stated and unaudited in the public notes; Dealroom's $1.9m plus $125k is a third-party decomposition of the same round.
-- The economic story in the source is a substitution story: inference priced in cents replaces analyst time priced in annual salary. No June-specific inference cost, gross margin or customer acquisition cost is disclosed.
-- The founder-reported profitability claims conflict (§3) and should not be merged into a clean statement of profitability.
+- The only financing figure is roughly $2m of seed capital, founder-stated and unaudited; Dealroom's $1.9m plus $125k is a third-party decomposition of the same round.
+- The economic story is one of substitution: inference priced in cents replaces analyst time priced in annual salary. No June-specific inference cost, gross margin or customer acquisition cost is disclosed.
+- The founders give two conflicting profitability statements: "close to profitable (not every month, but close)" and "gone from zero to profitable" in the shutdown letter. Both are unaudited and should not be merged into one clean statement of profitability.
 - Revenue quality cannot be assessed: the source notes both an undisclosed revenue figure and an unconfirmed LeadIQ estimate, and the acquirer disclosed no consideration.
 
 **Verification needed:** actual billing model and price points; ARR at shutdown; gross margin after model inference; customer count and churn; which model was in production at which date; acquisition consideration.
@@ -98,7 +98,7 @@ The AI did one job: it removed SQL as an entry barrier. In the author's framing,
 | **Mixpanel, PostHog** | Full-stack suites: event streams, reverse ETL, experiments, surveys | Breadth a small team cannot match |
 | **In-house analysts and data teams** | SQL and BI tooling | The capability June's no-SQL layer substituted for |
 
-Amplitude's public comments described June as the first team to connect a large language model to product analytics, and characterised it with three non-technical attributes: a distinctive product, a brand and an active community. The acquirer also stated that its own Made Easy direction drew partly on June. Both are acquirer statements made in a public forum, not independent validations of product quality.
+Amplitude's public comments described June as the first team to connect a large language model to product analytics and named a distinctive product, a brand and an active community as what it valued. The acquirer also stated that its own Made Easy direction drew partly on June. Both are acquirer statements made in a public forum, not independent validations of product quality.
 
 ## 8. Risks
 
@@ -112,14 +112,14 @@ Amplitude's public comments described June as the first team to connect a large 
 
 ## 9. Strategic Insights
 
-1. **Choosing a unit of analysis is a strategy, not a schema decision.** June restricted itself to the company as the object of measurement and excluded individual-user analytics. That narrowed the product and made it opinionated in a way general-purpose suites could not be.
-2. **The AI removed a skill barrier, not a line of code.** Value came from letting non-technical people ask their own questions. The generated SQL stayed visible and editable, which kept a human in the loop without requiring SQL fluency.
-3. **Distribution was human and accumulated.** Community presence and more than 1,000 hands-on onboardings are cited in the source as the sticky layer; neither appears in a code repository, and the acquirer's own words singled out brand and community.
-4. **The exit was a scale decision, not a technology sale.** The source frames the acqui-hire as selling craft to a party that had scale. The acquirer did not buy a standalone product line and did not disclose a price.
+1. Choosing a unit of analysis is a strategy. June restricted itself to the company as the object of measurement and excluded individual-user analytics. That narrowed the product and made it opinionated in a way general-purpose suites could not be.
+2. The AI removed a skill barrier. Value came from letting non-technical people ask their own questions. The generated SQL stayed visible and editable, which kept a human in the loop without requiring SQL fluency.
+3. Distribution was human and accumulated. Community presence and more than 1,000 hands-on onboardings are cited in the source as the sticky layer; neither appears in a code repository, and the acquirer's own words singled out brand and community.
+4. The exit was a scale decision. The source frames the acqui-hire as selling craft to a party that had scale. The acquirer did not buy a standalone product line and did not disclose a price.
 
 ## Post-Launch Developments
 
-> **Checked:** 2026-11-30 against the shutdown announcement and Amplitude's Q2 2025 earnings commentary.
+> Checked on 2026-11-30 against the shutdown announcement and Amplitude's Q2 2025 earnings commentary.
 
 | Area | At case creation | Current public positioning | Evidence |
 |---|---|---|---|
@@ -129,11 +129,11 @@ Amplitude's public comments described June as the first team to connect a large 
 
 ## What Would Change My Assessment?
 
-- **A disclosed acquisition price** would put a market value on the acqui-hire and test the "brand and community" thesis.
-- **Audited ARR and gross margin** would allow the inference-substitution economics to be tested rather than asserted.
-- **Evidence that text-to-SQL was the actual retention driver**, rather than company-level reporting and onboarding, would shift the causal story toward the AI.
-- **A primary source for the G2 4.9 and "Twilio Segment fastest-growing app" claims** would upgrade them from unconfirmed to verified.
-- **A reconciliation of the GPT-4 versus LLMs descriptions** would settle what model was in production at acquisition.
+- A disclosed acquisition price would put a market value on the acqui-hire and test the "brand and community" thesis.
+- Audited ARR and gross margin would make the inference-substitution economics testable.
+- Evidence that text-to-SQL was the actual retention driver, rather than company-level reporting and onboarding, would shift the causal story toward the AI.
+- A primary source for the G2 4.9 and "Twilio Segment fastest-growing app" claims would upgrade them from unconfirmed to verified.
+- A reconciliation of the GPT-4 versus LLMs descriptions would settle what model was in production at acquisition.
 
 ## 10. Evidence Standard + Sources
 

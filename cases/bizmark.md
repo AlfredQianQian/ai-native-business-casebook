@@ -39,11 +39,11 @@
 
 ## 2. Problem & Market
 
-The founders conducted roughly 150 conversations with factories and reported a recurring set of complaints: slow quotes lose orders; fast quotes give away margin; nobody can say how many days of inventory are appropriate; when a rush order arrives, the next operation is decided on the shop floor. The source locates the cause not in the staff but in legacy ERP systems that force live operations into fixed templates and take years and millions of dollars to change. The decisions that actually affect revenue and gross margin therefore end up in spreadsheets and stale reports, made by whoever is closest to the data.
+The two founders, in Y Combinator's Summer 2026 batch, conducted roughly 150 conversations with factories and reported a recurring set of complaints: slow quotes lose orders; fast quotes give away margin; nobody can say how many days of inventory are appropriate; when a rush order arrives, the next operation is decided on the shop floor. The source places the cause in legacy ERP systems, which force live operations into fixed templates and take years and millions of dollars to change. The decisions that affect revenue and gross margin therefore end up in spreadsheets and stale reports, made by whoever is closest to the data.
 
-Otto targets three repetitive, rule-bound roles whose input data is scattered: quoting clerks, purchasing specialists and production planners. In the source's framing, these roles assemble information the company already owns — remaining stock, machine availability, the price quoted to a customer last time — and then make a decision. The human acted as glue; the AI retrieves, computes and executes.
+Otto targets three repetitive, rule-bound roles whose input data is scattered: quoting clerks, purchasing specialists and production planners. In the source's framing, these roles assemble information the company already owns (remaining stock, machine availability, the price quoted to a customer last time) and then make a decision. The human acted as glue; the AI retrieves, computes and executes.
 
-Market sizing is a founder estimate of 250,000 US manufacturers and a $25b opportunity, described in the source as an industry estimate rather than a third-party statistic. A narrower customer profile is inferred in the research notes: manufacturers with more than $10m in revenue, an ERP that is installed but poorly used, and a body of repetitive white-collar roles. Very small factories find spreadsheets adequate; very large ones already have implementation teams.
+Market sizing comes from a founder industry estimate of 250,000 US manufacturers and a $25b opportunity; it is not a third-party statistic. A narrower customer profile is inferred in the research notes: manufacturers with more than $10m in revenue, an ERP that is installed but poorly used, and a body of repetitive white-collar roles. Very small factories find spreadsheets adequate; very large ones already have implementation teams.
 
 ## 3. Business Model
 
@@ -71,7 +71,7 @@ The unit of sale is closer to an operating role than to a seat. However, the sou
 | Self-description | The founders call Otto "manufacturing's OpenClaw"; the term is quoted and not explained in the source | Company claim, undefined |
 | Human role | Two founders perform adaptation and handle exceptions; no human-in-the-loop detail for quotes or schedules is disclosed | Verified as necessary; scope undisclosed |
 
-The AI works inside the customer's systems rather than replacing them. The source explicitly flags the unresolved cost question behind "days to learn": if the two founders must sit in the factory doing that tuning, the business becomes a consulting practice wearing software clothing, and gross margin will be consumed by labour.
+The AI works inside the customer's systems and does not replace them. The source flags the unresolved cost question behind "days to learn": if the two founders must sit in the factory doing that tuning, the business is a consulting practice, and gross margin will be consumed by labour.
 
 ## 5. Human Capital
 
@@ -85,7 +85,7 @@ The AI works inside the customer's systems rather than replacing them. The sourc
 > **The only revenue figure is $108k ARR, founder-reported and unaudited at the S26 filing point. No gross margin, customer count, contract value, inference cost or funding amount is disclosed.**
 
 - Author arithmetic: $108k ARR divided by nine employee-equivalents gives approximately $12k per employee-equivalent per year. The source compares this with the annual salary of a US factory quoting, purchasing or scheduling clerk, described as several times higher, without giving a specific wage figure.
-- The structural margin claim is the same scissors seen elsewhere in this collection: inference cost falls while human wages rise. No Bizmark-specific inference cost or margin is published.
+- The structural margin claim is the same one seen elsewhere in this collection: inference cost falls while human wages rise. No Bizmark-specific inference cost or margin is published.
 - The critical unmeasured cost is adaptation. Every factory has a different process; if adaptation requires founder time per customer, revenue scales with headcount rather than with software copies.
 - The $25b market figure is a founder industry estimate, not an observed pipeline or a third-party statistic.
 
@@ -100,7 +100,7 @@ The AI works inside the customer's systems rather than replacing them. The sourc
 | **Paperless Parts** | Quote automation | Named in the research material as an established same-category competitor; source is a third-party similar-company list |
 | **In-house spreadsheets and staff** | Manual glue across scattered data | The actual substitute in small factories |
 
-The source is explicit that it is too early to claim a moat. What Bizmark has is an angle, not a wall. The potential wall is whether process data accumulated from each adaptation makes the next factory faster to onboard. If it does, data compounds; if it does not, the company is doing projects.
+The source is explicit that it is too early to claim a moat. Bizmark has an angle so far. The potential moat is whether process data accumulated from each adaptation makes the next factory faster to onboard. If it does, data compounds; if it does not, the company is doing projects.
 
 ## 8. Risks
 
@@ -115,14 +115,14 @@ The source is explicit that it is too early to claim a moat. What Bizmark has is
 
 ## 9. Strategic Insights
 
-1. **Compatibility can be the product.** Refusing to ask the customer to replace its ERP is a commercial promise, not a technical feature, and may matter more to a factory owner than a list of functions.
-2. **The displaced work is information glue, not skilled craft.** The three target roles reassemble information the factory already has. That makes them tractable to automation but also keeps the value proposition tied to data scattered across systems.
-3. **A very small team can sell headcount-level outcomes.** The reported nine-employee-equivalent workload signals that AI in these roles has moved past incremental productivity. The figure remains unaudited and is recorded as a claim.
-4. **The deadline is structural.** The research notes frame the task as converting adaptation from a craft into a product before large ERP vendors enter the same wedge. Until that happens, the company's economics resemble a services business.
+1. Compatibility can be the product. Refusing to ask the customer to replace its ERP is a commercial promise that may matter more to a factory owner than a list of functions.
+2. The displaced work is information glue. The three target roles reassemble information the factory already has. That makes them tractable to automation but also keeps the value proposition tied to data scattered across systems.
+3. A very small team can sell headcount-level outcomes. The reported nine-employee-equivalent workload signals that AI in these roles has moved past incremental productivity. The figure remains unaudited and is recorded as a claim.
+4. The deadline is structural. The research notes frame the task as converting adaptation from a craft into a product before large ERP vendors enter the same wedge. Until that happens, the company's economics resemble a services business.
 
 ## Post-Launch Developments
 
-> **Checked:** 2026-11-30 against the Y Combinator company and founder profiles and an independent profile snapshot.
+> Checked on 2026-11-30 against the Y Combinator company and founder profiles and an independent profile snapshot.
 
 | Area | At case creation | Current public positioning | Evidence |
 |---|---|---|---|
@@ -132,11 +132,11 @@ The source is explicit that it is too early to claim a moat. What Bizmark has is
 
 ## What Would Change My Assessment?
 
-- **Audited ARR plus named customer contracts** would convert the traction claim into observable revenue.
-- **A disclosed adaptation cost per factory** would settle whether this is software or consulting.
-- **Evidence that onboarding one factory speeds up the next** would establish the data-compounding thesis.
-- **A published billing mechanism** would allow the correct taxonomy of what is actually sold.
-- **A large ERP vendor shipping an equivalent no-replacement layer** would compress the window identified in the research notes.
+- Audited ARR plus named customer contracts would convert the traction claim into observable revenue.
+- A disclosed adaptation cost per factory would settle whether this is software or consulting.
+- Evidence that onboarding one factory speeds up the next would establish the data-compounding thesis.
+- A published billing mechanism would allow the correct taxonomy of what is actually sold.
+- A large ERP vendor shipping an equivalent no-replacement layer would compress the window identified in the research notes.
 
 ## 10. Evidence Standard + Sources
 

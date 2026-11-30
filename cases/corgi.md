@@ -43,9 +43,9 @@
 
 ## 2. Problem & Market
 
-Traditional startup insurance is slow and document-heavy: a broker reviews, a human underwrites, and a policy can take weeks. Corgi's thesis is that insurance is among the most text-intensive industries — policies, claims, risk assessment and compliance filings — and text is exactly what large language models handle well. The company started by trying to sell that capability to incumbents, then concluded that rebuilding the industry required owning the licence rather than selling tools.
+Traditional startup insurance is slow and document-heavy: a broker reviews, a human underwrites, and a policy can take weeks. Corgi's thesis is that insurance is among the most text-intensive industries (policies, claims, risk assessment and compliance filings), and text is what large language models handle well. The company first tried to sell that capability to incumbents, then concluded that rebuilding the industry required owning the licence. It bought a licensed carrier for roughly $35m and spent about 18 months in regulatory approval; its LLM agents now turn a startup's data into a bound, customised policy in minutes.
 
-The market served is US startup insurance across 49 states. The addressable figure is not independently quantified in the sources; the company's reported customer count and ARR trajectory are the available demand signals, both unaudited.
+The market served is US startup insurance across 49 states. The sources do not independently quantify the addressable market. The reported customer count and ARR trajectory are the available demand signals, both unaudited.
 
 ## 3. Business Model
 
@@ -70,7 +70,7 @@ The unit of sale is an operational result — a bound policy — rather than sof
 | AI Liability / AI Malpractice | Coverage for model hallucination, algorithmic bias, training-data disputes and agentic autonomous action — risks traditional carriers exclude via ISO forms CG 40 47/48 and CG 35 08 | Company claim |
 | Human role | Licence accountability, reserves, reinsurance and regulatory relations remain human/institutional | Verified as necessary |
 
-The strategic claim is that the AI application layer is almost pure: replace the document-and-judgement back office with agents, and position early in agentic risks that incumbents will not touch. The scarce inputs are the licence and capital, not the model.
+Corgi's application layer replaces the document-and-judgement back office with LLM agents: underwriting, claims, policy administration and risk assessment. It also writes coverage for model hallucination, bias, training-data disputes and agentic action, which traditional ISO forms exclude. The scarce inputs are the licence and the capital; neither can be produced by writing code.
 
 ## 5. Human Capital
 
@@ -81,7 +81,7 @@ The strategic claim is that the AI application layer is almost pure: replace the
 
 ## 6. Unit Economics
 
-> **The company has NOT disclosed audited revenue, gross margin, loss ratio, or a premium rate card. The ARR series is founder-/investor-reported and unaudited.**
+> **The company has not disclosed audited revenue, gross margin, loss ratio or a premium rate card. The ARR series is founder- and investor-reported and unaudited. Headcount is reported as ~70 by one source and ~100+ by others; churn as "zero churn" by an investor and "sub-1%" by a company profile. Both pairs are retained.**
 
 - The reported trajectory is ~$6m ARR (May 2025) to $40m+ by end-2025, at roughly 40% month-over-month growth — investor- and founder-reported, unaudited.
 - Churn is reported inconsistently: "zero churn" by one investor source, "sub-1%" by a company profile. Both are retained; the conservative sub-1% figure is used in the assessment.
@@ -111,10 +111,10 @@ The strategic claim is that the AI application layer is almost pure: replace the
 
 ## 9. Strategic Insights
 
-1. **Own the licence, not the tool.** Selling AI software to insurers was abandoned in favour of buying a carrier; the licence, regulatory relationships and capital are what competitors cannot copy with code.
-2. **Bearing weight is the moat.** Broker models are light but defenceless; a carrier is heavy but, once running, captures the full operational outcome.
-3. **Find the text-heavy industry.** Insurance is a document business, so an LLM-native operator can reprice its cost structure rather than merely automate a task.
-4. **The data flywheel is a claim, not yet a record.** More policies imply thicker claims data, better underwriting and sharper pricing — but the disclosed figures are unaudited and the loop is not demonstrated.
+1. **The licence was the asset to own.** Corgi dropped the plan to sell AI software to insurers and bought a licensed carrier instead. Competitors cannot reproduce the licence, regulatory relationships or capital base in code.
+2. **Owning the carrier captures the whole outcome.** A broker model is lighter and has no licence moat. A carrier holds reserves and reinsurance, and once approvals are in place it captures the bound policy directly.
+3. **Insurance runs on documents.** Policies, claims and filings are text, which lets an LLM-native operator reprice the whole cost structure.
+4. **The data flywheel remains a claim.** More policies should produce thicker claims data, better underwriting and sharper pricing. The disclosed figures are unaudited, and no source demonstrates the loop.
 5. **Regulation is both the barrier and the ceiling.** The same approvals that keep competitors out also set the pace of expansion and keep the company tied to capital.
 
 ## Post-Launch Developments
@@ -130,7 +130,7 @@ The strategic claim is that the AI application layer is almost pure: replace the
 
 ## What Would Change My Assessment?
 
-- **Audited financials** — ARR, loss ratio and a defined churn measure — would move this from a claim-based case to an observable business model.
+- **Audited financials** (ARR, loss ratio and a defined churn measure) would move this from a claim-based case to an observable business model.
 - **A confirmed headcount** resolving the ~70 vs ~100+ conflict would make the revenue-per-head thesis testable.
 - **A disclosed claim history for AI Liability / AI Malpractice** would validate or break the new-risk-pool thesis.
 - **Expansion to additional states or product lines on a stated timeline** would test the regulatory-pace constraint.

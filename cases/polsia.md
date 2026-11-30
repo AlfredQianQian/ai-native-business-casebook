@@ -40,9 +40,9 @@
 
 ## 2. Problem & Market
 
-The founder's earlier small AI products did not gain traction. The stated pivot was from "another tool that writes emails" to a system that runs the whole company. The product takes a business idea — or a "surprise me" option — then provisions servers, connects Stripe, opens a GitHub repository, writes a landing page, runs Meta ads, answers support and chases revenue. Each morning it sends a report of what it did overnight and what it plans next. Nine specialised agents are coordinated by an "AI CEO" that assigns work each night.
+The founder goes by Ben Broca and Ben Cera; both names refer to Victor-Benjamin Broca, the same person. His earlier small AI products did not gain traction, so he pivoted from email-writing tools to a system that runs the whole company. The product takes a business idea (or a "surprise me" option), then provisions servers, connects Stripe, opens a GitHub repository, writes a landing page, runs Meta ads, answers support and chases revenue. Each morning it sends a report of what it did overnight and what it plans next. Nine specialised agents are coordinated by an "AI CEO" that assigns work each night.
 
-The internal notes treat this as an AI-infrastructure / one-person-company platform case, deliberately differentiated from earlier single-founder ARR cases by its focus on cost structure and trust rather than on individual revenue.
+Customer numbers are reported on three dates: 7,600+ companies in 2026-05, 8,509 active companies in 2026-06 and 10,000 paying customers in a 2026-07 WSJ report. These are company or media claims, unaudited; no single count supersedes the others. The case is framed around cost structure and trust, where earlier single-founder ARR cases centred on individual revenue.
 
 ## 3. Business Model
 
@@ -68,7 +68,7 @@ The unit of sale is a functioning operating loop, not software alone and not a l
 | Human role | Humans approve high-risk actions only — large ad spend and the final code merge; the founder answered tickets on X at bug peaks | Company claim / verified as reported |
 | Cross-company memory | Anonymised learnings pooled into a shared knowledge base across 7,600+ companies | Company claim; the data-flywheel reading is an analytical hypothesis |
 
-The notes judge the technology itself as unremarkable: nine agents, Claude reasoning and MCP tool access can be approximated with LangGraph or CrewAI. The claimed assets are the accumulated cross-company memory and the narrative, both of which depend on scale and trust.
+Nine agents, Claude reasoning and MCP tool access can be approximated with LangGraph or CrewAI, so the technology offers little that is proprietary. The claimed assets are accumulated cross-company memory and the founder's narrative, both of which depend on continued scale and trust.
 
 ## 5. Human Capital
 
@@ -115,11 +115,11 @@ The notes judge the technology itself as unremarkable: nine agents, Claude reaso
 
 ## 9. Strategic Insights
 
-1. **This is workflow completion, not a proprietary model.** The product chains commodity capabilities into a paid whole; the complexity sits in the loop, not the model.
-2. **The cost scissors are not automatic.** Scale initially widened the gap in the wrong direction; the economics only moved after the model-sourcing decision changed.
-3. **Cross-company memory and dogfooding are soft assets.** Both depend on continued scale and trust, and neither is a hard barrier to replication.
-4. **Three revenue measures are not a growth series.** Treating ARR, run rate and calendar-year revenue as one sequence would manufacture a clean number the sources do not support.
-5. **A zero-employee structure shifts risk rather than removing it.** Failed deployments and accountability return to the customer and, in practice, to the founder.
+1. The product completes a workflow by chaining commodity capabilities into a paid whole. The complexity sits in the loop; no proprietary model is claimed.
+2. Scale first pushed costs the wrong way. The AI bill reached $500K in 2026-03 with 5,000 users and approached $1.2M/month in 2026-04. It fell to about $100K/month after the 2026-06 switch from Anthropic Opus/Sonnet to rented GPUs running MiniMax and GLM (company claim).
+3. Cross-company memory and the founder's dogfooding narrative are soft assets. Both depend on continued scale and trust; neither has a disclosed barrier to replication.
+4. ARR, run rate and calendar-year revenue describe different bases. The record includes $1M ARR in about 30 days, a $4.5M run rate (2026-03), close to $10M annualised (2026-05), $10M 2026 guidance (2026-07) and a 2026-06 dip from $10.75M ARR to $10.42M ARR. They do not form one growth series.
+5. A zero-employee structure leaves accountability with the customer and the founder. Trustpilot sits at 2.1/5, with about 70% one-star reviews and complaints about unusable output and failed deployments.
 
 ## Post-Launch Developments
 
@@ -134,11 +134,11 @@ The notes judge the technology itself as unremarkable: nine agents, Claude reaso
 
 ## What Would Change My Assessment?
 
-- **Audited revenue on a single stated basis** would replace the three-measure record.
-- **Disclosed gross margin after inference and the subscription/take split** would test the "cost scissors" claim.
-- **Public deployment-success data** would test the Trustpilot complaints rather than leaving them as sentiment.
-- **Evidence of a proprietary model or defensible dataset** would change the `workflow-completion` classification.
-- **A second employee or an operating team** would change the bus-factor assessment in either direction.
+- Audited revenue on a single stated basis would replace the three-measure record.
+- Disclosed gross margin after inference and the subscription/take split would test the cost-scissors claim.
+- Public deployment-success data would turn the Trustpilot complaints into a measured rate.
+- Evidence of a proprietary model or defensible dataset would change the `workflow-completion` classification.
+- A second employee or an operating team would change the bus-factor assessment in either direction.
 
 ## 10. Evidence Standard + Sources
 

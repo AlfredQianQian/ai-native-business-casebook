@@ -45,7 +45,7 @@ This case describes the business model only. It does not provide instructions fo
 
 Traditional voice production requires an actor, a studio, a director and post-production. Reported industry rates for a finished hour start around $300, and a change to a single line requires re-booking and re-recording. A language variant means another actor and another session.
 
-Fish Audio's stated position is that the industry spent a decade solving "reading characters correctly" and not "speaking well". Its product is positioned around expressive speech rather than intelligibility, with a company-published line — "Five seconds is easy. Five minutes is the test." — used to distinguish short demos from sustained performance. The commercial wedge is an API: text in, speech out, metered. The company reports that enterprise and developer customers supply about two-thirds of revenue.
+Fish Speech started as an open-source project trained on a single consumer RTX 4090 in a bedroom. Fish Audio's stated position is that the industry spent a decade on reading characters correctly and little on speaking well. The company positions the product on expressive speech; intelligibility is treated as solved. A company-published line ("Five seconds is easy. Five minutes is the test.") is used to separate short demos from sustained performance. The commercial wedge is a metered API: text in, speech out. The company reports that enterprise and developer customers supply about two-thirds of revenue.
 
 ## 3. Business Model
 
@@ -72,7 +72,7 @@ The sequence is worth separating from the product description: open source creat
 | Open-source base | Fish Speech repository with roughly 31k–33.3k stars depending on source and date | Conflicting — see §10 |
 | Human role | Users supply the text and choose the voice; the platform supplies generation, metering and rights controls | Verified as product structure |
 
-The division of labour is unusual in one respect: the community both distributes the product and trains the preference signal. The company describes post-training on real user preferences as a data flywheel — more users produce more signal about what listeners prefer. That is a company claim about the training process, not an independently audited pipeline.
+The community both distributes Fish Audio's product and supplies the preference signal for post-training. The company calls that loop a data flywheel: more users produce more signal about what listeners prefer. The case records it as a company claim, not an independently audited pipeline. On the model side, the company reports a Dual-AR design with a 4B Slow AR and a 400M Fast AR, 64 concurrent streams at over 8,000 tokens/s on H200 hardware, and a median first-audio latency of about 110 ms. These performance figures are company-reported; no independent benchmark was located.
 
 Compliance boundary: the case records the existence of voice-generation and voice-design capabilities as commercial features. It does not describe how to create or misuse a voice sample, and it does not name any public figure in connection with the technology.
 
@@ -106,7 +106,7 @@ Compliance boundary: the case records the existence of voice-generation and voic
 | **Other open speech models** | Public model weights and weights with research-only licences | Compete for the same developer attention |
 | **Platform-native speech features** | Bundled into video, agent and call products | Can absorb the API layer |
 
-The reported competitive gap is not capability alone — it is blind-listening preference and developer reputation. Whether that translates into enterprise procurement is an open question given the size difference.
+The company reports that S2.1 Pro won 66% blind-listener preference against competing models and held the top TTS-Arena position for seven months. Those are company-reported figures, not independent benchmarks. Developer reputation from the open-source Fish Speech repository is the other reported edge. ElevenLabs is far larger at the procurement table, with reported $500m ARR and 41% of Fortune 500 usage, so the conversion of listener preference into enterprise contracts remains untested.
 
 ## 8. Risks
 
@@ -121,11 +121,11 @@ The reported competitive gap is not capability alone — it is blind-listening p
 
 ## 9. Strategic Insights
 
-1. **Open source is a distribution channel, not a pricing strategy.** Fish Audio used a public repository to reach developers and game and anime communities, then monetised through metered access and enterprise terms.
-2. **Licence tiering is the actual business-model wall.** The service is only defensible while flagship weights remain outside commercial use. The strength of that wall is the central question, and it is a legal-and-product question rather than a model-quality question.
-3. **Market the result, not the component.** The company's positioning is expressive speech rather than transcription accuracy — a claim about what the buyer values, not a benchmark score.
-4. **Voice rights are part of the cost structure.** Any business selling generated speech must price the authorization and enforcement layer, not just inference. The company's stated three-minute takedown is a disclosed control; its effectiveness is not independently verified.
-5. **A high derived revenue-per-person figure is not a moat.** It follows from company-reported ARR and a small team; without audited margin it cannot support a durability claim.
+1. **Open source bought the distribution.** A public repository reached developers and the game and anime communities; metered access and enterprise terms turned that reach into revenue.
+2. **The licence wall is the defence.** Flagship weights stay outside commercial use, so production runs through the paid API. Whether that wall holds is a legal and product question; a better model alone would not settle it.
+3. **Sell the result the buyer values.** The company positions on expressive speech and leaves transcription accuracy to the side. That is a claim about buyer preference, not a benchmark score.
+4. **Rights enforcement is a cost line.** A generated-speech business has to pay for authorization and takedown work alongside inference. The company states a three-minute takedown; the case records no independent verification of that claim.
+5. **The $950k revenue-per-person figure is derived.** It comes from company-reported ARR and a 22-person team. Without audited margin, it says nothing about durability.
 
 ## Post-Launch Developments
 
@@ -142,7 +142,7 @@ The reported competitive gap is not capability alone — it is blind-listening p
 ## What Would Change My Assessment?
 
 - **Audited ARR and gross margin** would convert the central growth figure from a company claim to a verified fact.
-- **Independent blind-listening results** would test the "expressive speech" differentiation rather than repeating the company's ranking.
+- **Independent blind-listening results** would test whether "expressive speech" holds up beyond the company's own ranking.
 - **A signed enterprise contract with disclosed value** would show whether the company can move beyond developer usage.
 - **Verified takedown performance and authorization rates** would change the assessment of the rights-control layer from a company statement to an observable control.
 - **Relaxation of the flagship weights' research licence** would test the "licence tiering is the wall" thesis directly.
