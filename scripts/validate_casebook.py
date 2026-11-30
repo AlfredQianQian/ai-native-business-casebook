@@ -12,7 +12,8 @@ Checks:
   - INDEX.md / README.md relative links resolve
   - each case has Quick Reference, Evidence Register and numbered Sources
   - Claim IDs are unique; register -> source and source -> claim mappings resolve
-  - DATASET.dataset_version matches CITATION.cff version
+  - DATASET.dataset_version matches CITATION.cff version; CFF spec version is
+    pinned to 1.2.0 and CFF type values are valid for the schema
   - date fields are complete YYYY-MM-DD values and agree across DATASET.json,
     Case Metadata, Quick Reference and INDEX.md
 
@@ -407,6 +408,28 @@ def main():
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
     if "version:" not in cff or "preferred-citation:" not in cff:
         err("CITATION.cff: missing version or preferred-citation")
+
+    # cff-version is the CFF specification version, not the project version.
+    # It must stay at 1.2.0; bulk version bumps must never change it.
+    spec = re.search(r"^cff-version:\s*([0-9.]+)\s*$", cff, re.M)
+    if not spec:
+        err("CITATION.cff: missing or malformed cff-version")
+    elif spec.group(1) != "1.2.0":
+        err(f"CITATION.cff: cff-version is {spec.group(1)}, expected 1.2.0 "
+            "(the specification version, not the project version)")
+
+    # Top-level type is software|dataset; a preferred-citation reference type
+    # is data|database (not dataset). These differ in the CFF 1.2.0 schema.
+    top_type = re.search(r"^type:\s*(\S+)\s*$", cff, re.M)
+    if not top_type or top_type.group(1) not in ("software", "dataset"):
+        err(f"CITATION.cff: top-level type must be software or dataset, got "
+            f"{top_type.group(1) if top_type else 'none'}")
+    pref_block = cff.split("preferred-citation:")[1] if "preferred-citation:" in cff else ""
+    pref_type = re.search(r"^\s+type:\s*(\S+)\s*$", pref_block, re.M)
+    if pref_type and pref_type.group(1) not in ("data", "database"):
+        err(f"CITATION.cff: preferred-citation.type is {pref_type.group(1)}, "
+            "expected data or database in CFF 1.2.0")
+
     cff_version = re.search(r'^version:\s*"?([0-9.]+)"?', cff, re.M)
     if cff_version and cff_version.group(1) != data.get("dataset_version"):
         err(f"CITATION.cff version {cff_version.group(1)} does not match "

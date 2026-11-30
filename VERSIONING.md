@@ -72,6 +72,14 @@ https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/cases/
 
 A new release creates a new immutable tag. Older tags are not rewritten. If an error is found in a tagged version, the correction is published as a new patch tag and noted in the new Release Notes.
 
+## Zenodo readiness
+
+`CITATION.cff` follows CFF specification **1.2.0** (a fixed specification version, not the project version). It declares top-level `type: dataset` and `preferred-citation.type: data`, the values the CFF 1.2.0 schema accepts for a research collection. The file passes `cffconvert --validate`, and `scripts/validate_casebook.py` checks the specification version and type values on every push.
+
+No DOI is declared yet. A persistent DOI is planned after the JSIS submission has a decision, so that the archived casebook can be described as supporting research material for that paper rather than as a parallel theoretical contribution.
+
+The GitHub–Zenodo automatic integration is deliberately **not** enabled. It mints a DOI for every release, including consistency patches such as v1.2.1. The intended path is a manual deposit of a stable snapshot, with DOI metadata added to `CITATION.cff` under `identifiers` and `doi` once assigned.
+
 ---
 
 *Prepared by Alfred QIAN QIAN — [LinkedIn](https://www.linkedin.com/in/qqian/). Licensed under [CC BY-NC 4.0](LICENSE).*
