@@ -28,6 +28,7 @@ Dates describe different things: a rewrite is not a fact check. If only part of 
 - **Industry:** [...]
 - **Business Model:** [`taxonomy` value — see TAXONOMY.md]
 - **AI Position:** [`taxonomy` value]
+- **Economic Value Capture Mechanism:** [`taxonomy` value — where the money is actually made, e.g. `professional-augmentation`, `borrowed-capability-arbitrage`, `workflow-completion`]
 - **Key Finding:** [one or two sentences; a judgement that can be wrong]
 - **Evidence Limitation:** [what is not disclosed or not verified]
 - **Last Source Check:** [YYYY-MM-DD]

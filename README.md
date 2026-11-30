@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v0.2.3 — consistency patch.** Five researched cases, a controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v0.3.0 — research-content release.** Seven researched cases, a seven-dimension controlled taxonomy including `economic_value_capture_mechanism`, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
@@ -71,8 +71,12 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Enjamb Labs](cases/enjamb-labs.md) | Life-science R&D infrastructure | Why did the wedge shift from pharma workflows to Earned Intelligence? | Active | Current | 2026-11-30 |
 | [Explorium × Base44](cases/explorium-base44.md) | Enterprise data / AI app generation | What actually differs between a shutdown and a near-$250m ARR? | Explorium: Shut Down / Base44: Acquired | Historical Snapshot | 2026-11-24 |
 | [Evos](cases/evos.md) | AI operators for physical industries | How does an AI system earn autonomy from an experienced operator? | Active | Current | 2026-11-25 |
+| [Jasper](cases/jasper.md) | AI marketing software / enterprise governance | What happens when the model you rent becomes your competitor? | Active (repositioned) | Needs Re-verification | 2026-11-30 |
+| [Coconote](cases/coconote.md) | Consumer study subscription | How does a commodity capability become a paid workflow, and what does an acquirer buy? | Acquired by Quizlet | Needs Re-verification | 2026-11-30 |
 
 Two cases make an intentional pairing. **Gradient** and **Billow** operate in the same industry and at launch placed AI on opposite sides of the client relationship: Gradient kept the human in front and automated the back office; Billow sold automation to accounting firms. Billow's later "Hire your AI accountant" messaging means that contrast is now a **dated snapshot**, not a permanent taxonomy. The durable question is who owns the client relationship and who signs.
+
+**Jasper** and **Coconote** were added in v0.3.0 to extend the value-capture comparison. Jasper monetised a temporary gap between model capability and user proficiency — a rent the model owner could and did close. Coconote took a commodity capability (transcription) and charged for the complete workflow around it. Neither is presented as a template for success; both are recorded with their source conflicts and rejected claims.
 
 A note on provenance: the Billow case was reconstructed from the author's dated research logs and published note rather than from a standalone final draft. It is included because the underlying sources were captured at the time, but it carries a re-verification flag. This is stated in the case itself.
 
@@ -82,7 +86,7 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 |---|---|
 | [`INDEX.md`](INDEX.md) | Compact case and entity index with classification tags, keywords and canonical case links |
 | [`DATASET.json`](DATASET.json) | Structured metadata for programmatic retrieval: one flat current `classification` and one `classification_history` per company entity, with two separate entities for the paired case |
-| [`TAXONOMY.md`](TAXONOMY.md) | Controlled vocabulary for AI position, business model, human relationship, pricing, customer and deliverable |
+| [`TAXONOMY.md`](TAXONOMY.md) | Seven-dimension controlled vocabulary: AI position, business model, human relationship, pricing, customer, deliverable, and economic value capture mechanism |
 | [`llms.txt`](llms.txt) | Low-cost machine-reading entry point; not a guarantee of AI indexing |
 | [`CROSS_CASE_ANALYSIS.md`](CROSS_CASE_ANALYSIS.md) | Descriptive comparison of the current cases, with explicit limits on what the sample supports |
 | [`CASE_TEMPLATE.md`](CASE_TEMPLATE.md) | Standard case structure for new additions |

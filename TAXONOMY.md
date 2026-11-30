@@ -78,18 +78,38 @@ The case-level `classification` is a convenience union of all entities in that c
 | `outcome` | An operational result completed on the customer's behalf |
 | `data` | Records, environments, or evaluations |
 
+## 7. Economic Value Capture Mechanism (`economic_value_capture_mechanism`)
+
+Added in v0.3.0. This dimension asks **where the money is actually made**, not what the product does. It is deliberately descriptive and is not a quality ranking.
+
+| Value | Meaning |
+|---|---|
+| `professional-augmentation` | AI lowers delivery cost; a licensed human retains judgement and liability |
+| `workflow-automation` | Automation sold into an existing professional workflow |
+| `knowledge-data-infrastructure` | The recorded expertise or data is the asset; the interface changes with the buyer |
+| `decision-input` | AI supplies an input to someone else's decision |
+| `application-delivery` | AI produces and runs the artefact the customer buys |
+| `operational-outcome` | Charged against an operational result completed on the customer's behalf |
+| `borrowed-capability-arbitrage` | Revenue from the gap between model capability and user proficiency; the supplier can close it |
+| `workflow-completion` | Value from chaining a commodity capability into a complete paid workflow |
+
 ## Current case mapping
 
-| Case / entity | AI position | Business model | Human relationship | Pricing | Customer | Deliverable |
-|---|---|---|---|---|---|---|
-| Gradient | `back-office` | `ai-native-service` | `human-led` | `subscription` | `smb` | `completed-work` |
-| Billow — launch | `workflow` | `ai-tooling` | `human-supervised` | `not-disclosed` | `professional-firm` | `completed-work` |
-| Billow — current | `workflow` + `front-office` | `ai-tooling` + `ai-native-service` | `human-supervised` | `subscription` | `professional-firm`, `smb` | `completed-work` |
-| Enjamb — launch | `connection-layer` | `ai-tooling` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` |
-| Enjamb — current | `data-infrastructure` | `ai-tooling`¹ | `human-supervised` | `not-disclosed` | `research-lab` | `data` |
-| Explorium | `data-infrastructure` | `usage-based-platform` | `human-supervised` | `usage-based` | `enterprise` | `data` |
-| Base44 | `application-delivery` | `subscription` | `human-led` | `subscription`, `usage-based` | `smb`, `individual` | `software` |
-| Evos | `execution-layer` | `outcome-based-service` | `graded-autonomy` | `outcome-based` | `smb` | `outcome` |
+| Case / entity | AI position | Business model | Human relationship | Pricing | Customer | Deliverable | Value capture |
+|---|---|---|---|---|---|---|---|
+| Gradient | `back-office` | `ai-native-service` | `human-led` | `subscription` | `smb` | `completed-work` | `professional-augmentation` |
+| Billow — launch | `workflow` | `ai-tooling` | `human-supervised` | `not-disclosed` | `professional-firm` | `completed-work` | `workflow-automation` |
+| Billow — current | `workflow` + `front-office` | `ai-tooling` + `ai-native-service` | `human-supervised` | `subscription` | `professional-firm`, `smb` | `completed-work` | `workflow-automation` |
+| Enjamb — launch | `connection-layer` | `ai-tooling` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` | `knowledge-data-infrastructure` |
+| Enjamb — current | `data-infrastructure` | `ai-tooling`¹ | `human-supervised` | `not-disclosed` | `research-lab` | `data` | `knowledge-data-infrastructure` |
+| Explorium | `data-infrastructure` | `usage-based-platform` | `human-supervised` | `usage-based` | `enterprise` | `data` | `decision-input` |
+| Base44 | `application-delivery` | `subscription` | `human-led` | `subscription`, `usage-based` | `smb`, `individual` | `software` | `application-delivery` |
+| Evos | `execution-layer` | `outcome-based-service` | `graded-autonomy` | `outcome-based` | `smb` | `outcome` | `operational-outcome` |
+| Jasper — launch | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `software` | `borrowed-capability-arbitrage`² |
+| Jasper — current | `workflow` | `ai-enabled-service` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` | `workflow-automation` |
+| Coconote | `front-office` | `subscription` | `human-led` | `subscription` | `individual` | `completed-work` | `workflow-completion` |
+
+² Jasper's launch-era value capture is recorded as `borrowed-capability-arbitrage` because the reported gross margin came from a temporary gap between model capability and user proficiency, not from a proprietary asset. The current value capture moves to governance/workflow. See `cases/jasper.md`.
 
 ¹ Enjamb's current revenue model is **not disclosed**. `ai-tooling` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. The `usage-based-platform` label was removed in v0.2.1 to avoid implying an undisclosed billing model. Authoritative records are in `DATASET.json`: `classification` for the current state and `classification_history` for the dated launch/current comparison.
 

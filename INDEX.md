@@ -88,6 +88,40 @@ This case contains **two separate company entities** with different outcomes. In
 - Keywords: vibe coding, app generation, Wix, ARR, non-GAAP gross margin, Base 1 model, subscription credits
 - Case: [`cases/explorium-base44.md`](cases/explorium-base44.md)
 
+## Consumer Subscription and AI-Native Marketing
+
+### Jasper
+
+- Sector: AI marketing software; enterprise content governance
+- Entity: Jasper (Active, repositioned; verification status `Needs Re-verification`)
+- Business Model: `subscription` at launch; `ai-enabled-service` currently
+- AI Position: `front-office` at launch; `workflow` currently
+- Value Capture: `borrowed-capability-arbitrage` at launch; `workflow-automation` currently
+- Human Role: `human-supervised` — governance, approval and accountability after the pivot
+- Pricing: `subscription` at launch; currently not disclosed
+- Deliverable: `software` at launch; `completed-work` currently
+- Core Question: What happens to a company whose value capture depends on a capability owned by its supplier?
+- Evidence Level: Mixed — $125m Series A at $1.5bn verified with a published correction; revenue claims company-reported; one widely circulated ARR figure rejected
+- Sources Last Checked: 2026-11-30
+- Keywords: AI writing, wrapper, platform dependency, pivot, enterprise marketing, valuation
+- Case: [`cases/jasper.md`](cases/jasper.md)
+
+### Coconote
+
+- Sector: AI study tools; consumer subscription
+- Entity: Coconote (Acquired by Quizlet, 2026-02-05; verification status `Needs Re-verification`)
+- Business Model: `subscription`
+- AI Position: `front-office`
+- Value Capture: `workflow-completion`
+- Human Role: `human-led` — student verifies generated study material
+- Pricing: `subscription` — $99/year at launch; $59/year on web as of 2026-11-24
+- Deliverable: `completed-work`
+- Core Question: How does a small team turn a commodity capability into a paid consumer workflow, and what does an acquirer buy?
+- Evidence Level: Mixed — acquisition and views verified via acquirer; ARR/EBITDA founder-reported; conflicting third-party MRR retained
+- Sources Last Checked: 2026-11-30
+- Keywords: consumer subscription, study tools, creator distribution, Quizlet, acquisition
+- Case: [`cases/coconote.md`](cases/coconote.md)
+
 ## Physical Industries
 
 ### Evos

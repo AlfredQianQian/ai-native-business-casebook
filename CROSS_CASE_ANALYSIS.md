@@ -1,6 +1,6 @@
 # Cross-Case Analysis — Descriptive Comparison
 
-This file compares the **current five cases**. It is deliberately descriptive: with five cases (six company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
+This file compares the **current seven cases**. It is deliberately descriptive: with seven cases (eight company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
 
 Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.json`](DATASET.json).
 
@@ -16,6 +16,9 @@ Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.
 | Explorium | `data-infrastructure` | `human-supervised` — analysts and sales teams | Value must be proved inside somebody else's workflow | Sells an input to a customer decision |
 | Base44 | `application-delivery` | `human-led` — customer operates the result | Inference cost per unit of use | Sells the running artefact by subscription plus credits |
 | Evos | `execution-layer` | `graded-autonomy` — earned and revocable | Stale rules, exception drift and human review minutes | Sells a completed operational outcome by task / role / function |
+| Jasper (launch) | `front-office` | `human-supervised` — user edits output | Supplier owns the capability; user learning gap closes | Rents a temporary gap between model capability and user proficiency |
+| Jasper (current) | `workflow` | `human-supervised` — approval and compliance | Enterprise procurement; larger competitors | Sells governance: what may be published, approval trail, accountability |
+| Coconote | `front-office` | `human-led` — student checks material | Consent, accuracy, creator volatility | Chains a commodity capability into a complete paid study workflow |
 
 ## 2. Where AI captures economic value — a working question
 
@@ -30,6 +33,10 @@ The current cases illustrate five different answers without proving that any one
 3. **Connecting systems the customer refuses to migrate** — Enjamb at launch. Institutional inertia becomes the entry ramp.
 4. **Supplying an input to someone else's decision** — Explorium. Value depends on lift inside a workflow the vendor does not own.
 5. **Delivering the outcome directly** — Base44 and Evos. One sells software, the other sells completed operations; both carry usage or delivery cost inside the price.
+6. **Renting a knowledge gap** — Jasper at launch. Revenue came from users not yet able to use the model directly; the supplier closed the gap by distributing the same capability for free.
+7. **Completing a workflow around a commodity input** — Coconote. Transcription was available everywhere; the paid unit was the chain from lecture capture through practice and retention.
+
+v0.3.0 formalises these as the `economic_value_capture_mechanism` dimension in `TAXONOMY.md`. The two new answers sharpen the contrast: a margin that depends on **what the user does not yet know** is structurally different from one that depends on **work the user does not want to assemble**. The first can be closed by the supplier; the second must be replicated by a competitor.
 
 These are **descriptions of mechanisms**, not a ranking. The sample contains too few companies, no matched cohorts, and no audited unit economics for most entities.
 
@@ -38,7 +45,8 @@ These are **descriptions of mechanisms**, not a ranking. The sample contains too
 - **Human responsibility does not disappear when AI enters the workflow.** It moves. Gradient keeps it in front, Billow retains CPA oversight, Enjamb keeps specialist approval, and Evos makes it a gate that governs autonomy. Only Base44 places the artefact directly with the user, and its invoice cost still appears in gross margin.
 - **Pricing follows what is delivered.** Fixed monthly fees appear where the deliverable is professional work; usage credits where the deliverable is a tool; task / role tiers where the deliverable is an operation. This is an observed alignment in five cases, not a general rule.
 - **Positioning is not a stable classification input.** Billow and Enjamb both changed their public story within months. Any taxonomy row therefore carries a date, and a change creates a second row rather than overwriting the first.
-- **A negative case prevents a success-only narrative.** Explorium's closure and Base44's growth under Wix are kept together precisely so that outcome cannot be reduced to one founder trait. The public evidence supports structural differences, not a causal proof.
+- **A negative case prevents a success-only narrative.** Explorium's closure and Base44's growth under Wix are kept together precisely so that outcome cannot be reduced to one founder trait. The public evidence supports structural differences, not a causal proof. Jasper adds a second negative case with a different mechanism: not closure, but a valuation reset forced by the supplier entering the market.
+- **Rejected and conflicting claims are part of the record, not noise.** The Jasper case rejects the widely circulated "$120m → $55m ARR" figure for lack of audit support; the Coconote case retains both the founder-reported $6.7m ARR and a competitor's $200k MRR without averaging them. A case library that silently drops inconvenient numbers is not a research source.
 - **The most transferable single observation comes from Evos:** autonomy is earned and revocable, not switched on at deployment. This is a design principle visible in one case, not an industry finding.
 
 ## 4. What this sample does NOT support

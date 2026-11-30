@@ -1,12 +1,12 @@
 {
-  "dataset_version": "0.2.3",
-  "schema_version": "0.2.3",
+  "dataset_version": "0.3.0",
+  "schema_version": "0.3.0",
   "snapshot_date": "2026-11-30",
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
   "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
-  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v0.2.3",
-  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.3/DATASET.json",
+  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v0.3.0",
+  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.3.0/DATASET.json",
   "case_content_pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
   "license": "CC-BY-NC-4.0",
   "author": "Alfred QIAN QIAN",
@@ -43,14 +43,36 @@
       "key_finding": "Gradient automates accounting operations in the back office while retaining licensed CPAs for client-facing judgement and professional liability.",
       "evidence_limitation": "Revenue, gross margin, customer count and retention have not been publicly disclosed.",
       "evidence_level": "Mixed",
-      "keywords": ["accounting", "professional services", "CPA", "fixed fee", "back-office automation", "professional liability"],
+      "keywords": [
+        "accounting",
+        "professional services",
+        "CPA",
+        "fixed fee",
+        "back-office automation",
+        "professional liability"
+      ],
       "classification": {
-        "ai_position": ["back-office"],
-        "business_model": ["ai-native-service"],
-        "human_relationship": ["human-led"],
-        "pricing": ["subscription"],
-        "customer_type": ["smb"],
-        "deliverable": ["completed-work"]
+        "ai_position": [
+          "back-office"
+        ],
+        "business_model": [
+          "ai-native-service"
+        ],
+        "human_relationship": [
+          "human-led"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "smb"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "professional-augmentation"
+        ]
       },
       "entities": [
         {
@@ -59,12 +81,27 @@
           "role": "subject",
           "classification_as_of": "2026-11-25",
           "classification": {
-            "ai_position": ["back-office"],
-            "business_model": ["ai-native-service"],
-            "human_relationship": ["human-led"],
-            "pricing": ["subscription"],
-            "customer_type": ["smb"],
-            "deliverable": ["completed-work"]
+            "ai_position": [
+              "back-office"
+            ],
+            "business_model": [
+              "ai-native-service"
+            ],
+            "human_relationship": [
+              "human-led"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "smb"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "professional-augmentation"
+            ]
           },
           "classification_history": [
             {
@@ -76,7 +113,8 @@
                 "human_relationship": "human-led",
                 "pricing": "subscription",
                 "customer_type": "smb",
-                "deliverable": "completed-work"
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "professional-augmentation"
               },
               "secondary": {}
             }
@@ -100,14 +138,39 @@
       "key_finding": "Billow's launch-era automation positioning has expanded into a combined AI-accountant service and professional-workflow automation narrative; the professional-versus-end-customer split is no longer a stable binary.",
       "evidence_limitation": "Performance metrics come from a non-public one-pager and were not re-tested; revenue, margin and retention are undisclosed.",
       "evidence_level": "Mixed",
-      "keywords": ["accounting", "close automation", "CPA oversight", "AI accountant", "GTM evolution", "exception handling"],
+      "keywords": [
+        "accounting",
+        "close automation",
+        "CPA oversight",
+        "AI accountant",
+        "GTM evolution",
+        "exception handling"
+      ],
       "classification": {
-        "ai_position": ["workflow", "front-office"],
-        "business_model": ["ai-tooling", "ai-native-service"],
-        "human_relationship": ["human-supervised"],
-        "pricing": ["subscription"],
-        "customer_type": ["professional-firm", "smb"],
-        "deliverable": ["completed-work"]
+        "ai_position": [
+          "workflow",
+          "front-office"
+        ],
+        "business_model": [
+          "ai-tooling",
+          "ai-native-service"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "professional-firm",
+          "smb"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-automation"
+        ]
       },
       "entities": [
         {
@@ -117,12 +180,30 @@
           "founder_name_spelling_verified": "Joanathan McIntosh",
           "classification_as_of": "2026-11-30",
           "classification": {
-            "ai_position": ["workflow", "front-office"],
-            "business_model": ["ai-tooling", "ai-native-service"],
-            "human_relationship": ["human-supervised"],
-            "pricing": ["subscription"],
-            "customer_type": ["professional-firm", "smb"],
-            "deliverable": ["completed-work"]
+            "ai_position": [
+              "workflow",
+              "front-office"
+            ],
+            "business_model": [
+              "ai-tooling",
+              "ai-native-service"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "professional-firm",
+              "smb"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-automation"
+            ]
           },
           "classification_history": [
             {
@@ -134,7 +215,8 @@
                 "human_relationship": "human-supervised",
                 "pricing": "not-disclosed",
                 "customer_type": "professional-firm",
-                "deliverable": "completed-work"
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-automation"
               },
               "secondary": {}
             },
@@ -147,12 +229,19 @@
                 "human_relationship": "human-supervised",
                 "pricing": "subscription",
                 "customer_type": "professional-firm",
-                "deliverable": "completed-work"
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-automation"
               },
               "secondary": {
-                "ai_position": ["front-office"],
-                "business_model": ["ai-native-service"],
-                "customer_type": ["smb"]
+                "ai_position": [
+                  "front-office"
+                ],
+                "business_model": [
+                  "ai-native-service"
+                ],
+                "customer_type": [
+                  "smb"
+                ]
               }
             }
           ]
@@ -174,14 +263,39 @@
       "key_finding": "The proprietary record of how experts got good is the stated asset; the interface to it changed from a pharma system connector to custom models and data/RL environments for AI and robotics labs.",
       "evidence_limitation": "Traction, accuracy and certification claims are company-reported; the seed amount has a single secondary source and remains unconfirmed.",
       "evidence_level": "Mixed",
-      "keywords": ["pharma", "Benchling", "Veeva", "Medidata", "SAS", "Earned Intelligence", "RL environments", "custom models", "13 labs"],
+      "keywords": [
+        "pharma",
+        "Benchling",
+        "Veeva",
+        "Medidata",
+        "SAS",
+        "Earned Intelligence",
+        "RL environments",
+        "custom models",
+        "13 labs"
+      ],
       "classification": {
-        "ai_position": ["data-infrastructure"],
-        "business_model": ["ai-tooling"],
-        "human_relationship": ["human-supervised"],
-        "pricing": ["not-disclosed"],
-        "customer_type": ["research-lab"],
-        "deliverable": ["data"]
+        "ai_position": [
+          "data-infrastructure"
+        ],
+        "business_model": [
+          "ai-tooling"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "research-lab"
+        ],
+        "deliverable": [
+          "data"
+        ],
+        "economic_value_capture_mechanism": [
+          "knowledge-data-infrastructure"
+        ]
       },
       "entities": [
         {
@@ -190,12 +304,27 @@
           "role": "subject",
           "classification_as_of": "2026-11-30",
           "classification": {
-            "ai_position": ["data-infrastructure"],
-            "business_model": ["ai-tooling"],
-            "human_relationship": ["human-supervised"],
-            "pricing": ["not-disclosed"],
-            "customer_type": ["research-lab"],
-            "deliverable": ["data"]
+            "ai_position": [
+              "data-infrastructure"
+            ],
+            "business_model": [
+              "ai-tooling"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "research-lab"
+            ],
+            "deliverable": [
+              "data"
+            ],
+            "economic_value_capture_mechanism": [
+              "knowledge-data-infrastructure"
+            ]
           },
           "classification_history": [
             {
@@ -207,7 +336,8 @@
                 "human_relationship": "human-supervised",
                 "pricing": "not-disclosed",
                 "customer_type": "enterprise",
-                "deliverable": "completed-work"
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "knowledge-data-infrastructure"
               },
               "secondary": {}
             },
@@ -220,7 +350,8 @@
                 "human_relationship": "human-supervised",
                 "pricing": "not-disclosed",
                 "customer_type": "research-lab",
-                "deliverable": "data"
+                "deliverable": "data",
+                "economic_value_capture_mechanism": "knowledge-data-infrastructure"
               },
               "secondary": {}
             }
@@ -243,14 +374,47 @@
       "key_finding": "The useful comparison is between an input product absorbed into someone else's workflow and an output product that delivers the running application; the evidence does not support attributing either outcome to founder quality alone.",
       "evidence_limitation": "Base44 ARR and non-GAAP gross margin are reported by Wix, not audited standalone revenue; Explorium revenue, cost and closure headcount were not disclosed.",
       "evidence_level": "Strong for Wix-reported figures; limited for Explorium economics",
-      "keywords": ["external data", "lead scoring", "AgentSource", "vibe coding", "Wix", "ARR", "non-GAAP gross margin", "shutdown", "acquisition"],
+      "keywords": [
+        "external data",
+        "lead scoring",
+        "AgentSource",
+        "vibe coding",
+        "Wix",
+        "ARR",
+        "non-GAAP gross margin",
+        "shutdown",
+        "acquisition"
+      ],
       "classification": {
-        "ai_position": ["data-infrastructure", "application-delivery"],
-        "business_model": ["usage-based-platform", "subscription"],
-        "human_relationship": ["human-supervised", "human-led"],
-        "pricing": ["usage-based", "subscription"],
-        "customer_type": ["enterprise", "smb", "individual"],
-        "deliverable": ["data", "software"]
+        "ai_position": [
+          "data-infrastructure",
+          "application-delivery"
+        ],
+        "business_model": [
+          "usage-based-platform",
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-supervised",
+          "human-led"
+        ],
+        "pricing": [
+          "usage-based",
+          "subscription"
+        ],
+        "customer_type": [
+          "enterprise",
+          "smb",
+          "individual"
+        ],
+        "deliverable": [
+          "data",
+          "software"
+        ],
+        "economic_value_capture_mechanism": [
+          "decision-input",
+          "application-delivery"
+        ]
       },
       "entities": [
         {
@@ -260,12 +424,27 @@
           "shutdown_announced": "2026-11-03",
           "classification_as_of": "2026-11-24",
           "classification": {
-            "ai_position": ["data-infrastructure"],
-            "business_model": ["usage-based-platform"],
-            "human_relationship": ["human-supervised"],
-            "pricing": ["usage-based"],
-            "customer_type": ["enterprise"],
-            "deliverable": ["data"]
+            "ai_position": [
+              "data-infrastructure"
+            ],
+            "business_model": [
+              "usage-based-platform"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "usage-based"
+            ],
+            "customer_type": [
+              "enterprise"
+            ],
+            "deliverable": [
+              "data"
+            ],
+            "economic_value_capture_mechanism": [
+              "decision-input"
+            ]
           },
           "classification_history": [
             {
@@ -277,7 +456,8 @@
                 "human_relationship": "human-supervised",
                 "pricing": "usage-based",
                 "customer_type": "enterprise",
-                "deliverable": "data"
+                "deliverable": "data",
+                "economic_value_capture_mechanism": "decision-input"
               },
               "secondary": {}
             }
@@ -291,12 +471,29 @@
           "acquisition_date": "2025-06-18",
           "classification_as_of": "2026-11-24",
           "classification": {
-            "ai_position": ["application-delivery"],
-            "business_model": ["subscription"],
-            "human_relationship": ["human-led"],
-            "pricing": ["subscription", "usage-based"],
-            "customer_type": ["smb", "individual"],
-            "deliverable": ["software"]
+            "ai_position": [
+              "application-delivery"
+            ],
+            "business_model": [
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-led"
+            ],
+            "pricing": [
+              "subscription",
+              "usage-based"
+            ],
+            "customer_type": [
+              "smb",
+              "individual"
+            ],
+            "deliverable": [
+              "software"
+            ],
+            "economic_value_capture_mechanism": [
+              "application-delivery"
+            ]
           },
           "classification_history": [
             {
@@ -308,11 +505,16 @@
                 "human_relationship": "human-led",
                 "pricing": "subscription",
                 "customer_type": "smb",
-                "deliverable": "software"
+                "deliverable": "software",
+                "economic_value_capture_mechanism": "application-delivery"
               },
               "secondary": {
-                "pricing": ["usage-based"],
-                "customer_type": ["individual"]
+                "pricing": [
+                  "usage-based"
+                ],
+                "customer_type": [
+                  "individual"
+                ]
               }
             }
           ]
@@ -334,14 +536,36 @@
       "key_finding": "Autonomy is earned and revocable, not switched on at deployment; approvals and corrections turn expert judgement into scoped operating authority.",
       "evidence_limitation": "Accuracy definition, audited revenue, team size, retention and human review minutes are not disclosed.",
       "evidence_level": "Mixed",
-      "keywords": ["agentic operations", "invoice audit", "tacit knowledge", "progressive autonomy", "24-hour go-live", "outcome pricing"],
+      "keywords": [
+        "agentic operations",
+        "invoice audit",
+        "tacit knowledge",
+        "progressive autonomy",
+        "24-hour go-live",
+        "outcome pricing"
+      ],
       "classification": {
-        "ai_position": ["execution-layer"],
-        "business_model": ["outcome-based-service"],
-        "human_relationship": ["graded-autonomy"],
-        "pricing": ["outcome-based"],
-        "customer_type": ["smb"],
-        "deliverable": ["outcome"]
+        "ai_position": [
+          "execution-layer"
+        ],
+        "business_model": [
+          "outcome-based-service"
+        ],
+        "human_relationship": [
+          "graded-autonomy"
+        ],
+        "pricing": [
+          "outcome-based"
+        ],
+        "customer_type": [
+          "smb"
+        ],
+        "deliverable": [
+          "outcome"
+        ],
+        "economic_value_capture_mechanism": [
+          "operational-outcome"
+        ]
       },
       "entities": [
         {
@@ -350,12 +574,27 @@
           "role": "subject",
           "classification_as_of": "2026-11-25",
           "classification": {
-            "ai_position": ["execution-layer"],
-            "business_model": ["outcome-based-service"],
-            "human_relationship": ["graded-autonomy"],
-            "pricing": ["outcome-based"],
-            "customer_type": ["smb"],
-            "deliverable": ["outcome"]
+            "ai_position": [
+              "execution-layer"
+            ],
+            "business_model": [
+              "outcome-based-service"
+            ],
+            "human_relationship": [
+              "graded-autonomy"
+            ],
+            "pricing": [
+              "outcome-based"
+            ],
+            "customer_type": [
+              "smb"
+            ],
+            "deliverable": [
+              "outcome"
+            ],
+            "economic_value_capture_mechanism": [
+              "operational-outcome"
+            ]
           },
           "classification_history": [
             {
@@ -367,7 +606,217 @@
                 "human_relationship": "graded-autonomy",
                 "pricing": "outcome-based",
                 "customer_type": "smb",
-                "deliverable": "outcome"
+                "deliverable": "outcome",
+                "economic_value_capture_mechanism": "operational-outcome"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jasper",
+      "title": "Jasper — When the Model You Rent Becomes Your Competitor",
+      "file": "cases/jasper.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/jasper.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.3.0/cases/jasper.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "sources_last_checked_note": "Funding and pivot verified; 2026 product line from a single company post.",
+      "company_status": "Active (repositioned)",
+      "verification_status": "Needs Re-verification",
+      "core_question": "What happens to a company whose value capture depends on a capability owned by its supplier?",
+      "key_finding": "Jasper's early economics came from a temporary knowledge gap, not a durable asset; when the model owner distributed the same capability for free, the company moved from writing to governance.",
+      "evidence_limitation": "Revenue figures beyond 2022 are company-reported or media estimates; the $120m to $55m ARR collapse was rejected for lack of audit support.",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "AI writing",
+        "wrapper",
+        "platform dependency",
+        "pivot",
+        "enterprise marketing",
+        "valuation"
+      ],
+      "classification": {
+        "ai_position": [
+          "workflow"
+        ],
+        "business_model": [
+          "ai-enabled-service"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "enterprise"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-automation"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Jasper",
+          "status": "Active (repositioned)",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "workflow"
+            ],
+            "business_model": [
+              "ai-enabled-service"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "enterprise"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-automation"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "launch",
+              "as_of": "2022-10-18",
+              "primary": {
+                "ai_position": "front-office",
+                "business_model": "subscription",
+                "human_relationship": "human-supervised",
+                "pricing": "subscription",
+                "customer_type": "smb",
+                "deliverable": "software",
+                "economic_value_capture_mechanism": "borrowed-capability-arbitrage"
+              },
+              "secondary": {
+                "customer_type": [
+                  "individual"
+                ]
+              }
+            },
+            {
+              "period": "current",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "workflow",
+                "business_model": "ai-enabled-service",
+                "human_relationship": "human-supervised",
+                "pricing": "not-disclosed",
+                "customer_type": "enterprise",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-automation"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coconote",
+      "title": "Coconote — Turning a Lecture into a Subscription, Then into an Acquisition",
+      "file": "cases/coconote.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/coconote.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.3.0/cases/coconote.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "sources_last_checked_note": "Acquisition verified; founder-reported financials not re-audited.",
+      "company_status": "Acquired",
+      "verification_status": "Needs Re-verification",
+      "core_question": "How does a small team turn a commodity capability into a paid consumer workflow, and what does an acquirer actually buy?",
+      "key_finding": "The value was not transcription but the steps after a lecture ends; Quizlet lacked the classroom-to-practice link.",
+      "evidence_limitation": "ARR, pricing and EBITDA are founder-reported; a third-party source gives materially lower MRR. Deal value undisclosed.",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "consumer subscription",
+        "study tools",
+        "creator distribution",
+        "Quizlet",
+        "acquisition"
+      ],
+      "classification": {
+        "ai_position": [
+          "front-office"
+        ],
+        "business_model": [
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-led"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "individual"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-completion"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Coconote",
+          "status": "Acquired",
+          "role": "subject",
+          "acquired_by": "Quizlet",
+          "acquisition_date": "2026-02-05",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "front-office"
+            ],
+            "business_model": [
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-led"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "individual"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-completion"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "front-office",
+                "business_model": "subscription",
+                "human_relationship": "human-led",
+                "pricing": "subscription",
+                "customer_type": "individual",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-completion"
               },
               "secondary": {}
             }

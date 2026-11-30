@@ -49,8 +49,8 @@ def parse_taxonomy():
             value = re.match(r"^\| `([a-z0-9-]+)` \|", line)
             if value:
                 vocab[current].add(value.group(1))
-    if len(vocab) != 6:
-        err(f"TAXONOMY.md: expected 6 controlled dimensions, found {len(vocab)}: {sorted(vocab)}")
+    if len(vocab) != 7:
+        err(f"TAXONOMY.md: expected 7 controlled dimensions, found {len(vocab)}: {sorted(vocab)}")
     return vocab
 
 
@@ -286,17 +286,24 @@ def main():
 
     vocab = parse_taxonomy()
     cases = data.get("cases", [])
-    if len(cases) != 5:
-        err(f"DATASET.json: expected 5 cases, found {len(cases)}")
+    if len(cases) < 5:
+        err(f"DATASET.json: expected at least 5 cases, found {len(cases)}")
 
-    case_base = data.get("case_content_pinned_base_url", "").rstrip("/") + "/"
+    # Cases added after v0.2.0 cannot be pinned to that tag; they pin to the
+    # release in which they first appeared. Accept either documented base.
+    allowed_bases = [
+        data.get("case_content_pinned_base_url", "").rstrip("/") + "/",
+        data.get("dataset_pinned_url", "").rsplit("/", 1)[0] + "/",
+    ]
+    allowed_bases = [b for b in allowed_bases if b != "/"]
     for case in cases:
         cid = case.get("id", "?")
         rel = case.get("file", "")
         if not (ROOT / rel).exists():
             err(f"{cid}: case file '{rel}' does not exist")
-        if not str(case.get("pinned_url", "")).startswith(case_base):
-            err(f"{cid}: pinned_url does not use case_content_pinned_base_url")
+        pinned = str(case.get("pinned_url", ""))
+        if not any(pinned.startswith(b) for b in allowed_bases):
+            err(f"{cid}: pinned_url does not use a documented immutable tag base")
 
         case_flat = flatten_object(case.get("classification", {}),
                                    f"{cid}.classification", vocab, require_arrays=True)

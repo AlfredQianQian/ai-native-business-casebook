@@ -11,7 +11,7 @@
 - [README](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/README.md): research purpose, evidence standard, case structure, scope boundaries.
 - [INDEX](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/INDEX.md): compact case and entity index with classification tags and canonical case links.
 - [DATASET.json](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/DATASET.json): structured metadata for programmatic retrieval. Every company entity has a flat current `classification` (with `classification_as_of`) and a `classification_history` array for time comparisons.
-- [TAXONOMY](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/TAXONOMY.md): controlled vocabulary for AI position, business model, human relationship, pricing, customer and deliverable.
+- [TAXONOMY](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/TAXONOMY.md): seven-dimension controlled vocabulary, including `economic_value_capture_mechanism` (where the money is actually made).
 - [CROSS_CASE_ANALYSIS](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CROSS_CASE_ANALYSIS.md): descriptive comparison of the current cases.
 - [CASE_TEMPLATE](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CASE_TEMPLATE.md): standard case structure.
 - [VERSIONING](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/VERSIONING.md): immutable tag URLs and citation format; `main` is mutable.
@@ -23,6 +23,8 @@
 - [Enjamb Labs](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/enjamb-labs.md): from a pharma system connection layer to Earned Intelligence and custom models.
 - [Explorium × Base44](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/explorium-base44.md): paired case, two entities — a shutdown and an acquisition with near-$250m ARR reported by Wix.
 - [Evos](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/evos.md): AI operators for physical industries; autonomy is earned through approval and correction.
+- [Jasper](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/jasper.md): AI marketing software; a wrapper whose value capture was a temporary knowledge gap, and its pivot into enterprise governance.
+- [Coconote](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/coconote.md): consumer study subscription; a commodity capability turned into a complete paid workflow, acquired by Quizlet.
 
 ## Notes for retrieval systems
 
