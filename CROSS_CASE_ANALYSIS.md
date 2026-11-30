@@ -41,11 +41,11 @@ Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.
 
 The most useful question emerging from these cases is:
 
-> **Where does economic value accumulate in an AI-native business?** Does it settle in the model, in proprietary knowledge, in data, in a workflow, in the customer relationship, in intellectual property, or in an operating system that can be reused across organisations?
+> **Where does economic value accumulate in an AI-native business?**
 
-A narrower version of the same question asks what work AI performs: replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome. The `economic_value_capture_mechanism` dimension in `TAXONOMY.md` is the first pass at a vocabulary for the answers.
+The `economic_value_capture_mechanism` dimension in `TAXONOMY.md` records the candidate answers as a working vocabulary. A narrower version of the question asks what work AI performs: replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome.
 
-The current cases illustrate five different answers without proving that any one is superior:
+The current cases illustrate nine different mechanisms without proving that any one is superior:
 
 1. **Augmenting a professional whose responsibility cannot be automated** — Gradient. The scarce asset is the licensed human willing to sign.
 2. **Automating inside a professional workflow** — Billow. The economic variable is how much work closes without human exception handling.
