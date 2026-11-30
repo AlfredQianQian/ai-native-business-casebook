@@ -4,7 +4,10 @@
 Checks:
   - DATASET.json parses and carries version/snapshot fields
   - case files exist and pinned URLs use the immutable tag
-  - taxonomy vocabulary is valid across case-level and entity-level records
+  - taxonomy vocabulary is valid at case, entity and history-record level
+  - every entity has a flat current classification and a classification_history
+  - the last history record equals the flat current classification
+  - the case-level classification is the union of its entity classifications
   - INDEX.md / README.md relative links resolve
   - each case has Quick Reference, Evidence Register and numbered Sources
   - Claim IDs are unique; register -> source and source -> claim mappings resolve
@@ -47,6 +50,7 @@ def parse_taxonomy():
 
 
 def check_values(values, where, vocab):
+    """Validate a scalar-or-array classification object against the vocabulary."""
     if not isinstance(values, dict):
         err(f"{where}: classification must be an object")
         return
@@ -58,6 +62,95 @@ def check_values(values, where, vocab):
         for value in seq:
             if value not in vocab[dimension]:
                 err(f"{where}: '{value}' is not in vocabulary for {dimension}")
+
+
+def flatten_object(values, where, vocab, require_arrays=False):
+    """Return dimension -> set of tags, validating vocabulary and shape."""
+    result = {dim: set() for dim in vocab}
+    if not isinstance(values, dict):
+        err(f"{where}: classification must be an object")
+        return result
+    for dimension, raw in values.items():
+        if dimension not in vocab:
+            err(f"{where}: unknown dimension '{dimension}'")
+            continue
+        if require_arrays and not isinstance(raw, list):
+            err(f"{where}.{dimension}: flat classification must be an array")
+            continue
+        seq = raw if isinstance(raw, list) else [raw]
+        for value in seq:
+            if value not in vocab[dimension]:
+                err(f"{where}: '{value}' is not in vocabulary for {dimension}")
+            else:
+                result[dimension].add(value)
+    return result
+
+
+def record_to_flat(record, where, vocab):
+    """Combine a history record's primary (scalar) and secondary (array) tags."""
+    check_values(record.get("primary", {}), f"{where}.primary", vocab)
+    check_values(record.get("secondary", {}), f"{where}.secondary", vocab)
+    result = {dim: set() for dim in vocab}
+    for dim in vocab:
+        for key in ("primary", "secondary"):
+            raw = record.get(key, {}).get(dim, []) if isinstance(record.get(key, {}), dict) else []
+            for value in (raw if isinstance(raw, list) else [raw]):
+                if isinstance(value, str):
+                    result[dim].add(value)
+    return result
+
+
+def check_entity(case_id, entity, vocab):
+    ename = entity.get("name", "?")
+    where = f"{case_id}/{ename}"
+
+    if "classifications" in entity:
+        err(f"{where}: stale 'classifications' field; use 'classification_history'")
+
+    if "classification" not in entity:
+        err(f"{where}: missing flat 'classification'")
+        flat = {dim: set() for dim in vocab}
+    else:
+        flat = flatten_object(entity["classification"], f"{where}.classification", vocab,
+                              require_arrays=True)
+
+    history = entity.get("classification_history", [])
+    if not history:
+        err(f"{where}: no time-stamped classification_history")
+        return flat
+
+    periods = []
+    for index, record in enumerate(history):
+        rec_where = f"{where}.classification_history[{index}]"
+        if not isinstance(record, dict):
+            err(f"{rec_where}: history record must be an object")
+            continue
+        if not record.get("period") or not record.get("as_of"):
+            err(f"{rec_where}: period and as_of are required")
+        periods.append(record.get("period"))
+
+    if len(set(periods)) != len(periods):
+        err(f"{where}: duplicate period values in classification_history")
+    if len(history) > 1 and periods[-1] != "current":
+        err(f"{where}: last classification_history period must be 'current' when history has changes")
+
+    last = history[-1]
+    if not isinstance(last, dict):
+        return flat
+    last_flat = record_to_flat(last, f"{where}.classification_history[-1]", vocab)
+    for dim in vocab:
+        if flat[dim] != last_flat[dim]:
+            err(f"{where}: classification.{dim} {sorted(flat[dim])} does not equal "
+                f"last history record {sorted(last_flat[dim])}")
+
+    as_of = entity.get("classification_as_of")
+    if not as_of:
+        err(f"{where}: missing 'classification_as_of'")
+    elif as_of != last.get("as_of"):
+        err(f"{where}: classification_as_of '{as_of}' does not match last history as_of "
+            f"'{last.get('as_of')}'")
+
+    return flat
 
 
 def check_links(markdown_file):
@@ -162,18 +255,21 @@ def main():
             err(f"{cid}: case file '{rel}' does not exist")
         if not str(case.get("pinned_url", "")).startswith(pinned_base):
             err(f"{cid}: pinned_url does not use pinned_base_url")
-        check_values(case.get("classification", {}), f"{cid}.classification", vocab)
-        for entity in case.get("entities", []):
-            ename = entity.get("name", "?")
-            records = entity.get("classifications", [])
-            if not records:
-                err(f"{cid}/{ename}: no time-stamped classifications")
-            for rec in records:
-                where = f"{cid}/{ename}[{rec.get('period', '?')}]"
-                if not rec.get("period") or not rec.get("as_of"):
-                    err(f"{where}: period and as_of are required")
-                check_values(rec.get("primary", {}), f"{where}.primary", vocab)
-                check_values(rec.get("secondary", {}), f"{where}.secondary", vocab)
+
+        case_flat = flatten_object(case.get("classification", {}),
+                                   f"{cid}.classification", vocab, require_arrays=True)
+        entity_union = {dim: set() for dim in vocab}
+        entities = case.get("entities", [])
+        if not entities:
+            err(f"{cid}: no entities defined")
+        for entity in entities:
+            entity_flat = check_entity(cid, entity, vocab)
+            for dim in vocab:
+                entity_union[dim].update(entity_flat[dim])
+        for dim in vocab:
+            if case_flat[dim] != entity_union[dim]:
+                err(f"{cid}: case-level classification.{dim} {sorted(case_flat[dim])} does not "
+                    f"equal entity union {sorted(entity_union[dim])}")
 
     check_links("INDEX.md")
     check_links("README.md")
@@ -197,7 +293,7 @@ def finish():
         for item in errors:
             print(f"  - {item}")
         sys.exit(1)
-    print("PASS: dataset, taxonomy, links, metadata and evidence registers are consistent")
+    print("PASS: dataset, taxonomy, entity classifications, links and evidence registers are consistent")
 
 
 if __name__ == "__main__":

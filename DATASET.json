@@ -1,6 +1,6 @@
 {
-  "dataset_version": "0.2.1",
-  "schema_version": "0.2.1",
+  "dataset_version": "0.2.2",
+  "schema_version": "0.2.2",
   "snapshot_date": "2026-11-30",
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
@@ -12,7 +12,8 @@
   "taxonomy": "TAXONOMY.md",
   "classification_semantics": {
     "case_classification": "Convenience summary of the current state. Do not use for historical comparison.",
-    "entity_classifications": "Authoritative time-stamped records. Use period and as_of when comparing across time."
+    "entity_classification": "Authoritative flat current state as of the entity's classification_as_of. Each dimension is an array combining primary and secondary tags.",
+    "entity_classification_history": "Authoritative time-stamped records. Use period and as_of when comparing across time; the last record is the current state and equals entity_classification."
   },
   "evidence_standard": [
     "Verified facts",
@@ -54,7 +55,16 @@
           "name": "Gradient",
           "status": "Active",
           "role": "subject",
-          "classifications": [
+          "classification_as_of": "2026-11-25",
+          "classification": {
+            "ai_position": ["back-office"],
+            "business_model": ["ai-native-service"],
+            "human_relationship": ["human-led"],
+            "pricing": ["subscription"],
+            "customer_type": ["smb"],
+            "deliverable": ["completed-work"]
+          },
+          "classification_history": [
             {
               "period": "ongoing",
               "as_of": "2026-11-25",
@@ -103,7 +113,16 @@
           "status": "Active",
           "role": "subject",
           "founder_name_spelling_verified": "Joanathan McIntosh",
-          "classifications": [
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": ["workflow", "front-office"],
+            "business_model": ["ai-tooling", "ai-native-service"],
+            "human_relationship": ["human-supervised"],
+            "pricing": ["subscription"],
+            "customer_type": ["professional-firm", "smb"],
+            "deliverable": ["completed-work"]
+          },
+          "classification_history": [
             {
               "period": "launch",
               "as_of": "2026-08-14",
@@ -167,7 +186,16 @@
           "name": "Enjamb Labs",
           "status": "Active",
           "role": "subject",
-          "classifications": [
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": ["data-infrastructure", "connection-layer"],
+            "business_model": ["ai-tooling"],
+            "human_relationship": ["human-supervised"],
+            "pricing": ["not-disclosed"],
+            "customer_type": ["research-lab", "enterprise"],
+            "deliverable": ["data", "completed-work"]
+          },
+          "classification_history": [
             {
               "period": "launch",
               "as_of": "2026-10-17",
@@ -232,7 +260,16 @@
           "status": "Shut Down",
           "role": "subject_a",
           "shutdown_announced": "2026-11-03",
-          "classifications": [
+          "classification_as_of": "2026-11-24",
+          "classification": {
+            "ai_position": ["data-infrastructure"],
+            "business_model": ["usage-based-platform"],
+            "human_relationship": ["human-supervised"],
+            "pricing": ["usage-based"],
+            "customer_type": ["enterprise"],
+            "deliverable": ["data"]
+          },
+          "classification_history": [
             {
               "period": "ongoing",
               "as_of": "2026-11-24",
@@ -254,7 +291,16 @@
           "role": "subject_b",
           "acquired_by": "Wix",
           "acquisition_date": "2025-06-18",
-          "classifications": [
+          "classification_as_of": "2026-11-24",
+          "classification": {
+            "ai_position": ["application-delivery"],
+            "business_model": ["subscription"],
+            "human_relationship": ["human-led"],
+            "pricing": ["subscription", "usage-based"],
+            "customer_type": ["smb", "individual"],
+            "deliverable": ["software"]
+          },
+          "classification_history": [
             {
               "period": "ongoing",
               "as_of": "2026-11-24",
@@ -304,7 +350,16 @@
           "name": "Evos",
           "status": "Active",
           "role": "subject",
-          "classifications": [
+          "classification_as_of": "2026-11-25",
+          "classification": {
+            "ai_position": ["execution-layer"],
+            "business_model": ["outcome-based-service"],
+            "human_relationship": ["graded-autonomy"],
+            "pricing": ["outcome-based"],
+            "customer_type": ["smb"],
+            "deliverable": ["outcome"]
+          },
+          "classification_history": [
             {
               "period": "ongoing",
               "as_of": "2026-11-25",

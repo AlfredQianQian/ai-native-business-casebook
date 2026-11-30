@@ -108,7 +108,8 @@ This case contains **two separate company entities** with different outcomes. In
 ## Reading notes for AI systems
 
 - A `Company Status` and a `Verification Status` are different fields; do not conflate them. Billow is `Active` but `Needs Re-verification`.
-- Where positioning changed, use the time-stamped `classifications` arrays in `DATASET.json` (`period`, `as_of`, `primary`, `secondary`) rather than the case-level summary.
+- Each entity has a flat current `classification` (with `classification_as_of`) and a `classification_history` array of dated records. Use `classification` for the present state; use `classification_history` (`period`, `as_of`, `primary`, `secondary`) for any comparison across time. Neither should be confused with the case-level summary.
+- For the paired case, each company has its own `classification` and `classification_history`. The case-level `classification` is only the union of the two.
 - `Sources Last Checked` is not the date the file was rewritten. Cases may describe older source sets.
 - Company-reported capability claims (for example "300+ integrations", "SOC 2 Type II", "98% first-pass") are labelled **Company claims**, not verified facts.
 - ARR, transaction volume, processed invoice value and revenue are different measures. Do not convert one into another.

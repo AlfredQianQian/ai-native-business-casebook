@@ -6,10 +6,14 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v0.2.2 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.2 | Entity-level classification fix — flat current `classification` plus `classification_history` per company, with cross-field validation |
+| v0.2.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.1 | Traceability hotfix — time-stamped classifications, pinned citations, CI validation |
 | v0.2.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.0 | Infrastructure & Traceability Release — five cases, taxonomy, index, dataset, evidence registers |
 | v0.1.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.1.0 | Initial Public Release — five cases and evidence standard |
 
 The tag points to a specific commit and does not move. `main` does.
+
+Case text has not changed since v0.2.0, so v0.2.0 remains the preferred immutable citation for an individual case. If you cite the **structured dataset or entity classification**, use v0.2.2 instead — earlier tags do not carry the flat entity-level fields.
 
 ## How to cite a case
 

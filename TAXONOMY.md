@@ -4,6 +4,17 @@ A controlled vocabulary for describing cases consistently as the collection grow
 
 Use these values in `INDEX.md`, `DATASET.json`, and each case's `Quick Reference`. Where a company spans two categories, record one `primary` value and one or more `secondary` values; explain the reason in the case.
 
+### Field semantics in `DATASET.json`
+
+Each entity carries two classification fields, and they answer different questions:
+
+| Field | Shape | What it is for |
+|---|---|---|
+| `classification` | Flat object; every dimension is an array | The **current** state as of that entity's `classification_as_of`. Use this when you only need the present classification. |
+| `classification_history` | Array of dated records with `period`, `as_of`, `primary`, `secondary` | The **time-stamped** record. Use this for any comparison across time. Its last record is the current state and equals `classification`. |
+
+The case-level `classification` is a convenience union of all entities in that case. For the paired case, read the two entities separately — the case-level union is not a company.
+
 ## 1. AI Position in the Value Chain (`ai_position`)
 
 | Value | Meaning |
@@ -80,7 +91,7 @@ Use these values in `INDEX.md`, `DATASET.json`, and each case's `Quick Reference
 | Base44 | `application-delivery` | `subscription` | `human-led` | `subscription`, `usage-based` | `smb`, `individual` | `software` |
 | Evos | `execution-layer` | `outcome-based-service` | `graded-autonomy` | `outcome-based` | `smb` | `outcome` |
 
-¹ Enjamb's current revenue model is **not disclosed**. `ai-tooling` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. The `usage-based-platform` label was removed in v0.2.1 to avoid implying an undisclosed billing model. Time-stamped records are authoritative in `DATASET.json` under each entity's `classifications` array.
+¹ Enjamb's current revenue model is **not disclosed**. `ai-tooling` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. The `usage-based-platform` label was removed in v0.2.1 to avoid implying an undisclosed billing model. Authoritative records are in `DATASET.json`: `classification` for the current state and `classification_history` for the dated launch/current comparison.
 
 ## Rules for use
 

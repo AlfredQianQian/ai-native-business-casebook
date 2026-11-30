@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v0.2.1 — traceability hotfix with automated validation.** Five researched cases, a controlled taxonomy, time-stamped entity classifications, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v0.2.2 — entity-level classification fix.** Five researched cases, a controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
@@ -79,7 +79,7 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 | File | Purpose |
 |---|---|
 | [`INDEX.md`](INDEX.md) | Compact case and entity index with classification tags, keywords and canonical case links |
-| [`DATASET.json`](DATASET.json) | Structured metadata for programmatic retrieval, including two separate entities for the paired case |
+| [`DATASET.json`](DATASET.json) | Structured metadata for programmatic retrieval: one flat current `classification` and one `classification_history` per company entity, with two separate entities for the paired case |
 | [`TAXONOMY.md`](TAXONOMY.md) | Controlled vocabulary for AI position, business model, human relationship, pricing, customer and deliverable |
 | [`llms.txt`](llms.txt) | Low-cost machine-reading entry point; not a guarantee of AI indexing |
 | [`CROSS_CASE_ANALYSIS.md`](CROSS_CASE_ANALYSIS.md) | Descriptive comparison of the current cases, with explicit limits on what the sample supports |
@@ -94,7 +94,7 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 - Use `CASE_TEMPLATE.md` when adding a case. Keep the module order so cases remain comparable.
 - When a source contradicts a case, update the source register and the `sources_last_checked` date rather than silently changing a sentence.
 - New cases should be added only when there is enough public evidence to support at least three *Verified facts* and a clearly labelled set of claims.
-- For AI-assisted retrieval, start from `INDEX.md` or `DATASET.json`, then open the case's `Quick Reference` and `Evidence Register`. Do not treat a company-reported capability as a verified fact.
+- For AI-assisted retrieval, start from `INDEX.md` or `DATASET.json`, then open the case's `Quick Reference` and `Evidence Register`. In `DATASET.json`, read an entity's `classification` for the present state and `classification_history` for any time comparison. Do not treat a company-reported capability as a verified fact.
 - Cite the canonical case URL, not only the repository root. For the paired case, name the specific entity (Explorium or Base44).
 
 ## Scope and boundaries
