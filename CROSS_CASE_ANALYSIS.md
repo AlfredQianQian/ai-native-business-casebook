@@ -45,17 +45,18 @@ The most useful question emerging from these cases is:
 
 The `economic_value_capture_mechanism` dimension in `TAXONOMY.md` records the candidate answers as a working vocabulary. A narrower version of the question asks what work AI performs: replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome.
 
-The current cases illustrate nine different mechanisms without proving that any one is superior:
+The current cases illustrate all ten mechanisms in the taxonomy without proving that any one is superior:
 
-1. **Augmenting a professional whose responsibility cannot be automated** — Gradient. The scarce asset is the licensed human willing to sign.
-2. **Automating inside a professional workflow** — Billow. The economic variable is how much work closes without human exception handling.
-3. **Connecting systems the customer refuses to migrate** — Enjamb at launch. Institutional inertia becomes the entry ramp.
-4. **Supplying an input to someone else's decision** — Explorium. Value depends on lift inside a workflow the vendor does not own.
-5. **Delivering the outcome directly** — Base44 and Evos. One sells software, the other sells completed operations; both carry usage or delivery cost inside the price.
-6. **Renting a knowledge gap** — Jasper at launch. Revenue came from users not yet able to use the model directly; the supplier closed the gap by distributing the same capability for free.
-7. **Completing a workflow around a commodity input** — Coconote. Transcription was available everywhere; the paid unit was the chain from lecture capture through practice and retention.
-8. **Owning the asset the AI produces** — Bindwell. The company stopped selling model access and now licenses molecules found by its own models; revenue waits on validation and regulation.
-9. **Compounding a shared operating record** — Light Anchor. Value comes from reusing one brand's decisions across many brands, so coordination cost need not grow with headcount.
+1. **Augmenting a professional whose responsibility cannot be automated** (`professional-augmentation`) — Gradient. The scarce asset is the licensed human willing to sign.
+2. **Automating inside a professional workflow** (`workflow-automation`) — Billow, Copperlane, Bizmark. The economic variable is how much work closes without human exception handling.
+3. **Connecting systems the customer refuses to migrate** (`knowledge-data-infrastructure`) — Enjamb at launch. Institutional inertia becomes the entry ramp.
+4. **Supplying an input to someone else's decision** (`decision-input`) — Explorium, June, Arena. Value depends on lift inside a workflow the vendor does not own.
+5. **Delivering a running artefact** (`application-delivery`) — Base44, Fish Audio, Higgsfield. The customer pays for software or an API call, and inference cost sits inside the price.
+6. **Completing an operation on the customer's behalf** (`operational-outcome`) — Evos, Corgi. The unit of sale is a finished operational result, not the tool that produced it.
+7. **Renting a knowledge gap** (`borrowed-capability-arbitrage`) — Jasper at launch, Unbabel. Revenue came from users not yet able to use the model directly; the supplier closed the gap by distributing the same capability for free.
+8. **Completing a workflow around a commodity input** (`workflow-completion`) — Coconote, doola, Polsia, Fathom AI. The capability was available everywhere; the paid unit was the chain around it.
+9. **Owning the asset the AI produces** (`ip-licensing`) — Bindwell. The company stopped selling model access and now licenses molecules found by its own models; revenue waits on validation and regulation.
+10. **Compounding a shared operating record** (`shared-operating-platform`) — Light Anchor. Value comes from reusing one brand's decisions across many brands, so coordination cost need not grow with headcount.
 
 v0.3.0 introduced `economic_value_capture_mechanism` in `TAXONOMY.md`; v1.0.0 extends it to ten values. The mechanisms sharpen the contrast: a margin that depends on **what the user does not yet know** (Jasper) is structurally different from one that depends on **work the user does not want to assemble** (Coconote), **an asset the model creates** (Bindwell), or **a record that gets more useful with every unit** (Light Anchor). The first can be closed by the supplier; the others must be replicated by a competitor.
 

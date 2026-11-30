@@ -99,7 +99,7 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Polsia](cases/polsia.md) | Cross-border legal AI | How does cross-border legal work become a repeatable subscription? | Active | Needs Re-verification | 2026-11-30 |
 | [面壁 Pinea Pi](cases/mianbi-pineapi.md) | AI hardware / edge models | What happens when a model company builds the hardware itself? | Active | Needs Re-verification | 2026-11-30 |
 | [Fathom AI](cases/fathom-ai.md) | Sales workflow agents | How do agents take over prospecting, and which Fathom is which? | Active | Needs Re-verification | 2026-11-30 |
-| [Naive](cases/naive.md) | AI agent control layer | What does it mean to sell the layer between coding agents and business systems? | Active | Needs Re-verification | 2026-11-30 |
+| [Naive](cases/naive.md) | AI agent control layer | What does it mean to sell the layer between coding agents and business systems? | Active | Needs Re-verification | 2026-08-06 |
 
 Two cases make an intentional pairing. **Gradient** and **Billow** operate in the same industry and at launch placed AI on opposite sides of the client relationship: Gradient kept the human in front and automated the back office; Billow sold automation to accounting firms. Billow's later "Hire your AI accountant" messaging means that contrast is now a **dated snapshot**, not a permanent taxonomy. The durable question is who owns the client relationship and who signs.
 

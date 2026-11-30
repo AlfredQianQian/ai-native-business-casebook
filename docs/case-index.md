@@ -166,13 +166,13 @@ This case contains **two separate company entities** with different outcomes. In
 ### 面壁 Pinea Pi
 
 - Sector: AI hardware / edge models
-- Entity: 面壁 Pinea Pi (Active)
+- Entity: 面壁 Pinea Pi (Active) — classification follows the Pinea Pi hardware line; the B2B model/adaptation line has undisclosed pricing
 - Business Model: `ai-tooling` — Pinea Pi box as one-time buyout; no subscription disclosed
 - AI Position: `application-delivery` — inference runs locally in a physical device
 - Value Capture: `application-delivery` — a model company delivers capability as hardware
 - Human Role: `human-led`
-- Pricing: `not-disclosed`
-- Deliverable: `software`
+- Pricing: `transaction-based` — one-time buyout, $1,999 Lite / $2,999 Pro
+- Deliverable: `physical-device`
 - Core Question: What happens when a model company builds the hardware itself?
 - Evidence Level: Mixed — funding and product specs reported; sales figures undisclosed; multiple positioning conflicts retained
 - Sources Last Checked: 2026-11-30

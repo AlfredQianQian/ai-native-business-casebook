@@ -47,6 +47,9 @@
 - [Chatbase](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/chatbase.md): website-trained support bot sold as a subscription
 - [Higgsfield](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/higgsfield.md): AI video orchestration over rented models; ARR is a run-rate, not earned revenue
 - [Polsia](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/polsia.md): cross-border legal workflow as a repeatable subscription
+- [面壁 Pinea Pi](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/mianbi-pineapi.md): a model company sells a physical device for local inference; B2B model licensing has undisclosed pricing.
+- [Fathom AI](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fathom-ai.md): sales-workflow agents; the case separates this Fathom from the meeting-notes company of the same name.
+- [Naive](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/naive.md): an API control layer between coding agents and business systems; source URLs were not retained.
 
 ## Notes for retrieval systems
 
@@ -57,6 +60,3 @@
 - Company-reported capability claims such as "300+ integrations" or "98% first-pass" are labelled Company claims, not verified facts.
 - ARR, transaction volume, processed invoice value and revenue are distinct measures. Do not convert between them.
 - Author: Alfred QIAN QIAN — https://www.linkedin.com/in/qqian/
-- [面壁 Pinea Pi](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/mianbi-pineapi.md): a model company builds hardware to deliver inference as a physical product.
-- [Fathom AI](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fathom-ai.md): sales-workflow agents; the case separates this Fathom from the meeting-notes company of the same name.
-- [Naive](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/naive.md): an API control layer between coding agents and business systems.

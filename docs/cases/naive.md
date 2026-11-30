@@ -15,7 +15,7 @@ description: "What does it mean to sell the control layer between coding agents 
 | Case Created | 2026-08-13 |
 | Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
-| Sources Last Checked | 2026-11-30 (figures drawn from the author's source note; no primary URLs retained) |
+| Sources Last Checked | 2026-08-06 (figures drawn from the author's source note; no primary URLs retained; 2026-11-30 is the Casebook conversion date, not a source check) |
 | Research Question | Why did a ten-person YC company with a $28.5M Series A sell an API that runs companies instead of a model? |
 | Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
 | Provenance | Converted from the author's Chinese research notes (2026-08-13). The note records cross-checking at 2026-08-06 but retains no source URLs; source traceability is weak. |
@@ -36,13 +36,13 @@ description: "What does it mean to sell the control layer between coding agents 
 
 | Item | Detail | Status |
 |---|---|---|
-| Company | Naive / Naïve, Palo Alto, remote-first, about 10 people | Verified via source note |
-| Founders | Sean Dorje (CEO) and Dennis Zax (CTO), both 20, UC Berkeley dropouts, coding together since age 14 | Verified via source note |
-| Prior ventures | ezML, a low-code computer-vision platform with 10K+ users in high school; Relixir, an AI-GEO platform serving 20+ teams; then Naive | Verified via source note |
-| Incubation | YC Spring 2025, listed under predecessor Relixir in the YC directory; YC followed on in the Series A | Company claim via source note |
-| Funding | $28.5M Series A led by Nexus Venture Partners; about $32M cumulative (about RMB 230M) | Company claim via source note |
-| Traction | 30K+ developers; revenue up 10x in six months; annualized revenue described at the tens-of-millions-of-dollars level | Company claim via source note |
-| Rejected figure | The draft headline's "2.8 yi" (280 million) was corrected to $28.5M, about RMB 200M | Verified (author correction) |
+| Company | Naive / Naïve, Palo Alto, remote-first, about 10 people | Reported in internal note; not independently retrievable |
+| Founders | Sean Dorje (CEO) and Dennis Zax (CTO), both 20, UC Berkeley dropouts, coding together since age 14 | Reported in internal note; not independently retrievable |
+| Prior ventures | ezML, a low-code computer-vision platform with 10K+ users in high school; Relixir, an AI-GEO platform serving 20+ teams; then Naive | Reported in internal note; not independently retrievable |
+| Incubation | YC Spring 2025, listed under predecessor Relixir in the YC directory; YC followed on in the Series A | Company claim in internal note; not independently retrievable |
+| Funding | $28.5M Series A led by Nexus Venture Partners; about $32M cumulative (about RMB 230M) | Company claim in internal note; not independently retrievable |
+| Traction | 30K+ developers; revenue up 10x in six months; annualized revenue described at the tens-of-millions-of-dollars level | Company claim in internal note; not independently retrievable |
+| Rejected figure | The draft headline's "2.8 yi" (280 million) was corrected to $28.5M, about RMB 200M | Note-internal correction; the correction itself is verifiable in the note |
 
 ## 2. Problem & Market
 
@@ -68,15 +68,15 @@ The economics in the note rest on replacing integration-engineer day rates with 
 
 | Component | Claimed capability | Status |
 |---|---|---|
-| Formation API | US LLC registration, Stripe, business email, phone number, database, cloud server and QuickBooks | Company claim via source note |
-| Coding-agent interface | Callable from Claude Code, Cursor or Codex with a plain-language instruction | Company claim via source note |
-| Model routing | Sends each task to the cheapest adequate model | Company claim via source note |
-| Memory system | Caches business context so long context is not sent repeatedly | Company claim via source note |
-| Serverless runtime | Agents incur cost only while doing work | Company claim via source note |
-| Governance layer | Spending caps, capability limits, human approval for sensitive actions, preset virtual-card limits | Company claim via source note |
-| Phone-app operation | Controls mobile apps through a phone simulator | Company claim via source note |
-| Integration ecosystem | 100+ third-party tools and 300+ model routes | Company claim via source note |
-| Human checkpoint | KYC identity verification and fee payment remain with the user | Company claim via source note |
+| Formation API | US LLC registration, Stripe, business email, phone number, database, cloud server and QuickBooks | Company claim in internal note; not independently retrievable |
+| Coding-agent interface | Callable from Claude Code, Cursor or Codex with a plain-language instruction | Company claim in internal note; not independently retrievable |
+| Model routing | Sends each task to the cheapest adequate model | Company claim in internal note; not independently retrievable |
+| Memory system | Caches business context so long context is not sent repeatedly | Company claim in internal note; not independently retrievable |
+| Serverless runtime | Agents incur cost only while doing work | Company claim in internal note; not independently retrievable |
+| Governance layer | Spending caps, capability limits, human approval for sensitive actions, preset virtual-card limits | Company claim in internal note; not independently retrievable |
+| Phone-app operation | Controls mobile apps through a phone simulator | Company claim in internal note; not independently retrievable |
+| Integration ecosystem | 100+ third-party tools and 300+ model routes | Company claim in internal note; not independently retrievable |
+| Human checkpoint | KYC identity verification and fee payment remain with the user | Company claim in internal note; not independently retrievable |
 
 The architecture places the API between coding agents and business systems, which is `connection-layer` in this casebook's taxonomy. Agents execute registration, payment setup and app operations while the human completes KYC and pays, a `graded-autonomy` split.
 
@@ -150,7 +150,7 @@ The architecture places the API between coding agents and business systems, whic
 
 | Category | Examples in this case |
 |---|---|
-| **Verified facts** | The contents of the author's note, including its correction of "2.8 yi" to $28.5M and the rejection of the earlier figure as a conversion error |
+| **Verified facts** | Only the existence and content of the author's internal note, including its correction of "2.8 yi" to $28.5M. No company fact in this case is independently verified from a retrievable public source |
 | **Company claims** | $28.5M Series A, about $32M cumulative, 30K developers, 10x revenue in six months, 100+ tools, 300+ model routes |
 | **Analytical hypotheses** | The control layer as the moat, inference savings as retention, enterprise insourcing as the ceiling |
 
@@ -164,13 +164,13 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 |---|---|---|---|---|
 | NV001 | $28.5M Series A led by Nexus Venture Partners | Company claim via note | S01, S03 | 2026-08-06 |
 | NV002 | About $32M cumulative funding, about RMB 230M | Company claim via note | S01 | 2026-08-06 |
-| NV003 | Earlier "2.8 yi" (280 million) figure rejected as a conversion error and replaced by $28.5M | Verified (author correction) | S01 | 2026-08-06 |
+| NV003 | Earlier "2.8 yi" (280 million) figure rejected as a conversion error and replaced by $28.5M | Note-internal correction; the correction itself is verifiable in the note | S01 | 2026-08-06 |
 | NV004 | 30K+ developers | Company claim | S01 | 2026-08-06 |
 | NV005 | Revenue up 10x in six months and annualized at the tens-of-millions level | Company claim | S01 | 2026-08-06 |
 | NV006 | YC Spring 2025, directory under Relixir, YC follow-on in the Series A | Company claim via note | S01, S02 | 2026-08-06 |
-| NV007 | Founders Sean Dorje (CEO) and Dennis Zax (CTO), 20, UC Berkeley dropouts, coding since 14 | Verified via note | S01 | 2026-08-06 |
-| NV008 | Prior ventures ezML with 10K+ users and Relixir with 20+ teams | Verified via note | S01 | 2026-08-06 |
-| NV009 | Palo Alto, remote-first, about 10 employees | Verified via note | S01 | 2026-08-06 |
+| NV007 | Founders Sean Dorje (CEO) and Dennis Zax (CTO), 20, UC Berkeley dropouts, coding since 14 | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
+| NV008 | Prior ventures ezML with 10K+ users and Relixir with 20+ teams | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
+| NV009 | Palo Alto, remote-first, about 10 employees | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
 | NV010 | Angels Tim Zheng, JD Sherman, Gokul Rajaram and Zachary Sims, with Zetta and Liquid 2 | Company claim | S01, S04 | 2026-08-06 |
 | NV011 | API registers LLC, Stripe, email, phone, database, cloud and QuickBooks, callable from coding agents | Company claim | S01, S05 | 2026-08-06 |
 | NV012 | Human KYC and fee payment remain with the user | Company claim | S01 | 2026-08-06 |

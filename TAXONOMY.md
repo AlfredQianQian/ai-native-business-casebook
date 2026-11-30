@@ -77,6 +77,7 @@ The case-level `classification` is a convenience union of all entities in that c
 | `decision` | An input to a customer decision |
 | `outcome` | An operational result completed on the customer's behalf |
 | `data` | Records, environments, or evaluations |
+| `physical-device` | A physical product that carries the model capability; priced as a one-time purchase |
 
 ## 7. Economic Value Capture Mechanism (`economic_value_capture_mechanism`)
 
@@ -124,7 +125,7 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 | Chatbase | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb` | `software` | `application-delivery` |
 | Higgsfield | `application-delivery` | `subscription`, `usage-based-platform` | `human-led` | `subscription`, `usage-based` | `individual`, `enterprise` | `software` | `application-delivery` |
 | Polsia | `end-to-end` | `subscription` | `human-supervised` | `subscription` | `individual`, `smb` | `completed-work` | `workflow-completion` |
-| 面壁 Pinea Pi | `application-delivery` | `ai-tooling` | `human-led` | `not-disclosed` | `enterprise` | `software` | `application-delivery` |
+| 面壁 Pinea Pi | `application-delivery` | `ai-tooling` | `human-led` | `transaction-based` | `individual`, `professional-firm` | `physical-device` | `application-delivery` |
 | Fathom AI | `workflow` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `completed-work` | `workflow-completion` |
 | Naive | `connection-layer` | `usage-based-platform` | `human-supervised` | `usage-based` | `individual`, `smb` | `software` | `application-delivery` |
 

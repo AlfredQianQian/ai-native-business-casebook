@@ -73,7 +73,7 @@ The founders describe the business as a partnership that pays out monthly. Crump
 | Eight unnamed agents | Functions not disclosed in public sources | Disclosure gap (author's note) |
 | Human role | The rep makes the sale; Brown manages money and Crump handles enterprise sales | Verified (Fortune) |
 
-Twelve agents run the sales-operations layer. Reporting names four of them: customer success, competitive scanning, talk-track practice and customer service. The other eight have no public description. A Tiger Aesthetics sales rep chatted with the customer-service agent for some time and assumed it was Hooten. Agents handle territory intelligence and customer service while the sale stays with the rep, a `graded-autonomy` division of tasks.
+Twelve agents run the sales-operations layer. Reporting names four of them: customer success, competitive scanning, talk-track practice and customer service. The other eight have no public description. A Tiger Aesthetics sales rep chatted with the customer-service agent for some time and assumed it was Hooten. Agents handle territory intelligence and customer service while the sale stays with the rep. That is a `human-supervised` division of tasks: the agents execute and the rep keeps the decision and the exception handling. The sources describe no graded authorization or revocation mechanism.
 
 ## 5. Human Capital
 
