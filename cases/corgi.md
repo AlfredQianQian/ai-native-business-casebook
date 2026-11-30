@@ -7,7 +7,8 @@
 | Category | AI-native full-stack insurance carrier · Regulated capital-intensive business · Growth-stage |
 | Company Status | Active |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-10 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (funding and licence verified across trade press; ARR, valuation, churn and headcount company-reported or single-source and unconfirmed) |
 | Research Question | Why did two twenty-something founders abandon selling AI software to insurers and instead buy a licensed carrier, and what does that choice buy and cost them? |

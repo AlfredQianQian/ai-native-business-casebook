@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v1.1.0 — expanded case collection.** Twenty-one researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v1.2.0 — expanded and reconciled.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
@@ -9,7 +9,7 @@
 **AI-Native Business Casebook** and [**Business & Investment Intelligence**](https://github.com/AlfredQianQian/Business-Investment-Intelligence) are two complementary research projects within an evidence-driven approach to understanding businesses. They focus on different company populations, development stages, and analytical questions — they are **not** a method and its subordinate database.
 
 - **[Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence)** focuses primarily on **established businesses, listed companies, and investment or M&A targets** — including private targets where sufficient financial and operating evidence exists. It examines industry dynamics, competitive positioning, business fundamentals, earnings quality, cash flow, valuation, and investment risk. Its central question is: **How does an established business perform, sustain its competitive position, and create financial value?**
-- **AI-Native Business Casebook** focuses on **emerging AI-native ventures, one-person companies (OPCs), and small-team business experiments** — from concept validation to early commercialisation. It examines AI-native operating models, human–AI division of labor, value creation and capture, monetisation, unit economics, and scalability. Its central question is: **How does a new AI-native business model work, and can it become economically sustainable and scalable?**
+- **AI-Native Business Casebook** focuses on **emerging AI-native ventures, one-person companies (OPCs), and small-team business experiments** — from concept validation and early commercialisation through scaling, repositioning, acquisition, and failure. It examines AI-native operating models, human–AI division of labor, value creation and capture, monetisation, unit economics, and scalability. Its central question is: **Where does economic value accumulate in an AI-native business, and can that position hold as the company and its competitors change?**
 - **Shared research principles.** Both projects follow an evidence-first discipline: verified facts, company-reported claims, analytical hypotheses, and evidence gaps are explicitly distinguished; every material conclusion is traceable to its sources and reasoning. The evidence requirements are adapted to each information environment — filings and data rooms for established businesses, published product/pricing evidence and founder disclosures for early-stage ventures.
 
 The two projects are **complementary, not hierarchical**. The Casebook studies emerging business models and organisational forms; BII examines business performance and financial value where a more mature operating record exists. Insights from either may inform the other, but neither is a module of the other. **Xiaohongshu @做战略的Ray** is the communication channel through which selected findings are shared with a broader Chinese-speaking audience.
@@ -58,7 +58,8 @@ Each case opens with a **Quick Reference** (company, industry, taxonomy tags, ke
 
 | Field | Meaning |
 |---|---|
-| `case_created` | When research on the company first began |
+| `case_created` | When research on the company first began, which may predate the Casebook |
+| `casebook_entry_created` | When the case was added to this repository |
 | `case_updated` | When this case file was last substantively revised |
 | `sources_last_checked` | When the cited public sources were last actually re-checked — **not** the rewrite date |
 | `company_status` | Operating status: `Active` / `Acquired` / `Shut Down` / `Pivoted` / `Unknown` |
@@ -79,18 +80,21 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Coconote](cases/coconote.md) | Consumer study subscription | How does a commodity capability become a paid workflow, and what does an acquirer buy? | Acquired by Quizlet | Needs Re-verification | 2026-11-30 |
 | [Bindwell](cases/bindwell.md) | AI molecule discovery / IP licensing | Why sell the molecule instead of the tool that finds it? | Active | Needs Re-verification | 2026-11-30 |
 | [Light Anchor](cases/light-anchor.md) | AI-native multi-brand operator | Can two people run ten brands on one shared operating memory? | Active | Needs Re-verification | 2026-11-30 |
-| [Unbabel](cases/unbabel.md) | AI language operations | What remains when the capability you monetise becomes free elsewhere? | Entity wound up | Needs Re-verification | 2026-10-16 |
-| [EidonAI](cases/eidonai.md) | Robotics training data | Why did a data vendor close while its buyers kept raising? | Shut Down | Needs Re-verification | 2026-10-26 |
-| [Fish Audio](cases/fish-audio.md) | AI voice infrastructure | How does an open-source community become a paid API business? | Active | Needs Re-verification | 2026-07-28 |
-| [Copperlane](cases/copperlane.md) | Mortgage origination AI | What happens when two YC batches merge to remove the same review step? | Active | Needs Re-verification | 2026-10-15 |
-| [Corgi](cases/corgi.md) | AI-native insurance carrier | Can an AI carrier bind a custom policy in minutes? | Active | Needs Re-verification | 2026-10-10 |
-| [doola](cases/doola.md) | Formation and compliance SaaS | How does a commodity service become a recurring workflow? | Active | Needs Re-verification | 2026-10-11 |
-| [June](cases/june.md) | Product analytics | When analytics adds natural-language queries, who makes the decision? | Active | Needs Re-verification | 2026-10-11 |
-| [Arena](cases/arena.md) | AI model evaluation | How does a public leaderboard become a paid input? | Active | Needs Re-verification | 2026-10-16 |
-| [Bizmark](cases/bizmark.md) | Manufacturing AI | Can two people absorb a factory's quoting and scheduling work? | Active | Needs Re-verification | 2026-10-12 |
-| [Chatbase](cases/chatbase.md) | Customer service AI | What is sold when a bot is trained on a company website? | Active | Needs Re-verification | 2026-09-30 |
+| [Unbabel](cases/unbabel.md) | AI language operations | What remains when the capability you monetise becomes free elsewhere? | Entity wound up | Needs Re-verification |2026-11-30 |
+| [EidonAI](cases/eidonai.md) | Robotics training data | Why did a data vendor close while its buyers kept raising? | Shut Down | Needs Re-verification |2026-11-30 |
+| [Fish Audio](cases/fish-audio.md) | AI voice infrastructure | How does an open-source community become a paid API business? | Active | Needs Re-verification |2026-11-30 |
+| [Copperlane](cases/copperlane.md) | Mortgage origination AI | What happens when two YC batches merge to remove the same review step? | Active | Needs Re-verification |2026-11-30 |
+| [Corgi](cases/corgi.md) | AI-native insurance carrier | Can an AI carrier bind a custom policy in minutes? | Active | Needs Re-verification |2026-11-30 |
+| [doola](cases/doola.md) | Formation and compliance SaaS | How does a commodity service become a recurring workflow? | Active | Needs Re-verification |2026-11-30 |
+| [June](cases/june.md) | Product analytics | When analytics adds natural-language queries, who makes the decision? | Active | Needs Re-verification |2026-11-30 |
+| [Arena](cases/arena.md) | AI model evaluation | How does a public leaderboard become a paid input? | Active | Needs Re-verification |2026-11-30 |
+| [Bizmark](cases/bizmark.md) | Manufacturing AI | Can two people absorb a factory's quoting and scheduling work? | Active | Needs Re-verification |2026-11-30 |
+| [Chatbase](cases/chatbase.md) | Customer service AI | What is sold when a bot is trained on a company website? | Active | Needs Re-verification |2026-11-30 |
 | [Higgsfield](cases/higgsfield.md) | AI video generation | If the models are rented, what is the durable asset? | Active | Needs Re-verification | 2026-11-30 |
-| [Polsia](cases/polsia.md) | Cross-border legal AI | How does cross-border legal work become a repeatable subscription? | Active | Needs Re-verification | 2026-10-04 |
+| [Polsia](cases/polsia.md) | Cross-border legal AI | How does cross-border legal work become a repeatable subscription? | Active | Needs Re-verification | 2026-11-30 |
+| [面壁 Pinea Pi](cases/mianbi-pineapi.md) | AI hardware / edge models | What happens when a model company builds the hardware itself? | Active | Needs Re-verification | 2026-11-30 |
+| [Fathom AI](cases/fathom-ai.md) | Sales workflow agents | How do agents take over prospecting, and which Fathom is which? | Active | Needs Re-verification | 2026-11-30 |
+| [Naive](cases/naive.md) | AI agent control layer | What does it mean to sell the layer between coding agents and business systems? | Active | Needs Re-verification | 2026-11-30 |
 
 Two cases make an intentional pairing. **Gradient** and **Billow** operate in the same industry and at launch placed AI on opposite sides of the client relationship: Gradient kept the human in front and automated the back office; Billow sold automation to accounting firms. Billow's later "Hire your AI accountant" messaging means that contrast is now a **dated snapshot**, not a permanent taxonomy. The durable question is who owns the client relationship and who signs.
 

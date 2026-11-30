@@ -7,7 +7,8 @@
 | Category | AI-native company formation and compliance · Subscription SaaS · Growth-stage |
 | Company Status | Active |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-10 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (pricing and funding verified; customer counts, integrations and unit-economics statements company-reported and unaudited) |
 | Research Question | Why does embedding company formation inside AI assistants create more value than building a better formation dashboard? |

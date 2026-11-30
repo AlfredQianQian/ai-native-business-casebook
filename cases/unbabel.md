@@ -7,7 +7,8 @@
 | Category | Enterprise machine translation (LangOps) · Human-in-the-loop MT · Failure and liquidation case |
 | Company Status | Defunct — declared bankrupt 2026-03-10, liquidated 2026-07 |
 | Verification Status | Needs Re-verification (creditor count and funding total conflict across media-transcribed sources; no audited accounts located) |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-16 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (court dates and acquisition corroborated across press; all financial figures are media transcriptions of court files or aggregator estimates) |
 | Research Question | Why did a company whose product sat inside the AI-to-human quality gap collapse when that gap closed? |

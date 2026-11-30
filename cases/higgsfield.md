@@ -7,7 +7,8 @@
 | Category | Generative video · Multi-model orchestration · Enterprise expansion |
 | Company Status | Active |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-06 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (ARR, valuation, retention and efficiency figures are founder-reported or media-cited and unaudited; no external outlets are individually named in the retained notes) |
 | Research Question | Why does a generative-video company with no foundation model of its own report faster revenue growth than the model owners it depends on? |

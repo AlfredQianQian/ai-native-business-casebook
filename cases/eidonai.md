@@ -7,7 +7,8 @@
 | Category | Robotics training data · Crowdsourced wearable collection · Failure and shutdown case |
 | Company Status | Defunct — shut down 2026-09 |
 | Verification Status | Needs Re-verification (founder primary account plus press; the full cost stack comes from a single first-person post) |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-26 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (shutdown, seed round and product figures corroborated; cost stack and buyer-count estimate are founder-reported) |
 | Research Question | Why did a company selling into a genuine robotics data bottleneck fail within a year of its seed round? |

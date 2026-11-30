@@ -156,6 +156,56 @@ This case contains **two separate company entities** with different outcomes. In
 - Keywords: consumer brands, multi-brand platform, AI agents, YC, data flywheel
 - Case: [`cases/light-anchor.md`](cases/light-anchor.md)
 
+## AI Hardware, Sales Agents, and Control Layers
+
+### 面壁 Pinea Pi
+
+- Sector: AI hardware / edge models
+- Entity: 面壁 Pinea Pi (Active)
+- Business Model: `ai-tooling` — Pinea Pi box as one-time buyout; no subscription disclosed
+- AI Position: `application-delivery` — inference runs locally in a physical device
+- Value Capture: `application-delivery` — a model company delivers capability as hardware
+- Human Role: `human-led`
+- Pricing: `not-disclosed`
+- Deliverable: `software`
+- Core Question: What happens when a model company builds the hardware itself?
+- Evidence Level: Mixed — funding and product specs reported; sales figures undisclosed; multiple positioning conflicts retained
+- Sources Last Checked: 2026-11-30
+- Keywords: AI hardware, edge model, buyout pricing, Chinese AI, model company
+- Case: [`cases/mianbi-pineapi.md`](cases/mianbi-pineapi.md)
+
+### Fathom AI
+
+- Sector: Sales workflow agents
+- Entity: Fathom AI (Active; product Fathom Prospector)
+- Business Model: `subscription`
+- AI Position: `workflow` — agents embedded in field-sales operations
+- Value Capture: `workflow-completion` — territory mapping, account ranking and rep training inside the sales workflow
+- Human Role: `human-supervised`
+- Pricing: `subscription`
+- Deliverable: `completed-work`
+- Core Question: How do agents take over prospecting work, and which Fathom is which?
+- Evidence Level: Mixed — Fortune 2026 reporting plus company site; a separate meeting-notes Fathom is explicitly excluded
+- Sources Last Checked: 2026-11-30
+- Keywords: sales agents, prospecting, name collision, SaaS, workflow
+- Case: [`cases/fathom-ai.md`](cases/fathom-ai.md)
+
+### Naive
+
+- Sector: AI agent control layer
+- Entity: Naive (Active)
+- Business Model: `usage-based-platform` — API subscriptions plus usage billing
+- AI Position: `connection-layer` — a control layer between coding agents and business systems
+- Value Capture: `application-delivery` — model capability delivered as an API
+- Human Role: `human-supervised`
+- Pricing: `usage-based`
+- Deliverable: `software`
+- Core Question: What does it mean to sell the layer between coding agents and business systems?
+- Evidence Level: Mixed — YC Spring 2025 and funding structure noted; source attribution is weaker than later cases
+- Sources Last Checked: 2026-11-30
+- Keywords: AI agent, control layer, API, YC, usage pricing
+- Case: [`cases/naive.md`](cases/naive.md)
+
 ## Physical Industries
 
 ### Evos

@@ -7,7 +7,8 @@
 | Category | Manufacturing operations · AI agents for quoting, purchasing and scheduling · Two-person team |
 | Company Status | Active (Y Combinator Summer 2026) |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-12 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (Y Combinator profile verified; revenue, workload and market-size figures founder-reported and unaudited) |
 | Research Question | Can a two-person company sell AI-driven execution of factory back-office roles without asking the factory to replace its ERP? |

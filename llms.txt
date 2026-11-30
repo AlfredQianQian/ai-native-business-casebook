@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> An evidence-led research collection on AI-native startups, AI-enabled professional services, and small-team business models. Every case separates verified facts, company claims, and analytical hypotheses, and states what would change the author's assessment.
+> An evidence-led research collection on AI-native startups, AI-enabled professional services, and small-team business models, from concept validation through scaling, repositioning, acquisition, and failure. The organising question is: where does economic value accumulate in an AI-native business? Every case separates verified facts, company claims, and analytical hypotheses, and states what would change the author's assessment.
 
 > A complementary research project alongside Business & Investment Intelligence: https://github.com/AlfredQianQian/Business-Investment-Intelligence
 >
@@ -55,3 +55,6 @@
 - Company-reported capability claims such as "300+ integrations" or "98% first-pass" are labelled Company claims, not verified facts.
 - ARR, transaction volume, processed invoice value and revenue are distinct measures. Do not convert between them.
 - Author: Alfred QIAN QIAN — https://www.linkedin.com/in/qqian/
+- [面壁 Pinea Pi](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/mianbi-pineapi.md): a model company builds hardware to deliver inference as a physical product.
+- [Fathom AI](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fathom-ai.md): sales-workflow agents; the case separates this Fathom from the meeting-notes company of the same name.
+- [Naive](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/naive.md): an API control layer between coding agents and business systems.

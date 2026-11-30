@@ -182,6 +182,42 @@ def check_entity(case_id, entity, vocab):
     return flat
 
 
+def check_dates(data, cases):
+    """Validate ISO date format and cross-file date consistency."""
+    date_fields = ("case_created", "casebook_entry_created", "case_updated", "sources_last_checked")
+    iso = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+    for case in cases:
+        cid = case.get("id", "?")
+        for field in date_fields:
+            if field not in case:
+                continue
+            value = str(case[field])
+            if not iso.match(value):
+                err(f"{cid}: {field} '{value}' is not a complete YYYY-MM-DD date")
+
+        # Compare with the case file's Case Metadata table.
+        path = ROOT / case.get("file", "")
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        metadata = text.split("## Case Metadata")[1].split("## Quick Reference")[0] \
+            if "## Case Metadata" in text else ""
+        for field in date_fields:
+            label = {
+                "case_created": "Case Created",
+                "casebook_entry_created": "Case Created (Casebook entry)",
+                "case_updated": "Case Updated",
+                "sources_last_checked": "Sources Last Checked",
+            }[field]
+            match = re.search(r"^\|\s*" + re.escape(label) + r"\s*\|\s*(\d{4}-\d{2}-\d{2})",
+                              metadata, re.M)
+            if not match:
+                continue
+            if match.group(1) != str(case.get(field)):
+                err(f"{cid}: {field} differs between DATASET.json ({case.get(field)}) "
+                    f"and case file ({match.group(1)})")
+
+
 def check_links(markdown_file):
     text = (ROOT / markdown_file).read_text(encoding="utf-8")
     for target in re.findall(r"\]\(([^)]+)\)", text):
@@ -325,6 +361,7 @@ def main():
                 err(f"{cid}: case-level classification.{dim} {sorted(case_flat[dim])} does not "
                     f"equal entity union {sorted(entity_union[dim])}")
 
+    check_dates(data, cases)
     check_links("INDEX.md")
     check_links("README.md")
     for path in sorted((ROOT / "cases").glob("*.md")):

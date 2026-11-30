@@ -7,7 +7,8 @@
 | Category | Website customer-service agents · Bootstrapped PLG SaaS · Founder-reported metrics |
 | Company Status | Active |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-09-30 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (revenue figures founder-reported or taken from an expired Stripe read-only snapshot; caliber conflicts retained) |
 | Research Question | How did a founder with 16 Twitter followers build a customer-service AI company to a claimed $10M ARR without outside capital or a sales team? |

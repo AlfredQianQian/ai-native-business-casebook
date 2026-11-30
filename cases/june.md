@@ -7,7 +7,8 @@
 | Category | Product analytics · Natural-language-to-SQL · Acqui-hire |
 | Company Status | Acquired / operations ceased (acqui-hire by Amplitude, August 2025) |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-11 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (acquisition, shutdown and funding verified; financial and usage figures founder-reported and unaudited) |
 | Research Question | How did a small, B2B-SaaS-only product analytics tool turn "no SQL required" into an asset a Nasdaq-listed incumbent chose to acquire rather than out-compete? |

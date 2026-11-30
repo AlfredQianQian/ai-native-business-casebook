@@ -1,6 +1,6 @@
 # Cross-Case Analysis — Descriptive Comparison
 
-This file compares the **current twenty-one cases**. It is deliberately descriptive: with 21 cases (22 company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
+This file compares the **current twenty-four cases**. It is deliberately descriptive: with 24 cases (25 company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
 
 Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.json`](DATASET.json).
 
@@ -33,12 +33,17 @@ Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.
 | Chatbase | `front-office` | `human-supervised` | Answer accuracy and support escalation | Packages a website-trained bot as a subscription |
 | Higgsfield | `application-delivery` | `human-led` | Rented models and GPU cost | Orchestrates external models into a paid creative workspace |
 | Polsia | `end-to-end` | `human-supervised` | Jurisdiction rules and trust | Chains a cross-border legal workflow into a subscription |
+| 面壁 Pinea Pi | `application-delivery` | `human-led` | Hardware margin and channel | A model company delivers inference as a device |
+| Fathom AI | `workflow` | `human-supervised` | Attribution and name collision | Agents encode a sales veteran's territory judgement |
+| Naive | `connection-layer` | `human-supervised` | Agent-platform dependence | Sells the control layer between agents and business systems |
 
 ## 2. Where AI captures economic value — a working question
 
 The most useful question emerging from these cases is:
 
-> **Where does AI capture economic value in an AI-native business — by replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome?**
+> **Where does economic value accumulate in an AI-native business?** Does it settle in the model, in proprietary knowledge, in data, in a workflow, in the customer relationship, in intellectual property, or in an operating system that can be reused across organisations?
+
+A narrower version of the same question asks what work AI performs: replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome. The `economic_value_capture_mechanism` dimension in `TAXONOMY.md` is the first pass at a vocabulary for the answers.
 
 The current cases illustrate five different answers without proving that any one is superior:
 

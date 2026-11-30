@@ -7,7 +7,8 @@
 | Category | AI-native mortgage origination · Regulated workflow automation · Seed-stage |
 | Company Status | Active |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-15 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (funding and batch verified; efficiency and customer-scale figures company-reported and unaudited) |
 | Research Question | How did a two-person team take the most labour-intensive step out of mortgage origination, and why is the first company ever born from an in-batch YC merger relevant to the thesis? |

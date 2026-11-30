@@ -1,12 +1,12 @@
 {
-  "dataset_version": "1.1.0",
-  "schema_version": "1.1.0",
+  "dataset_version": "1.2.0",
+  "schema_version": "1.2.0",
   "snapshot_date": "2026-11-30",
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
   "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
-  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v1.1.0",
-  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/DATASET.json",
+  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v1.2.0",
+  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.2.0/DATASET.json",
   "case_content_pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
   "license": "CC-BY-NC-4.0",
   "author": "Alfred QIAN QIAN",
@@ -15,7 +15,7 @@
     "case_classification": "Convenience summary of the current state. Do not use for historical comparison.",
     "entity_classification": "Authoritative flat current state as of the entity's classification_as_of. Each dimension is an array combining primary and secondary tags. A tag kept only in an earlier period must not appear here.",
     "entity_classification_history": "Authoritative time-stamped records. Use period and as_of when comparing across time; the last record is the current state and equals entity_classification.",
-    "citation_targets": "dataset_release_url / dataset_pinned_url identify this structured dataset; case_content_pinned_base_url and each case's pinned_url identify the unchanged case text at v0.2.0. They are deliberately different tags."
+    "citation_targets": "dataset_release_url / dataset_pinned_url identify the complete structured dataset release. case_content_pinned_base_url identifies the original v0.2.0 case-content base. Each individual case's pinned_url is authoritative and points to the first published tag containing that case."
   },
   "evidence_standard": [
     "Verified facts",
@@ -1020,9 +1020,9 @@
       "file": "cases/unbabel.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/unbabel.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/unbabel.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-16",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-07-02",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active (entity wound up)",
       "verification_status": "Needs Re-verification",
       "core_question": "When the capability you monetise becomes free elsewhere, what remains?",
@@ -1103,7 +1103,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "eidonai",
@@ -1111,9 +1112,9 @@
       "file": "cases/eidonai.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/eidonai.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/eidonai.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-26",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Shut Down",
       "verification_status": "Needs Re-verification",
       "core_question": "Why did a robotics-data vendor close while the robot labs kept raising?",
@@ -1194,7 +1195,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "fish-audio",
@@ -1202,9 +1204,9 @@
       "file": "cases/fish-audio.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fish-audio.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/fish-audio.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-21",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-07-28",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "How does an open-source community become a paid API business?",
@@ -1301,7 +1303,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "copperlane",
@@ -1309,9 +1312,9 @@
       "file": "cases/copperlane.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/copperlane.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/copperlane.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-15",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-10-15",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "What happens when two YC batches merge to remove the same costly review step?",
@@ -1398,7 +1401,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "corgi",
@@ -1406,9 +1410,9 @@
       "file": "cases/corgi.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/corgi.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/corgi.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-10",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-10-10",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "Can an AI carrier bind a custom policy in minutes, and at what human cost?",
@@ -1494,7 +1498,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "doola",
@@ -1502,9 +1507,9 @@
       "file": "cases/doola.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/doola.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/doola.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-10",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-10-11",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "How does a commodity service become a recurring workflow business?",
@@ -1596,7 +1601,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "june",
@@ -1604,9 +1610,9 @@
       "file": "cases/june.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/june.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/june.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-11",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-10-11",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "When analytics adds natural-language queries, who actually makes the decision?",
@@ -1692,7 +1698,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "arena",
@@ -1700,9 +1707,9 @@
       "file": "cases/arena.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/arena.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/arena.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-16",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-10-16",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "How does a public leaderboard become an input that labs pay for?",
@@ -1788,7 +1795,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "bizmark",
@@ -1796,9 +1804,9 @@
       "file": "cases/bizmark.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bizmark.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/bizmark.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-12",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-10-12",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "Can a two-person team absorb the quoting and scheduling work of a factory?",
@@ -1878,7 +1886,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "chatbase",
@@ -1886,9 +1895,9 @@
       "file": "cases/chatbase.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/chatbase.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/chatbase.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-09-30",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-09-30",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "What is actually sold when a bot is trained on a company website?",
@@ -1968,7 +1977,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "higgsfield",
@@ -1976,7 +1986,7 @@
       "file": "cases/higgsfield.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/higgsfield.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/higgsfield.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-06",
       "case_updated": "2026-11-30",
       "sources_last_checked": "2026-11-30",
       "company_status": "Active",
@@ -2075,7 +2085,8 @@
             }
           ]
         }
-      ]
+      ],
+      "casebook_entry_created": "2026-11-30"
     },
     {
       "id": "polsia",
@@ -2083,9 +2094,9 @@
       "file": "cases/polsia.md",
       "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/polsia.md",
       "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/polsia.md",
-      "case_created": "2026-11-30",
+      "case_created": "2026-10-04",
       "case_updated": "2026-11-30",
-      "sources_last_checked": "2026-10-04",
+      "sources_last_checked": "2026-11-30",
       "company_status": "Active",
       "verification_status": "Needs Re-verification",
       "core_question": "How does a cross-border legal workflow become a repeatable subscription?",
@@ -2171,10 +2182,300 @@
             }
           ]
         }
+      ],
+      "casebook_entry_created": "2026-11-30"
+    },
+    {
+      "id": "mianbi-pineapi",
+      "title": "面壁 Pinea Pi — A Model Company Builds Hardware",
+      "file": "cases/mianbi-pineapi.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/mianbi-pineapi.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.2.0/cases/mianbi-pineapi.md",
+      "case_created": "2026-10-26",
+      "casebook_entry_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "How does a model company capturing value shift when it builds the hardware itself?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "AI hardware",
+        "edge model",
+        "buyout pricing",
+        "Chinese AI",
+        "model company"
+      ],
+      "classification": {
+        "ai_position": [
+          "application-delivery"
+        ],
+        "business_model": [
+          "ai-tooling"
+        ],
+        "human_relationship": [
+          "human-led"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "enterprise"
+        ],
+        "deliverable": [
+          "software"
+        ],
+        "economic_value_capture_mechanism": [
+          "application-delivery"
+        ]
+      },
+      "entities": [
+        {
+          "name": "mianbi-pineapi",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "application-delivery"
+            ],
+            "business_model": [
+              "ai-tooling"
+            ],
+            "human_relationship": [
+              "human-led"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "enterprise"
+            ],
+            "deliverable": [
+              "software"
+            ],
+            "economic_value_capture_mechanism": [
+              "application-delivery"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "application-delivery",
+                "business_model": "ai-tooling",
+                "human_relationship": "human-led",
+                "pricing": "not-disclosed",
+                "customer_type": "enterprise",
+                "deliverable": "software",
+                "economic_value_capture_mechanism": "application-delivery"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fathom-ai",
+      "title": "Fathom AI — Agents in the Sales Workflow, and a Name Collision",
+      "file": "cases/fathom-ai.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fathom-ai.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.2.0/cases/fathom-ai.md",
+      "case_created": "2026-09-30",
+      "casebook_entry_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "How do agents take over prospecting work, and how is this Fathom distinguished from the meeting-notes company of the same name?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "sales agents",
+        "prospecting",
+        "name collision",
+        "SaaS",
+        "workflow"
+      ],
+      "classification": {
+        "ai_position": [
+          "workflow"
+        ],
+        "business_model": [
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "smb",
+          "individual"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-completion"
+        ]
+      },
+      "entities": [
+        {
+          "name": "fathom-ai",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "workflow"
+            ],
+            "business_model": [
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "smb",
+              "individual"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-completion"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "workflow",
+                "business_model": "subscription",
+                "human_relationship": "human-supervised",
+                "pricing": "subscription",
+                "customer_type": "smb",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-completion"
+              },
+              "secondary": {
+                "customer_type": [
+                  "individual"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naive",
+      "title": "Naive — An Agent Control Layer Between Models and Business Systems",
+      "file": "cases/naive.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/naive.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.2.0/cases/naive.md",
+      "case_created": "2026-08-13",
+      "casebook_entry_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "What does it mean to sell the control layer between coding agents and business systems?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "AI agent",
+        "control layer",
+        "API",
+        "YC",
+        "usage pricing"
+      ],
+      "classification": {
+        "ai_position": [
+          "connection-layer"
+        ],
+        "business_model": [
+          "usage-based-platform"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "usage-based"
+        ],
+        "customer_type": [
+          "individual",
+          "smb"
+        ],
+        "deliverable": [
+          "software"
+        ],
+        "economic_value_capture_mechanism": [
+          "application-delivery"
+        ]
+      },
+      "entities": [
+        {
+          "name": "naive",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "connection-layer"
+            ],
+            "business_model": [
+              "usage-based-platform"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "usage-based"
+            ],
+            "customer_type": [
+              "individual",
+              "smb"
+            ],
+            "deliverable": [
+              "software"
+            ],
+            "economic_value_capture_mechanism": [
+              "application-delivery"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "connection-layer",
+                "business_model": "usage-based-platform",
+                "human_relationship": "human-supervised",
+                "pricing": "usage-based",
+                "customer_type": "individual",
+                "deliverable": "software",
+                "economic_value_capture_mechanism": "application-delivery"
+              },
+              "secondary": {
+                "customer_type": [
+                  "smb"
+                ]
+              }
+            }
+          ]
+        }
       ]
     }
   ],
   "published_tags": [
+    "v1.2.0",
     "v1.1.0",
     "v1.0.0",
     "v0.3.0",

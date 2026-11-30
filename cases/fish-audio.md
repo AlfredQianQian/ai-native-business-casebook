@@ -7,7 +7,8 @@
 | Category | AI speech · Text-to-speech and voice conversion API · Chinese-founded outbound playbook |
 | Company Status | Active |
 | Verification Status | Needs Re-verification (ARR and user counts company-reported; pricing and licence terms verified as published) |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-21 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (seed round corroborated by primary blog and press; pricing, API billing and licence terms checked on official pages 2026-10-21) |
 | Research Question | How did a bedroom open-source project become a $21m-ARR API business in one year, and what does the licence tiering actually protect? |

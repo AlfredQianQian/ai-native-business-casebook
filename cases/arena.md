@@ -7,7 +7,8 @@
 | Category | AI model evaluation · Human preference data · Usage-priced B2B platform |
 | Company Status | Active (Series B announced October 2026) |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-16 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (financing announced and reported; revenue, platform totals and research results company-reported) |
 | Research Question | How did a free public leaderboard become a paid evaluation business, and what does selling "neutrality" to the vendors being rated do to that model? |

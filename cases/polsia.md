@@ -7,7 +7,8 @@
 | Category | Autonomous company operation · Multi-agent orchestration · One-person-company narrative |
 | Company Status | Active |
 | Verification Status | Needs Re-verification |
-| Case Created | 2026-11-30 |
+| Case Created | 2026-10-04 |
+| Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (revenue figures founder-reported or media-cited and unaudited; ARR, run rate and calendar-year revenue are mixed on three bases) |
 | Research Question | What does a company actually sell when it sells "an AI that runs your company", and what does a zero-employee structure hide? |
