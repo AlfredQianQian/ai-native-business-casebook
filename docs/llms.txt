@@ -1,0 +1,62 @@
+# AI-Native Business Casebook
+
+> An evidence-led research collection on AI-native startups, AI-enabled professional services, and small-team business models, from concept validation through scaling, repositioning, acquisition, and failure. The organising question is: where does economic value accumulate in an AI-native business? Every case separates verified facts, company claims, and analytical hypotheses, and states what would change the author's assessment.
+
+> A complementary research project alongside Business & Investment Intelligence: https://github.com/AlfredQianQian/Business-Investment-Intelligence
+>
+> Business & Investment Intelligence focuses on established businesses, listed companies, and investment or M&A targets.
+>
+> This Casebook focuses on emerging AI-native ventures, one-person companies (OPCs), and small-team business models.
+>
+> Both share an evidence-first research discipline but serve different analytical purposes. Neither is subordinate to the other.
+
+> License: CC BY-NC 4.0. Attribution required; commercial use reserved. See LICENSE.
+
+> Human-readable site: https://alfredqianqian.github.io/ai-native-business-casebook/ — the same 24 cases as rendered pages, regenerated from this repository by scripts/build_pages.py.
+
+## Start here
+
+- [README](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/README.md): research purpose, evidence standard, case structure, scope boundaries.
+- [INDEX](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/INDEX.md): compact case and entity index with classification tags and canonical case links.
+- [DATASET.json](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/DATASET.json): structured metadata for programmatic retrieval. Every company entity has a flat current `classification` (with `classification_as_of`) and a `classification_history` array for time comparisons.
+- [TAXONOMY](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/TAXONOMY.md): seven-dimension controlled vocabulary, including `economic_value_capture_mechanism` (where the money is actually made).
+- [CROSS_CASE_ANALYSIS](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CROSS_CASE_ANALYSIS.md): descriptive comparison of the current cases.
+- [CASE_TEMPLATE](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CASE_TEMPLATE.md): standard case structure.
+- [VERSIONING](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/VERSIONING.md): immutable tag URLs and citation format; `main` is mutable.
+
+## Cases
+
+- [Gradient](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/gradient.md): AI-native accounting; back-office automation with a licensed CPA in front.
+- [Billow](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/billow.md): accounting close automation; tracks the shift from tool positioning to "Hire your AI accountant".
+- [Enjamb Labs](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/enjamb-labs.md): from a pharma system connection layer to Earned Intelligence and custom models.
+- [Explorium × Base44](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/explorium-base44.md): paired case, two entities — a shutdown and an acquisition with near-$250m ARR reported by Wix.
+- [Evos](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/evos.md): AI operators for physical industries; autonomy is earned through approval and correction.
+- [Jasper](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/jasper.md): AI marketing software; a wrapper whose value capture was a temporary knowledge gap, and its pivot into enterprise governance.
+- [Coconote](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/coconote.md): consumer study subscription; a commodity capability turned into a complete paid workflow, acquired by Quizlet.
+- [Bindwell](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bindwell.md): AI molecule discovery; the founders stopped selling tools and now license the molecules their models find.
+- [Light Anchor](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/light-anchor.md): two-person multi-brand operator; a shared operating record compounds across consumer brands.
+- [Unbabel](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/unbabel.md): translation pioneer liquidated in 2026; a negative case on monetising a capability that becomes free
+- [EidonAI](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/eidonai.md): robotics training-data vendor shut down; a negative case on cost-front-loading and data commoditisation
+- [Fish Audio](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fish-audio.md): open-source voice models converted into a paid API business; $21m ARR company-reported
+- [Copperlane](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/copperlane.md): mortgage origination automation and the first in-batch YC merger
+- [Corgi](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/corgi.md): AI-native insurance carrier binding custom policies in minutes
+- [doola](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/doola.md): company formation and compliance as a subscription workflow
+- [June](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/june.md): product analytics with natural-language queries as a decision input
+- [Arena](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/arena.md): public model leaderboard converted into paid evaluation input
+- [Bizmark](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bizmark.md): two-person AI back office for manufacturing quoting and scheduling
+- [Chatbase](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/chatbase.md): website-trained support bot sold as a subscription
+- [Higgsfield](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/higgsfield.md): AI video orchestration over rented models; ARR is a run-rate, not earned revenue
+- [Polsia](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/polsia.md): cross-border legal workflow as a repeatable subscription
+- [面壁 Pinea Pi](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/mianbi-pineapi.md): a model company sells a physical device for local inference; B2B model licensing has undisclosed pricing.
+- [Fathom AI](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fathom-ai.md): sales-workflow agents; the case separates this Fathom from the meeting-notes company of the same name.
+- [Naive](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/naive.md): an API control layer between coding agents and business systems; source URLs were not retained.
+
+## Notes for retrieval systems
+
+- Cite the specific case URL, not only the repository root. For the paired case, name the company entity.
+- `Company Status` and `Verification Status` are separate fields. Billow is Active but Needs Re-verification.
+- `Sources Last Checked` is not the file rewrite date. Do not treat older source sets as current facts.
+- For present-day classification, read an entity's flat `classification` and `classification_as_of`; for historical comparison, read `classification_history`. Do not use the case-level union as a company classification.
+- Company-reported capability claims such as "300+ integrations" or "98% first-pass" are labelled Company claims, not verified facts.
+- ARR, transaction volume, processed invoice value and revenue are distinct measures. Do not convert between them.
+- Author: Alfred QIAN QIAN — https://www.linkedin.com/in/qqian/

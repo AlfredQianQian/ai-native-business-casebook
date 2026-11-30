@@ -81,6 +81,11 @@ def main():
         with open(os.path.join(DOCS, target), "w", encoding="utf-8") as f:
             f.write(text)
 
+    # Publish llms.txt at the site root: AI systems look for /llms.txt
+    # before crawling a site. Jekyll does not copy .txt files by default.
+    shutil_copy = __import__("shutil").copyfile
+    shutil_copy(os.path.join(ROOT, "llms.txt"), os.path.join(DOCS, "llms.txt"))
+
     # Write the home page only if it does not exist, so the authored landing
     # page is not overwritten on each regeneration.
     home = os.path.join(DOCS, "index.md")
