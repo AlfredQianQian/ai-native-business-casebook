@@ -16,6 +16,8 @@ The casebook exists because methodology without cases degenerates into a templat
 
 Material facts, company-reported metrics, and analytical conclusions are explicitly distinguished. Key claims are traceable to their sources, and important limitations are recorded rather than silently resolved.
 
+**Canonical definition:** the three statement classes below, the independent Unknowns / evidence-gap register, and the date semantics are defined once in the [BII Evidence Standard](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/evidence-standard.md). This repository follows that definition; it does not extend it separately. Unknowns are recorded as evidence gaps inside each case, not as a fourth kind of statement.
+
 | Category | Meaning | Treatment |
 |---|---|---|
 | **Verified facts** | Confirmable from primary or reputable public sources — filings, published interviews, regulator disclosures; or the fact that a company page says something on a given date | Stated as fact, with source and as-of date |
