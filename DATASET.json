@@ -1,12 +1,12 @@
 {
-  "dataset_version": "1.0.0",
-  "schema_version": "1.0.0",
+  "dataset_version": "1.1.0",
+  "schema_version": "1.1.0",
   "snapshot_date": "2026-11-30",
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
   "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
-  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v1.0.0",
-  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.0.0/DATASET.json",
+  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v1.1.0",
+  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/DATASET.json",
   "case_content_pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
   "license": "CC-BY-NC-4.0",
   "author": "Alfred QIAN QIAN",
@@ -1013,9 +1013,1169 @@
           ]
         }
       ]
+    },
+    {
+      "id": "unbabel",
+      "title": "Unbabel — A translation pioneer defeated by the technology it pioneered",
+      "file": "cases/unbabel.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/unbabel.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/unbabel.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-07-02",
+      "company_status": "Active (entity wound up)",
+      "verification_status": "Needs Re-verification",
+      "core_question": "When the capability you monetise becomes free elsewhere, what remains?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "machine translation",
+        "LangOps",
+        "liquidation",
+        "platform disruption",
+        "negative case"
+      ],
+      "classification": {
+        "ai_position": [
+          "workflow"
+        ],
+        "business_model": [
+          "ai-enabled-service"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "enterprise"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "borrowed-capability-arbitrage"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Unbabel",
+          "status": "Active (entity wound up)",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "workflow"
+            ],
+            "business_model": [
+              "ai-enabled-service"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "enterprise"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "borrowed-capability-arbitrage"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "workflow",
+                "business_model": "ai-enabled-service",
+                "human_relationship": "human-supervised",
+                "pricing": "not-disclosed",
+                "customer_type": "enterprise",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "borrowed-capability-arbitrage"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eidonai",
+      "title": "EidonAI — Selling data to robot labs, then running out of cash",
+      "file": "cases/eidonai.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/eidonai.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/eidonai.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026",
+      "company_status": "Shut Down",
+      "verification_status": "Needs Re-verification",
+      "core_question": "Why did a robotics-data vendor close while the robot labs kept raising?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "robotics data",
+        "AI hardware",
+        "negative case",
+        "commoditisation",
+        "cost structure"
+      ],
+      "classification": {
+        "ai_position": [
+          "data-infrastructure"
+        ],
+        "business_model": [
+          "usage-based-platform"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "usage-based"
+        ],
+        "customer_type": [
+          "research-lab"
+        ],
+        "deliverable": [
+          "data"
+        ],
+        "economic_value_capture_mechanism": [
+          "knowledge-data-infrastructure"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Eidonai",
+          "status": "Shut Down",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "data-infrastructure"
+            ],
+            "business_model": [
+              "usage-based-platform"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "usage-based"
+            ],
+            "customer_type": [
+              "research-lab"
+            ],
+            "deliverable": [
+              "data"
+            ],
+            "economic_value_capture_mechanism": [
+              "knowledge-data-infrastructure"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "data-infrastructure",
+                "business_model": "usage-based-platform",
+                "human_relationship": "human-supervised",
+                "pricing": "usage-based",
+                "customer_type": "research-lab",
+                "deliverable": "data",
+                "economic_value_capture_mechanism": "knowledge-data-infrastructure"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fish-audio",
+      "title": "Fish Audio — From a bedroom GPU to a $21m revenue run rate",
+      "file": "cases/fish-audio.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fish-audio.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/fish-audio.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-07-28",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "How does an open-source community become a paid API business?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "voice AI",
+        "TTS",
+        "open source",
+        "API",
+        "China outbound"
+      ],
+      "classification": {
+        "ai_position": [
+          "application-delivery"
+        ],
+        "business_model": [
+          "usage-based-platform",
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "usage-based",
+          "subscription"
+        ],
+        "customer_type": [
+          "individual",
+          "enterprise"
+        ],
+        "deliverable": [
+          "software"
+        ],
+        "economic_value_capture_mechanism": [
+          "application-delivery"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Fish Audio",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "application-delivery"
+            ],
+            "business_model": [
+              "usage-based-platform",
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "usage-based",
+              "subscription"
+            ],
+            "customer_type": [
+              "individual",
+              "enterprise"
+            ],
+            "deliverable": [
+              "software"
+            ],
+            "economic_value_capture_mechanism": [
+              "application-delivery"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "application-delivery",
+                "business_model": "usage-based-platform",
+                "human_relationship": "human-supervised",
+                "pricing": "usage-based",
+                "customer_type": "individual",
+                "deliverable": "software",
+                "economic_value_capture_mechanism": "application-delivery"
+              },
+              "secondary": {
+                "business_model": [
+                  "subscription"
+                ],
+                "pricing": [
+                  "subscription"
+                ],
+                "customer_type": [
+                  "enterprise"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "copperlane",
+      "title": "Copperlane — The first in-batch merger in YC history",
+      "file": "cases/copperlane.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/copperlane.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/copperlane.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-10-15",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "What happens when two YC batches merge to remove the same costly review step?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "mortgage",
+        "workflow automation",
+        "YC",
+        "in-batch merger",
+        "agent"
+      ],
+      "classification": {
+        "ai_position": [
+          "workflow",
+          "back-office"
+        ],
+        "business_model": [
+          "ai-native-service"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "professional-firm"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-automation"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Copperlane",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "workflow",
+              "back-office"
+            ],
+            "business_model": [
+              "ai-native-service"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "professional-firm"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-automation"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "workflow",
+                "business_model": "ai-native-service",
+                "human_relationship": "human-supervised",
+                "pricing": "not-disclosed",
+                "customer_type": "professional-firm",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-automation"
+              },
+              "secondary": {
+                "ai_position": [
+                  "back-office"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corgi",
+      "title": "Corgi — An AI-native insurance carrier",
+      "file": "cases/corgi.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/corgi.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/corgi.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-10-10",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "Can an AI carrier bind a custom policy in minutes, and at what human cost?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "insurance",
+        "AI-native carrier",
+        "underwriting",
+        "graded autonomy"
+      ],
+      "classification": {
+        "ai_position": [
+          "end-to-end",
+          "execution-layer"
+        ],
+        "business_model": [
+          "ai-native-service"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "smb"
+        ],
+        "deliverable": [
+          "outcome"
+        ],
+        "economic_value_capture_mechanism": [
+          "operational-outcome"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Corgi",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "end-to-end",
+              "execution-layer"
+            ],
+            "business_model": [
+              "ai-native-service"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "smb"
+            ],
+            "deliverable": [
+              "outcome"
+            ],
+            "economic_value_capture_mechanism": [
+              "operational-outcome"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "end-to-end",
+                "business_model": "ai-native-service",
+                "human_relationship": "human-supervised",
+                "pricing": "not-disclosed",
+                "customer_type": "smb",
+                "deliverable": "outcome",
+                "economic_value_capture_mechanism": "operational-outcome"
+              },
+              "secondary": {
+                "ai_position": [
+                  "execution-layer"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doola",
+      "title": "doola — Incorporation as a workflow, not a form",
+      "file": "cases/doola.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/doola.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/doola.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-10-11",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "How does a commodity service become a recurring workflow business?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "company formation",
+        "compliance",
+        "subscription",
+        "MCP",
+        "workflow"
+      ],
+      "classification": {
+        "ai_position": [
+          "connection-layer",
+          "workflow"
+        ],
+        "business_model": [
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "smb",
+          "individual"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-completion"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Doola",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "connection-layer",
+              "workflow"
+            ],
+            "business_model": [
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "smb",
+              "individual"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-completion"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "connection-layer",
+                "business_model": "subscription",
+                "human_relationship": "human-supervised",
+                "pricing": "subscription",
+                "customer_type": "smb",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-completion"
+              },
+              "secondary": {
+                "ai_position": [
+                  "workflow"
+                ],
+                "customer_type": [
+                  "individual"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "june",
+      "title": "June — Product analytics with the model behind the interface",
+      "file": "cases/june.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/june.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/june.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-10-11",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "When analytics adds natural-language queries, who actually makes the decision?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "product analytics",
+        "natural language",
+        "decision support",
+        "SaaS"
+      ],
+      "classification": {
+        "ai_position": [
+          "front-office"
+        ],
+        "business_model": [
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-led"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "smb",
+          "enterprise"
+        ],
+        "deliverable": [
+          "decision"
+        ],
+        "economic_value_capture_mechanism": [
+          "decision-input"
+        ]
+      },
+      "entities": [
+        {
+          "name": "June",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "front-office"
+            ],
+            "business_model": [
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-led"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "smb",
+              "enterprise"
+            ],
+            "deliverable": [
+              "decision"
+            ],
+            "economic_value_capture_mechanism": [
+              "decision-input"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "front-office",
+                "business_model": "subscription",
+                "human_relationship": "human-led",
+                "pricing": "subscription",
+                "customer_type": "smb",
+                "deliverable": "decision",
+                "economic_value_capture_mechanism": "decision-input"
+              },
+              "secondary": {
+                "customer_type": [
+                  "enterprise"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arena",
+      "title": "Arena — Turning model comparison into a paid input",
+      "file": "cases/arena.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/arena.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/arena.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-10-16",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "How does a public leaderboard become an input that labs pay for?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "AI evaluation",
+        "leaderboard",
+        "preference data",
+        "decision input"
+      ],
+      "classification": {
+        "ai_position": [
+          "data-infrastructure"
+        ],
+        "business_model": [
+          "usage-based-platform"
+        ],
+        "human_relationship": [
+          "human-led"
+        ],
+        "pricing": [
+          "usage-based"
+        ],
+        "customer_type": [
+          "enterprise",
+          "research-lab"
+        ],
+        "deliverable": [
+          "decision"
+        ],
+        "economic_value_capture_mechanism": [
+          "decision-input"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Arena",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "data-infrastructure"
+            ],
+            "business_model": [
+              "usage-based-platform"
+            ],
+            "human_relationship": [
+              "human-led"
+            ],
+            "pricing": [
+              "usage-based"
+            ],
+            "customer_type": [
+              "enterprise",
+              "research-lab"
+            ],
+            "deliverable": [
+              "decision"
+            ],
+            "economic_value_capture_mechanism": [
+              "decision-input"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "data-infrastructure",
+                "business_model": "usage-based-platform",
+                "human_relationship": "human-led",
+                "pricing": "usage-based",
+                "customer_type": "enterprise",
+                "deliverable": "decision",
+                "economic_value_capture_mechanism": "decision-input"
+              },
+              "secondary": {
+                "customer_type": [
+                  "research-lab"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bizmark",
+      "title": "Bizmark — Two people running an AI manufacturing back office",
+      "file": "cases/bizmark.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bizmark.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/bizmark.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-10-12",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "Can a two-person team absorb the quoting and scheduling work of a factory?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "manufacturing",
+        "small team",
+        "workflow automation",
+        "YC"
+      ],
+      "classification": {
+        "ai_position": [
+          "execution-layer"
+        ],
+        "business_model": [
+          "ai-native-service"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "not-disclosed"
+        ],
+        "customer_type": [
+          "smb"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-automation"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Bizmark",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "execution-layer"
+            ],
+            "business_model": [
+              "ai-native-service"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "not-disclosed"
+            ],
+            "customer_type": [
+              "smb"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-automation"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "execution-layer",
+                "business_model": "ai-native-service",
+                "human_relationship": "human-supervised",
+                "pricing": "not-disclosed",
+                "customer_type": "smb",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-automation"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chatbase",
+      "title": "Chatbase — A website becomes a support agent",
+      "file": "cases/chatbase.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/chatbase.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/chatbase.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-09-30",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "What is actually sold when a bot is trained on a company website?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "customer service",
+        "chatbot",
+        "subscription",
+        "SMB"
+      ],
+      "classification": {
+        "ai_position": [
+          "front-office"
+        ],
+        "business_model": [
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "smb"
+        ],
+        "deliverable": [
+          "software"
+        ],
+        "economic_value_capture_mechanism": [
+          "application-delivery"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Chatbase",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "front-office"
+            ],
+            "business_model": [
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "smb"
+            ],
+            "deliverable": [
+              "software"
+            ],
+            "economic_value_capture_mechanism": [
+              "application-delivery"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "front-office",
+                "business_model": "subscription",
+                "human_relationship": "human-supervised",
+                "pricing": "subscription",
+                "customer_type": "smb",
+                "deliverable": "software",
+                "economic_value_capture_mechanism": "application-delivery"
+              },
+              "secondary": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "higgsfield",
+      "title": "Higgsfield — Orchestrating models, not owning them",
+      "file": "cases/higgsfield.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/higgsfield.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/higgsfield.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-11-30",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "If the models are rented, what is the durable asset in an AI video company?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "AI video",
+        "orchestration",
+        "ARR",
+        "valuation",
+        "enterprise marketing"
+      ],
+      "classification": {
+        "ai_position": [
+          "application-delivery"
+        ],
+        "business_model": [
+          "subscription",
+          "usage-based-platform"
+        ],
+        "human_relationship": [
+          "human-led"
+        ],
+        "pricing": [
+          "subscription",
+          "usage-based"
+        ],
+        "customer_type": [
+          "individual",
+          "enterprise"
+        ],
+        "deliverable": [
+          "software"
+        ],
+        "economic_value_capture_mechanism": [
+          "application-delivery"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Higgsfield",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "application-delivery"
+            ],
+            "business_model": [
+              "subscription",
+              "usage-based-platform"
+            ],
+            "human_relationship": [
+              "human-led"
+            ],
+            "pricing": [
+              "subscription",
+              "usage-based"
+            ],
+            "customer_type": [
+              "individual",
+              "enterprise"
+            ],
+            "deliverable": [
+              "software"
+            ],
+            "economic_value_capture_mechanism": [
+              "application-delivery"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "application-delivery",
+                "business_model": "subscription",
+                "human_relationship": "human-led",
+                "pricing": "subscription",
+                "customer_type": "individual",
+                "deliverable": "software",
+                "economic_value_capture_mechanism": "application-delivery"
+              },
+              "secondary": {
+                "business_model": [
+                  "usage-based-platform"
+                ],
+                "pricing": [
+                  "usage-based"
+                ],
+                "customer_type": [
+                  "enterprise"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polsia",
+      "title": "Polsia — Cross-border legal workflow as a subscription",
+      "file": "cases/polsia.md",
+      "canonical_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/polsia.md",
+      "pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v1.1.0/cases/polsia.md",
+      "case_created": "2026-11-30",
+      "case_updated": "2026-11-30",
+      "sources_last_checked": "2026-10-04",
+      "company_status": "Active",
+      "verification_status": "Needs Re-verification",
+      "core_question": "How does a cross-border legal workflow become a repeatable subscription?",
+      "evidence_level": "Mixed",
+      "keywords": [
+        "legal AI",
+        "cross-border",
+        "subscription",
+        "workflow"
+      ],
+      "classification": {
+        "ai_position": [
+          "end-to-end"
+        ],
+        "business_model": [
+          "subscription"
+        ],
+        "human_relationship": [
+          "human-supervised"
+        ],
+        "pricing": [
+          "subscription"
+        ],
+        "customer_type": [
+          "individual",
+          "smb"
+        ],
+        "deliverable": [
+          "completed-work"
+        ],
+        "economic_value_capture_mechanism": [
+          "workflow-completion"
+        ]
+      },
+      "entities": [
+        {
+          "name": "Polsia",
+          "status": "Active",
+          "role": "subject",
+          "classification_as_of": "2026-11-30",
+          "classification": {
+            "ai_position": [
+              "end-to-end"
+            ],
+            "business_model": [
+              "subscription"
+            ],
+            "human_relationship": [
+              "human-supervised"
+            ],
+            "pricing": [
+              "subscription"
+            ],
+            "customer_type": [
+              "individual",
+              "smb"
+            ],
+            "deliverable": [
+              "completed-work"
+            ],
+            "economic_value_capture_mechanism": [
+              "workflow-completion"
+            ]
+          },
+          "classification_history": [
+            {
+              "period": "ongoing",
+              "as_of": "2026-11-30",
+              "primary": {
+                "ai_position": "end-to-end",
+                "business_model": "subscription",
+                "human_relationship": "human-supervised",
+                "pricing": "subscription",
+                "customer_type": "individual",
+                "deliverable": "completed-work",
+                "economic_value_capture_mechanism": "workflow-completion"
+              },
+              "secondary": {
+                "customer_type": [
+                  "smb"
+                ]
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "published_tags": [
+    "v1.1.0",
     "v1.0.0",
     "v0.3.0",
     "v0.2.3",

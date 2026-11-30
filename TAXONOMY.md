@@ -112,6 +112,18 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 | Coconote | `front-office` | `subscription` | `human-led` | `subscription` | `individual` | `completed-work` | `workflow-completion` |
 | Bindwell | `back-office` | `ai-tooling`² | `human-supervised` | `not-disclosed` | `enterprise` | `data` | `ip-licensing` |
 | Light Anchor | `execution-layer` | `ai-native-service` | `human-supervised` | `not-disclosed` | `smb` | `completed-work` | `shared-operating-platform` |
+| Unbabel | `workflow` | `ai-enabled-service` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` | `borrowed-capability-arbitrage` |
+| EidonAI | `data-infrastructure` | `usage-based-platform` | `human-supervised` | `usage-based` | `research-lab` | `data` | `knowledge-data-infrastructure` |
+| Fish Audio | `application-delivery` | `usage-based-platform`, `subscription` | `human-supervised` | `usage-based`, `subscription` | `individual`, `enterprise` | `software` | `application-delivery` |
+| Copperlane | `workflow`, `back-office` | `ai-native-service` | `human-supervised` | `not-disclosed` | `professional-firm` | `completed-work` | `workflow-automation` |
+| Corgi | `end-to-end`, `execution-layer` | `ai-native-service` | `human-supervised` | `not-disclosed` | `smb` | `outcome` | `operational-outcome` |
+| doola | `connection-layer`, `workflow` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `completed-work` | `workflow-completion` |
+| June | `front-office` | `subscription` | `human-led` | `subscription` | `smb`, `enterprise` | `decision` | `decision-input` |
+| Arena | `data-infrastructure` | `usage-based-platform` | `human-led` | `usage-based` | `enterprise`, `research-lab` | `decision` | `decision-input` |
+| Bizmark | `execution-layer` | `ai-native-service` | `human-supervised` | `not-disclosed` | `smb` | `completed-work` | `workflow-automation` |
+| Chatbase | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb` | `software` | `application-delivery` |
+| Higgsfield | `application-delivery` | `subscription`, `usage-based-platform` | `human-led` | `subscription`, `usage-based` | `individual`, `enterprise` | `software` | `application-delivery` |
+| Polsia | `end-to-end` | `subscription` | `human-supervised` | `subscription` | `individual`, `smb` | `completed-work` | `workflow-completion` |
 
 ² Bindwell's `ai-tooling` describes the internal product shape (Foldwell / PLAPT / APPT); billing is **not disclosed** and revenue is expected from IP licensing, not tool sales. It does not imply a verified subscription or usage model.
 

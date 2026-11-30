@@ -1,6 +1,6 @@
 # Cross-Case Analysis — Descriptive Comparison
 
-This file compares the **current nine cases**. It is deliberately descriptive: with nine cases (ten company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
+This file compares the **current twenty-one cases**. It is deliberately descriptive: with 21 cases (22 company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
 
 Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.json`](DATASET.json).
 
@@ -21,6 +21,18 @@ Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.
 | Coconote | `front-office` | `human-led` — student checks material | Consent, accuracy, creator volatility | Chains a commodity capability into a complete paid study workflow |
 | Bindwell | `back-office` | `human-supervised` — validation and field trials | Regulation, customer concentration, pre-revenue runway | Owns the molecule; licenses IP instead of selling the tool |
 | Light Anchor | `execution-layer` | `human-supervised` — brand and supply judgement | Cross-brand transfer, platform fragility, metric clarity | One operating record compounds across multiple consumer brands |
+| Unbabel | `workflow` | `human-supervised` — post-editors | Supplier capability becomes free | A quality gap that generative translation closed |
+| EidonAI | `data-infrastructure` | `human-supervised` | Cost front-loaded, data price collapsed | Sold recorded demonstrations as a metered input |
+| Fish Audio | `application-delivery` | `human-supervised` | Voice licensing and platform dependency | Open-source community feeds a metered API |
+| Copperlane | `workflow` + `back-office` | `human-supervised` | Integration maintenance and exception rate | Removed the most expensive review step in origination |
+| Corgi | `end-to-end` | `human-supervised` | Underwriting judgement and regulation | Sells a bound policy, not software |
+| doola | `connection-layer` | `human-supervised` | Compliance rules and support load | Chains formation, tax and registered agent into one subscription |
+| June | `front-office` | `human-led` | Signal quality vs dashboard noise | An analytical input to a product team's decision |
+| Arena | `data-infrastructure` | `human-led` | Evaluation cost and preference bias | Sells a paid evaluation as a release decision input |
+| Bizmark | `execution-layer` | `human-supervised` | Manufacturing exceptions and data access | Absorbs quoting and scheduling inside the customer's systems |
+| Chatbase | `front-office` | `human-supervised` | Answer accuracy and support escalation | Packages a website-trained bot as a subscription |
+| Higgsfield | `application-delivery` | `human-led` | Rented models and GPU cost | Orchestrates external models into a paid creative workspace |
+| Polsia | `end-to-end` | `human-supervised` | Jurisdiction rules and trust | Chains a cross-border legal workflow into a subscription |
 
 ## 2. Where AI captures economic value — a working question
 

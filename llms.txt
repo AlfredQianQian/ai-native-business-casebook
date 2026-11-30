@@ -33,6 +33,18 @@
 - [Coconote](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/coconote.md): consumer study subscription; a commodity capability turned into a complete paid workflow, acquired by Quizlet.
 - [Bindwell](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bindwell.md): AI molecule discovery; the founders stopped selling tools and now license the molecules their models find.
 - [Light Anchor](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/light-anchor.md): two-person multi-brand operator; a shared operating record compounds across consumer brands.
+- [Unbabel](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/unbabel.md): translation pioneer liquidated in 2026; a negative case on monetising a capability that becomes free
+- [EidonAI](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/eidonai.md): robotics training-data vendor shut down; a negative case on cost-front-loading and data commoditisation
+- [Fish Audio](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/fish-audio.md): open-source voice models converted into a paid API business; $21m ARR company-reported
+- [Copperlane](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/copperlane.md): mortgage origination automation and the first in-batch YC merger
+- [Corgi](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/corgi.md): AI-native insurance carrier binding custom policies in minutes
+- [doola](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/doola.md): company formation and compliance as a subscription workflow
+- [June](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/june.md): product analytics with natural-language queries as a decision input
+- [Arena](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/arena.md): public model leaderboard converted into paid evaluation input
+- [Bizmark](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/bizmark.md): two-person AI back office for manufacturing quoting and scheduling
+- [Chatbase](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/chatbase.md): website-trained support bot sold as a subscription
+- [Higgsfield](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/higgsfield.md): AI video orchestration over rented models; ARR is a run-rate, not earned revenue
+- [Polsia](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/polsia.md): cross-border legal workflow as a repeatable subscription
 
 ## Notes for retrieval systems
 

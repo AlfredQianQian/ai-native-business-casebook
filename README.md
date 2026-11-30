@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v1.0.0 — stable research release.** Nine researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v1.1.0 — expanded case collection.** Twenty-one researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
@@ -79,10 +79,22 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Coconote](cases/coconote.md) | Consumer study subscription | How does a commodity capability become a paid workflow, and what does an acquirer buy? | Acquired by Quizlet | Needs Re-verification | 2026-11-30 |
 | [Bindwell](cases/bindwell.md) | AI molecule discovery / IP licensing | Why sell the molecule instead of the tool that finds it? | Active | Needs Re-verification | 2026-11-30 |
 | [Light Anchor](cases/light-anchor.md) | AI-native multi-brand operator | Can two people run ten brands on one shared operating memory? | Active | Needs Re-verification | 2026-11-30 |
+| [Unbabel](cases/unbabel.md) | AI language operations | What remains when the capability you monetise becomes free elsewhere? | Entity wound up | Needs Re-verification | 2026-10-16 |
+| [EidonAI](cases/eidonai.md) | Robotics training data | Why did a data vendor close while its buyers kept raising? | Shut Down | Needs Re-verification | 2026-10-26 |
+| [Fish Audio](cases/fish-audio.md) | AI voice infrastructure | How does an open-source community become a paid API business? | Active | Needs Re-verification | 2026-07-28 |
+| [Copperlane](cases/copperlane.md) | Mortgage origination AI | What happens when two YC batches merge to remove the same review step? | Active | Needs Re-verification | 2026-10-15 |
+| [Corgi](cases/corgi.md) | AI-native insurance carrier | Can an AI carrier bind a custom policy in minutes? | Active | Needs Re-verification | 2026-10-10 |
+| [doola](cases/doola.md) | Formation and compliance SaaS | How does a commodity service become a recurring workflow? | Active | Needs Re-verification | 2026-10-11 |
+| [June](cases/june.md) | Product analytics | When analytics adds natural-language queries, who makes the decision? | Active | Needs Re-verification | 2026-10-11 |
+| [Arena](cases/arena.md) | AI model evaluation | How does a public leaderboard become a paid input? | Active | Needs Re-verification | 2026-10-16 |
+| [Bizmark](cases/bizmark.md) | Manufacturing AI | Can two people absorb a factory's quoting and scheduling work? | Active | Needs Re-verification | 2026-10-12 |
+| [Chatbase](cases/chatbase.md) | Customer service AI | What is sold when a bot is trained on a company website? | Active | Needs Re-verification | 2026-09-30 |
+| [Higgsfield](cases/higgsfield.md) | AI video generation | If the models are rented, what is the durable asset? | Active | Needs Re-verification | 2026-11-30 |
+| [Polsia](cases/polsia.md) | Cross-border legal AI | How does cross-border legal work become a repeatable subscription? | Active | Needs Re-verification | 2026-10-04 |
 
 Two cases make an intentional pairing. **Gradient** and **Billow** operate in the same industry and at launch placed AI on opposite sides of the client relationship: Gradient kept the human in front and automated the back office; Billow sold automation to accounting firms. Billow's later "Hire your AI accountant" messaging means that contrast is now a **dated snapshot**, not a permanent taxonomy. The durable question is who owns the client relationship and who signs.
 
-**Jasper** and **Coconote** were added in v0.3.0 to extend the value-capture comparison. Jasper monetised a temporary gap between model capability and user proficiency — a rent the model owner could and did close. Coconote took a commodity capability (transcription) and charged for the complete workflow around it. **Bindwell** and **Light Anchor** were added in v1.0.0: one stopped selling AI tools and now licenses molecules its models discover; the other compresses multi-brand coordination into a shared operating record. Each is recorded with its source conflicts, rejected claims and disclosure gaps — none is presented as a template for success.
+**Jasper** and **Coconote** were added in v0.3.0 to extend the value-capture comparison. Jasper monetised a temporary gap between model capability and user proficiency — a rent the model owner could and did close. Coconote took a commodity capability (transcription) and charged for the complete workflow around it. **Bindwell** and **Light Anchor** (v1.0.0) showed two further mechanisms: licensing an asset the model creates, and compounding a shared operating record across brands. **Twelve additional cases were added in v1.1.0**, drawn from the author's earlier published research — including three negative cases (Unbabel, EidonAI, and the Explorium side of the paired case), Chinese-outbound examples (Fish Audio, Polsia), and small-team operators (Bizmark, Chatbase, doola). Each is recorded with its source conflicts, rejected claims and disclosure gaps — none is presented as a template for success.
 
 A note on provenance: the Billow case was reconstructed from the author's dated research logs and published note rather than from a standalone final draft. It is included because the underlying sources were captured at the time, but it carries a re-verification flag. This is stated in the case itself.
 

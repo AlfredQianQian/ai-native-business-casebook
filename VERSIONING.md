@@ -6,6 +6,7 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v1.1.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.1.0 | Expanded case collection — twelve additional cases from earlier published research; 21 cases total |
 | v1.0.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.0.0 | Stable research release — nine cases, ten value-capture values, positioning as an independent parallel research project |
 | v0.3.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.3.0 | Research-content release — two new cases (Jasper, Coconote), `economic_value_capture_mechanism` taxonomy dimension, seven-case dataset |
 | v0.2.3 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.3 | Consistency patch — Enjamb current classification aligned with human-facing files, version-reference fields split, stricter validator |
@@ -21,7 +22,8 @@ There are two citation targets, and they intentionally use different tags:
 - **The original five case texts** — cite `v0.2.0`. Those five files have not changed since that release, and their Evidence Register IDs are stable.
 - **Cases added in v0.3.0** (`jasper.md`, `coconote.md`) — cite `v0.3.0`.
 - **Cases added in v1.0.0** (`bindwell.md`, `light-anchor.md`) — cite `v1.0.0`.
-- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.0.0`, the current default citation (`CITATION.cff` `preferred-citation`). Earlier tags do not carry the nine-case dataset or the full value-capture vocabulary.
+- **Cases added in v1.1.0** (twelve cases, including `unbabel.md`, `eidonai.md`, `fish-audio.md`, `copperlane.md`, `corgi.md`, `doola.md`, `june.md`, `arena.md`, `bizmark.md`, `chatbase.md`, `higgsfield.md`, `polsia.md`) — cite `v1.1.0`.
+- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.1.0`, the current default citation (`CITATION.cff` `preferred-citation`). Earlier tags do not carry the 21-case dataset.
 
 Each case's `pinned_url` in `DATASET.json` points to the tag in which it first appeared.
 
