@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v0.2.2 — entity-level classification fix.** Five researched cases, a controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v0.2.3 — consistency patch.** Five researched cases, a controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
@@ -85,7 +85,7 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 | [`CROSS_CASE_ANALYSIS.md`](CROSS_CASE_ANALYSIS.md) | Descriptive comparison of the current cases, with explicit limits on what the sample supports |
 | [`CASE_TEMPLATE.md`](CASE_TEMPLATE.md) | Standard case structure for new additions |
 | [`VERSIONING.md`](VERSIONING.md) | Immutable tag URLs and citation format for reproducible references |
-| [`scripts/validate_casebook.py`](scripts/validate_casebook.py) | Offline structural checks: JSON, taxonomy vocabulary, links, claim IDs, evidence/source mapping |
+| [`scripts/validate_casebook.py`](scripts/validate_casebook.py) | Offline structural checks: JSON, taxonomy vocabulary, six-dimension completeness, primary/secondary shape, entity classification consistency, links, claim IDs and evidence/source mapping |
 | [`.github/workflows/validate.yml`](.github/workflows/validate.yml) | Runs the validator on pushes to `main` and on pull requests |
 
 ## How to use this repository

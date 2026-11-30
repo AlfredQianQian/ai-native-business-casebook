@@ -6,6 +6,7 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v0.2.3 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.3 | Consistency patch — Enjamb current classification aligned with human-facing files, version-reference fields split, stricter validator |
 | v0.2.2 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.2 | Entity-level classification fix — flat current `classification` plus `classification_history` per company, with cross-field validation |
 | v0.2.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.1 | Traceability hotfix — time-stamped classifications, pinned citations, CI validation |
 | v0.2.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.0 | Infrastructure & Traceability Release — five cases, taxonomy, index, dataset, evidence registers |
@@ -13,7 +14,12 @@
 
 The tag points to a specific commit and does not move. `main` does.
 
-Case text has not changed since v0.2.0, so v0.2.0 remains the preferred immutable citation for an individual case. If you cite the **structured dataset or entity classification**, use v0.2.2 instead — earlier tags do not carry the flat entity-level fields.
+There are two citation targets, and they intentionally use different tags:
+
+- **Individual case text** — cite `v0.2.0`. The five case files have not changed since that release, and their Evidence Register IDs are stable.
+- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v0.2.3`. This is the current default citation (`CITATION.cff` `preferred-citation`), because earlier tags do not carry the flat entity-level fields or the v0.2.3 consistency fixes.
+
+`DATASET.json` records both targets separately: `dataset_release_url` / `dataset_pinned_url` for the dataset, and `case_content_pinned_base_url` plus each case's `pinned_url` for case text. Do not read the case-content tag as the dataset version.
 
 ## How to cite a case
 

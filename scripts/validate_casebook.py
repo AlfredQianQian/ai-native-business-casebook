@@ -3,14 +3,16 @@
 
 Checks:
   - DATASET.json parses and carries version/snapshot fields
-  - case files exist and pinned URLs use the immutable tag
+  - case files exist and case-content pinned URLs use the immutable tag
   - taxonomy vocabulary is valid at case, entity and history-record level
+  - flat classifications declare all six dimensions; primary is scalar, secondary is an array
   - every entity has a flat current classification and a classification_history
   - the last history record equals the flat current classification
   - the case-level classification is the union of its entity classifications
   - INDEX.md / README.md relative links resolve
   - each case has Quick Reference, Evidence Register and numbered Sources
   - Claim IDs are unique; register -> source and source -> claim mappings resolve
+  - DATASET.dataset_version matches CITATION.cff version
 
 No third-party dependencies. Run from anywhere: python scripts/validate_casebook.py
 """
@@ -21,6 +23,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 errors = []
+
+SOURCE_ID = r"S\d{2,}"          # S01, S10, S100 ...
+CLAIM_ID = r"[A-Z]{1,2}\d{3}"   # G001, B012, XB011 ...
 
 
 def err(message):
@@ -49,14 +54,34 @@ def parse_taxonomy():
     return vocab
 
 
-def check_values(values, where, vocab):
-    """Validate a scalar-or-array classification object against the vocabulary."""
+def check_dimensions(values, where, vocab):
+    """Require every taxonomy dimension to be present."""
+    if not isinstance(values, dict):
+        return
+    missing = sorted(set(vocab) - set(values))
+    if missing:
+        err(f"{where}: missing classification dimensions {missing}")
+
+
+def check_values(values, where, vocab, shape=None):
+    """Validate a classification object.
+
+    shape='primary'  -> every value must be a scalar string
+    shape='secondary' -> every value must be an array
+    shape=None        -> either form is accepted
+    """
     if not isinstance(values, dict):
         err(f"{where}: classification must be an object")
         return
     for dimension, raw in values.items():
         if dimension not in vocab:
             err(f"{where}: unknown dimension '{dimension}'")
+            continue
+        if shape == "primary" and not isinstance(raw, str):
+            err(f"{where}.{dimension}: primary must be a scalar string, got {type(raw).__name__}")
+            continue
+        if shape == "secondary" and not isinstance(raw, list):
+            err(f"{where}.{dimension}: secondary must be an array, got {type(raw).__name__}")
             continue
         seq = raw if isinstance(raw, list) else [raw]
         for value in seq:
@@ -65,11 +90,12 @@ def check_values(values, where, vocab):
 
 
 def flatten_object(values, where, vocab, require_arrays=False):
-    """Return dimension -> set of tags, validating vocabulary and shape."""
+    """Return dimension -> set of tags, validating vocabulary, shape and completeness."""
     result = {dim: set() for dim in vocab}
     if not isinstance(values, dict):
         err(f"{where}: classification must be an object")
         return result
+    check_dimensions(values, where, vocab)
     for dimension, raw in values.items():
         if dimension not in vocab:
             err(f"{where}: unknown dimension '{dimension}'")
@@ -88,8 +114,11 @@ def flatten_object(values, where, vocab, require_arrays=False):
 
 def record_to_flat(record, where, vocab):
     """Combine a history record's primary (scalar) and secondary (array) tags."""
-    check_values(record.get("primary", {}), f"{where}.primary", vocab)
-    check_values(record.get("secondary", {}), f"{where}.secondary", vocab)
+    primary = record.get("primary", {})
+    secondary = record.get("secondary", {})
+    check_dimensions(primary, f"{where}.primary", vocab)
+    check_values(primary, f"{where}.primary", vocab, shape="primary")
+    check_values(secondary, f"{where}.secondary", vocab, shape="secondary")
     result = {dim: set() for dim in vocab}
     for dim in vocab:
         for key in ("primary", "secondary"):
@@ -182,7 +211,8 @@ def check_case(path, vocab):
 
     claim_ids = []
     in_register = False
-    register_rows = []
+    register_rows = []   # (cells, source_column_index)
+    source_idx = None
     for line in text.splitlines():
         if line.startswith("### Evidence Register"):
             in_register = True
@@ -191,11 +221,19 @@ def check_case(path, vocab):
             in_register = False
         if in_register and line.startswith("| "):
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
-            if not cells or cells[0] in ("ID", "---"):
+            if not cells:
                 continue
-            if re.fullmatch(r"[A-Z]{1,2}\d{3}", cells[0]):
+            if cells[0] == "ID":
+                if "Source" in cells:
+                    source_idx = cells.index("Source")
+                else:
+                    err(f"{name}: Evidence Register has no Source column")
+                continue
+            if set("".join(cells)) <= set("-: "):
+                continue
+            if re.fullmatch(CLAIM_ID, cells[0]):
                 claim_ids.append(cells[0])
-                register_rows.append(line)
+                register_rows.append((cells, source_idx))
 
     if not claim_ids:
         err(f"{name}: Evidence Register has no claim IDs")
@@ -203,18 +241,21 @@ def check_case(path, vocab):
         duplicates = sorted({c for c in claim_ids if claim_ids.count(c) > 1})
         err(f"{name}: duplicate claim IDs {duplicates}")
 
-    source_defs = set(re.findall(r"^- \*\*(S0\d)\*\*", text, re.M))
+    source_defs = set(re.findall(r"^- \*\*(" + SOURCE_ID + r")\*\*", text, re.M))
     if len(source_defs) < 3:
         err(f"{name}: fewer than 3 numbered sources defined")
 
-    for line in register_rows:
-        for ref in set(re.findall(r"\bS0\d\b", line)):
+    # Only inspect the Source column: claim text may contain tokens such as
+    # "YC S26" that look like a source ID but are not.
+    for cells, idx in register_rows:
+        source_cell = cells[idx] if idx is not None and idx < len(cells) else ""
+        for ref in set(re.findall(r"\b" + SOURCE_ID + r"\b", source_cell)):
             if ref not in source_defs:
                 err(f"{name}: register references undefined source {ref}")
 
     id_set = set(claim_ids)
     for line in text.splitlines():
-        if not re.match(r"^- \*\*S0\d\*\*", line):
+        if not re.match(r"^- \*\*" + SOURCE_ID + r"\*\*", line):
             continue
         lower = line.lower()
         has_supports = "supports" in lower
@@ -222,7 +263,8 @@ def check_case(path, vocab):
             err(f"{name}: source line has no Supports and no context/provenance marker: {line[:60]}")
         if has_supports:
             tail = re.split(r"supports\s*", line, maxsplit=1, flags=re.I)[1]
-            for ref in re.findall(r"\b[A-Z]{1,2}\d{3}\b", tail):
+            claim_pattern = r"\b(?!" + SOURCE_ID + r"\b)" + CLAIM_ID + r"\b"
+            for ref in re.findall(claim_pattern, tail):
                 if ref not in id_set:
                     err(f"{name}: source references undefined claim {ref}")
 
@@ -247,14 +289,14 @@ def main():
     if len(cases) != 5:
         err(f"DATASET.json: expected 5 cases, found {len(cases)}")
 
-    pinned_base = data.get("pinned_base_url", "").rstrip("/") + "/"
+    case_base = data.get("case_content_pinned_base_url", "").rstrip("/") + "/"
     for case in cases:
         cid = case.get("id", "?")
         rel = case.get("file", "")
         if not (ROOT / rel).exists():
             err(f"{cid}: case file '{rel}' does not exist")
-        if not str(case.get("pinned_url", "")).startswith(pinned_base):
-            err(f"{cid}: pinned_url does not use pinned_base_url")
+        if not str(case.get("pinned_url", "")).startswith(case_base):
+            err(f"{cid}: pinned_url does not use case_content_pinned_base_url")
 
         case_flat = flatten_object(case.get("classification", {}),
                                    f"{cid}.classification", vocab, require_arrays=True)
@@ -283,6 +325,10 @@ def main():
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
     if "version:" not in cff or "preferred-citation:" not in cff:
         err("CITATION.cff: missing version or preferred-citation")
+    cff_version = re.search(r'^version:\s*"?([0-9.]+)"?', cff, re.M)
+    if cff_version and cff_version.group(1) != data.get("dataset_version"):
+        err(f"CITATION.cff version {cff_version.group(1)} does not match "
+            f"DATASET.dataset_version {data.get('dataset_version')}")
 
     finish()
 

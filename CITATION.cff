@@ -7,17 +7,17 @@ message: >-
 authors:
   - given-names: Alfred
     family-names: QIAN QIAN
-version: 0.2.2
+version: 0.2.3
 date-released: 2026-11-30
 preferred-citation:
   type: generic
-  title: AI-Native Business Casebook (v0.2.0)
+  title: AI-Native Business Casebook (v0.2.3)
   authors:
     - given-names: Alfred
       family-names: QIAN QIAN
   year: 2026
-  version: 0.2.0
-  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.0
+  version: 0.2.3
+  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v0.2.3
 license: CC-BY-NC-4.0
 repository-code: https://github.com/AlfredQianQian/ai-native-business-casebook
 url: https://github.com/AlfredQianQian/ai-native-business-casebook

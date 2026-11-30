@@ -97,9 +97,10 @@ The case-level `classification` is a convenience union of all entities in that c
 
 1. Assign tags from **public evidence at `sources_last_checked`**, not from the company's self-description alone.
 2. A positioning change creates a second tag row with a date, as with Billow and Enjamb — it does not erase the earlier row.
-3. For paired cases, classify each entity separately; see Explorium and Base44 above.
-4. Do not aggregate tags into rankings. Cross-case patterns belong in `CROSS_CASE_ANALYSIS.md` and must stay descriptive until the sample supports more.
-5. When adding a tag that is not in this vocabulary, add it to this file first with a definition and the date introduced.
+3. **A tag retained in history is not automatically a current tag.** If a value describes only the earlier positioning (for example Enjamb's `connection-layer`, `enterprise` and `completed-work`), keep it in the `launch` record and remove it from the entity's current `classification` and from the current record's `secondary`. Only carry a secondary tag forward when the case evidence supports it as currently valid — as with Billow's `front-office` and `smb`, or Base44's `usage-based` and `individual`.
+4. For paired cases, classify each entity separately; see Explorium and Base44 above.
+5. Do not aggregate tags into rankings. Cross-case patterns belong in `CROSS_CASE_ANALYSIS.md` and must stay descriptive until the sample supports more.
+6. When adding a tag that is not in this vocabulary, add it to this file first with a definition and the date introduced.
 
 ---
 

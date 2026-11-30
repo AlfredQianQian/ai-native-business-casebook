@@ -1,19 +1,21 @@
 {
-  "dataset_version": "0.2.2",
-  "schema_version": "0.2.2",
+  "dataset_version": "0.2.3",
+  "schema_version": "0.2.3",
   "snapshot_date": "2026-11-30",
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
   "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
-  "pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
-  "pinned_release": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v0.2.0",
+  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v0.2.3",
+  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.3/DATASET.json",
+  "case_content_pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
   "license": "CC-BY-NC-4.0",
   "author": "Alfred QIAN QIAN",
   "taxonomy": "TAXONOMY.md",
   "classification_semantics": {
     "case_classification": "Convenience summary of the current state. Do not use for historical comparison.",
-    "entity_classification": "Authoritative flat current state as of the entity's classification_as_of. Each dimension is an array combining primary and secondary tags.",
-    "entity_classification_history": "Authoritative time-stamped records. Use period and as_of when comparing across time; the last record is the current state and equals entity_classification."
+    "entity_classification": "Authoritative flat current state as of the entity's classification_as_of. Each dimension is an array combining primary and secondary tags. A tag kept only in an earlier period must not appear here.",
+    "entity_classification_history": "Authoritative time-stamped records. Use period and as_of when comparing across time; the last record is the current state and equals entity_classification.",
+    "citation_targets": "dataset_release_url / dataset_pinned_url identify this structured dataset; case_content_pinned_base_url and each case's pinned_url identify the unchanged case text at v0.2.0. They are deliberately different tags."
   },
   "evidence_standard": [
     "Verified facts",
@@ -174,12 +176,12 @@
       "evidence_level": "Mixed",
       "keywords": ["pharma", "Benchling", "Veeva", "Medidata", "SAS", "Earned Intelligence", "RL environments", "custom models", "13 labs"],
       "classification": {
-        "ai_position": ["data-infrastructure", "connection-layer"],
+        "ai_position": ["data-infrastructure"],
         "business_model": ["ai-tooling"],
         "human_relationship": ["human-supervised"],
         "pricing": ["not-disclosed"],
-        "customer_type": ["research-lab", "enterprise"],
-        "deliverable": ["data", "completed-work"]
+        "customer_type": ["research-lab"],
+        "deliverable": ["data"]
       },
       "entities": [
         {
@@ -188,12 +190,12 @@
           "role": "subject",
           "classification_as_of": "2026-11-30",
           "classification": {
-            "ai_position": ["data-infrastructure", "connection-layer"],
+            "ai_position": ["data-infrastructure"],
             "business_model": ["ai-tooling"],
             "human_relationship": ["human-supervised"],
             "pricing": ["not-disclosed"],
-            "customer_type": ["research-lab", "enterprise"],
-            "deliverable": ["data", "completed-work"]
+            "customer_type": ["research-lab"],
+            "deliverable": ["data"]
           },
           "classification_history": [
             {
@@ -220,11 +222,7 @@
                 "customer_type": "research-lab",
                 "deliverable": "data"
               },
-              "secondary": {
-                "ai_position": ["connection-layer"],
-                "customer_type": ["enterprise"],
-                "deliverable": ["completed-work"]
-              }
+              "secondary": {}
             }
           ]
         }
