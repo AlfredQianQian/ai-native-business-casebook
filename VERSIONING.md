@@ -79,7 +79,8 @@ A new release creates a new immutable tag. Older tags are not rewritten. If an e
 
 ## Zenodo archive
 
-- Version DOI (v1.2.2): https://doi.org/10.5281/zenodo.24703957
+- Version DOI (v1.3.0): https://doi.org/10.5281/zenodo.24713305
+- Previous version DOI (v1.2.2): https://doi.org/10.5281/zenodo.24703957
 - Concept DOI: https://doi.org/10.5281/zenodo.24703956
 
 Both were minted on 2026-12-01 by the Zenodo–GitHub integration. The archive contains the public Casebook only; no unpublished theoretical manuscript is deposited there.
