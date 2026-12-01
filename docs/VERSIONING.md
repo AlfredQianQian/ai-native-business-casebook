@@ -85,7 +85,8 @@ A new release creates a new immutable tag. Older tags are not rewritten. If an e
 
 ## Zenodo archive
 
-- Version DOI (v1.3.0): https://doi.org/10.5281/zenodo.24713305
+- Version DOI (v1.3.1): https://doi.org/10.5281/zenodo.24715070
+- Previous version DOI (v1.3.0): https://doi.org/10.5281/zenodo.24713305
 - Previous version DOI (v1.2.2): https://doi.org/10.5281/zenodo.24703957
 - Concept DOI: https://doi.org/10.5281/zenodo.24703956
 
