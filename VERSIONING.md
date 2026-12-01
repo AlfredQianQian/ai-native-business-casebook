@@ -6,6 +6,7 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v1.3.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.1 | Verification pass on the two hardware cases; research scope widened to cover product lines and partner arrangements; cross-case case count corrected |
 | v1.3.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.0 | Two hardware cases added — Mobvoi and EssilorLuxottica × Meta; 26 cases total |
 | v1.2.2 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.2.2 | Zenodo archival release — research boundary clarified and author name standardised; DOI 10.5281/zenodo.24703957 |
 | v1.2.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.2.1 | Consistency patch — Naive source-check date unified across four files; validator checks Quick Reference and INDEX |
@@ -27,7 +28,7 @@ There are two citation targets, and they intentionally use different tags:
 - **Cases added in v0.3.0** (`jasper.md`, `coconote.md`) — cite `v0.3.0`.
 - **Cases added in v1.0.0** (`bindwell.md`, `light-anchor.md`) — cite `v1.0.0`.
 - **Cases added in v1.1.0** (twelve cases, including `unbabel.md`, `eidonai.md`, `fish-audio.md`, `copperlane.md`, `corgi.md`, `doola.md`, `june.md`, `arena.md`, `bizmark.md`, `chatbase.md`, `higgsfield.md`, `polsia.md`) — cite `v1.1.0`.
-- **Cases added in v1.3.0** (`mobvoi.md`, `essilorluxottica-meta.md`) — cite `v1.3.0`.
+- **Cases added in v1.3.0** (`mobvoi.md`, `essilorluxottica-meta.md`) — first published in `v1.3.0`; the current corrected text is in `v1.3.1` and later.
 - **Cases added in v1.2.0** (`mianbi-pineapi.md`, `fathom-ai.md`, `naive.md`) — cite `v1.2.0`.
 - **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.3.0`, the current default citation (`CITATION.cff` `preferred-citation`). Earlier tags do not carry the clarified research-boundary statement or the Zenodo DOI.
 
