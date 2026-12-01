@@ -6,19 +6,20 @@ message: >-
   the metadata below and include the specific case file, its sources_last_checked
   date, and the relevant Evidence Register ID where applicable.
 authors:
-  - given-names: Alfred
-    family-names: QIAN QIAN
-version: "1.2.1"
+  - family-names: QIAN
+    given-names: QIAN
+version: "1.2.2"
+doi: 10.5281/zenodo.24703957
 date-released: "2026-11-30"
 preferred-citation:
   type: data
-  title: AI-Native Business Casebook (v1.2.1)
+  title: AI-Native Business Casebook (v1.2.2)
   authors:
-    - given-names: Alfred
-      family-names: QIAN QIAN
+    - family-names: QIAN
+      given-names: QIAN
   year: 2026
-  version: "1.2.1"
-  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.2.1
+  version: "1.2.2"
+  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.2.2
 license: CC-BY-NC-4.0
 repository-code: https://github.com/AlfredQianQian/ai-native-business-casebook
 url: https://github.com/AlfredQianQian/ai-native-business-casebook

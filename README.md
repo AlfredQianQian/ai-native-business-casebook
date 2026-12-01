@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v1.2.1 — consistency patch.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v1.2.2 — Zenodo archival release.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Relationship to separate theoretical research
 
@@ -11,6 +11,8 @@ Those manuscripts share a research interest with the Casebook, but they have dif
 Cite the specific case, the repository version, and its `sources_last_checked` date. Attribution to QIAN QIAN is required; commercial reuse is not permitted under [CC BY-NC 4.0](LICENSE).
 
 Each release tag and GitHub Release carries a public timestamp, so the availability date of a version can be checked independently of any later paper.
+
+The archived v1.2.2 release has a Zenodo DOI: [10.5281/zenodo.24703957](https://doi.org/10.5281/zenodo.24703957). The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956). Cite the version DOI when reproducibility matters; use the concept DOI when referring to the project as a whole.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
