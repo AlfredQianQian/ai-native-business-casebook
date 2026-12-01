@@ -47,9 +47,9 @@ Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.
 
 The most useful question emerging from these cases is:
 
-> **Where does economic value accumulate in an AI-native business?**
+> **How do AI products and businesses position AI within value chains, organise human–AI work, and seek to capture economic value?**
 
-The `economic_value_capture_mechanism` dimension in `TAXONOMY.md` records the candidate answers as a working vocabulary. A narrower version of the question asks what work AI performs: replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome.
+The `economic_value_capture_mechanism` dimension in `TAXONOMY.md` records candidate value-capture logics as a working vocabulary; the ten values are candidates under examination, not validated types. A narrower version of the question asks what work AI performs: replacing labour, augmenting a professional, connecting systems, supplying an input, or delivering the final outcome.
 
 The current cases illustrate all ten mechanisms in the taxonomy without proving that any one is superior:
 

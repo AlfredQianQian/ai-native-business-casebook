@@ -80,9 +80,15 @@ Unreported pricing is **not** a value of this dimension. When no reliable public
 | `data` | Records, environments, or evaluations |
 | `physical-device` | A physical product that carries the model capability; priced as a one-time purchase |
 
-## 7. Economic Value Capture Mechanism (`economic_value_capture_mechanism`)
+## 7. Candidate Economic Value-Capture Logics (`economic_value_capture_mechanism`)
 
-Added in v0.3.0. This dimension asks **where the money is actually made**, not what the product does. It is deliberately descriptive and is not a quality ranking.
+Added in v0.3.0. This dimension asks **where the money is actually made**, not what the product does. Its ten values are **candidate logics under examination**, not a validated taxonomy of mechanisms and not a quality ranking.
+
+Three boundaries apply when using these values:
+
+1. Ten candidate logics are not ten verified stable types. Four are each observed in a single entity and must be described as candidates only.
+2. A single case matching a logic does not establish that logic's prevalence or generality.
+3. The value `application-delivery` is currently identical to a value in `ai_position` for six entities. Until that construct overlap is resolved, its frequency must not be interpreted as an established cross-case finding. See `CONSTRUCT_AUDIT.md` (kept alongside the casebook, not in this repository).
 
 | Value | Meaning |
 |---|---|
@@ -146,6 +152,26 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 4. For paired cases, classify each entity separately; see Explorium and Base44 above.
 5. Do not aggregate tags into rankings. Cross-case patterns belong in `CROSS_CASE_ANALYSIS.md` and must stay descriptive until the sample supports more.
 6. When adding a tag that is not in this vocabulary, add it to this file first with a definition and the date introduced.
+
+## Legacy Schema Mapping (Stage 1 construct audit)
+
+This section records proposed conceptual names alongside the JSON keys that remain in use. **Renaming here is documentation-only; no data has been migrated and no key has changed.** The keys are preserved for backward compatibility with v1.x and v2.0.0 citations.
+
+| JSON key (unchanged) | Proposed construct name | Migration status |
+|---|---|---|
+| `business_model` | Operating / Delivery Model | **Proposed only.** The field still contains charging labels (`subscription`, `usage-based-platform`, `outcome-based-service` — 16 labels across the dataset). It is not yet a clean operating/delivery dimension. |
+| `human_relationship` | Human Oversight & Accountability Configuration | Proposed only. `graded-autonomy` is a trajectory value mixed with state values; separation deferred to Stage 3. |
+| `pricing` | Monetization / Charging Mechanism | Proposed only. Structurally sound; rename is terminological. |
+| `deliverable` | Customer-Facing Deliverable | Proposed only. Needs an explicit coding rule; no schema change. |
+
+**AI nativeness / positioning.** `ai-native-service` and `ai-enabled-service` are conceptually a separate positioning variable answering: *is AI the core production logic of the focal business, or does it enhance an existing business model?* They are **not** part of Operating / Delivery Model. In the current data they remain stored inside `business_model`. Rules in force:
+
+- conceptually distinct from delivery form and from charging mechanism;
+- currently stored under `business_model` — no independent JSON key exists;
+- must not be double-counted as both an operating/delivery mode and an AI-nativeness value during analysis;
+- an independent key is a Stage 3 decision, contingent on the re-coding test.
+
+**Compatibility.** Existing citations to v1.x and v2.0.0 point to these keys. Any future schema change will be published under a new version tag; old tags are immutable. See `VERSIONING.md`.
 
 ---
 
