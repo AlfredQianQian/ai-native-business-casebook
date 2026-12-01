@@ -7,6 +7,8 @@ description: "Descriptive cross-case comparison. Not a theory and not a ranking.
 
 This file compares the **current twenty-four cases**. It is deliberately descriptive: with 24 cases (25 company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
 
+No theoretical framework, proposition, or model from separately prepared academic manuscripts is reproduced here. Additions to this file should stay within what the cases show; theoretical development belongs in those manuscripts.
+
 Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.json`](DATASET.json).
 
 ## 1. Comparison table

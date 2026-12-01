@@ -7,13 +7,15 @@ description: "Project positioning, evidence standard, case list, and how this pr
 
 > **Status: v1.2.1 — consistency patch.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
-### What this repository is, and what is still in progress
+### Relationship to separate theoretical research
 
-This repository publishes **research material**: case narratives, source registers, classification histories, and metadata. The analysis here is descriptive. It does not yet set out a theory of AI-native business, and no cross-case finding in this collection should be represented as a general result.
+This repository documents AI-native ventures, their business models, and the ways they capture economic value. It is an empirical collection: case records, source registers, classification histories, and descriptive comparison. It does not publish the framework, propositions, or arguments developed in the author's separate academic manuscripts, and it makes no claim to establish them.
 
-The theoretical work built on these cases is under review and unpublished. Until that paper appears, this repository is the citable record of the underlying evidence, not of the argument drawn from it. If you use the cases, cite the specific case file, its version tag, and its `sources_last_checked` date. Attribution to QIAN QIAN is required; commercial reuse is not permitted under [CC BY-NC 4.0](LICENSE).
+Those manuscripts share a research interest with the Casebook, but they have different questions and different contributions. Readers should not treat the public release of this collection as prior publication of any theoretical work conducted separately.
 
-Release tags and GitHub Releases carry public timestamps. They establish when each version of this material was available, independently of any later publication.
+Cite the specific case, the repository version, and its `sources_last_checked` date. Attribution to QIAN QIAN is required; commercial reuse is not permitted under [CC BY-NC 4.0](LICENSE).
+
+Each release tag and GitHub Release carries a public timestamp, so the availability date of a version can be checked independently of any later paper.
 
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
