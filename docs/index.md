@@ -5,7 +5,7 @@ description: "Evidence-led research on AI-native startups, one-person companies,
 
 # AI-Native Business Casebook
 
-> **Status: v1.2.2.** Twenty-four researched cases, twenty-five company entities, a seven-dimension controlled taxonomy, claim-level evidence registers, and automated structural validation.
+> **Status: v1.3.0.** Twenty-six researched cases, twenty-seven company entities, a seven-dimension controlled taxonomy, claim-level evidence registers, and automated structural validation.
 
 An evidence-led research collection on emerging AI-native ventures, one-person companies (OPCs), and small-team business models, from concept validation and early commercialisation through scaling, repositioning, acquisition, and failure.
 
@@ -46,6 +46,8 @@ Cases are grouped by the business pattern they illustrate. Each link opens a ful
 - [Arena](cases/arena.md) — A public model leaderboard converted into a paid evaluation input.
 - [doola](cases/doola.md) — Company formation and compliance as a subscription workflow.
 - [Polsia](cases/polsia.md) — Cross-border legal work as a repeatable subscription.
+- [Mobvoi](cases/mobvoi.md) — An AI hardware pivot priced against the white-label floor.
+- [EssilorLuxottica × Meta](cases/essilorluxottica-meta.md) — AI glasses at ten million units, and the share numbers that disagree.
 
 ### Consumer and creator businesses
 
@@ -72,7 +74,7 @@ The three statement classes and the separate evidence-gap register are defined c
 
 ## Citation
 
-Cite the casebook as a whole at v1.2.2. Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
+Cite the casebook as a whole at v1.3.0. Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
 
 ---
 

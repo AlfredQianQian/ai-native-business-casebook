@@ -43,6 +43,8 @@ Tags follow [`TAXONOMY.md`](TAXONOMY.md). Entity-level metadata is in [`DATASET.
 | 面壁 Pinea Pi | `application-delivery` | `human-led` | Hardware margin and channel | A model company delivers inference as a device |
 | Fathom AI | `workflow` | `human-supervised` | Attribution and name collision | Agents encode a sales veteran's territory judgement |
 | Naive | `connection-layer` | `human-supervised` | Agent-platform dependence | Sells the control layer between agents and business systems |
+| Mobvoi | `application-delivery` | `human-led` | White-label price floor | A model company ships a device and charges for the device and the software separately |
+| EssilorLuxottica × Meta | `application-delivery` | `human-led` | Who bills for the two halves | Two partners sell the device and the assistant, and neither discloses the split |
 
 ## 2. Where AI captures economic value — a working question
 
@@ -72,10 +74,12 @@ These are **descriptions of mechanisms**, not a ranking. The sample contains too
 ## 3. Observations bounded by this sample
 
 - **Human responsibility does not disappear when AI enters the workflow.** It moves. Gradient keeps it in front, Billow retains CPA oversight, Enjamb keeps specialist approval, and Evos makes it a gate that governs autonomy. Only Base44 places the artefact directly with the user, and its invoice cost still appears in gross margin.
-- **Pricing follows what is delivered.** Fixed monthly fees appear where the deliverable is professional work; usage credits where the deliverable is a tool; task / role tiers where the deliverable is an operation. This is an observed alignment in five cases, not a general rule.
+- **Pricing follows what is delivered.** Fixed monthly fees appear where the deliverable is professional work; usage credits where the deliverable is a tool; task / role tiers where the deliverable is an operation. A one-time purchase appears where the deliverable is a physical device. This is an observed alignment in a limited set of cases, not a general rule.
 - **Positioning is not a stable classification input.** Billow and Enjamb both changed their public story within months. Any taxonomy row therefore carries a date, and a change creates a second row rather than overwriting the first.
 - **A negative case prevents a success-only narrative.** Explorium's closure and Base44's growth under Wix are kept together precisely so that outcome cannot be reduced to one founder trait. The public evidence supports structural differences, not a causal proof. Jasper adds a second negative case with a different mechanism: not closure, but a valuation reset forced by the supplier entering the market.
 - **Rejected and conflicting claims are part of the record, not noise.** The Jasper case rejects the widely circulated "$120m → $55m ARR" figure for lack of audit support; the Coconote case retains both the founder-reported $6.7m ARR and a competitor's $200k MRR without averaging them. A case library that silently drops inconvenient numbers is not a research source.
+- **Hardware cases now form a paired sample rather than a single data point.** Three cases in this collection involve a model or platform company selling its own device: 面壁 Pinea Pi, Mobvoi and EssilorLuxottica × Meta. They differ in what is disclosed. Pinea Pi publishes price and configuration but no unit economics; Mobvoi publishes segment gross margin but no unit sales and no split between clearance stock and the current line; EssilorLuxottica publishes wearables revenue but no units and no partner economics. No two of them publish the same financial line, so a comparison of hardware margin across the three is not yet available. What the three share is a structural condition worth recording: in each, the device is priced against a substitute the buyer can obtain without the model. The white-label floor is explicit in the Mobvoi sources, the category scale ceiling in the same case, and the segment mix in the EssilorLuxottica case.
+- **A reported gross margin may describe an accounting moment rather than a product.** The Mobvoi hardware segment reported a 1.3% gross margin in the period, which the issuer attributes to discontinued inventory sold below intended prices. The published segment note does not separate that clearance from the current product line, so the figure cannot be read as the economics of the device now being sold. Any cross-case margin comparison has to establish which period and which product each figure covers.
 - **The most transferable single observation comes from Evos:** autonomy is earned and revocable, not switched on at deployment. This is a design principle visible in one case, not an industry finding.
 
 ## 4. What this sample does NOT support
@@ -85,6 +89,8 @@ These are **descriptions of mechanisms**, not a ranking. The sample contains too
 - Whether AI position correlates with valuation or growth.
 - Whether the companies described will sustain their current economics.
 - Any causal claim about why Explorium shut down or why Base44 grew.
+- Which hardware strategy earns a durable margin. The three device cases do not publish comparable figures.
+- Who captures the value when a device and its assistant are sold by different parties. EssilorLuxottica and Meta do not disclose the split.
 
 Each of these needs more cases, comparable definitions, and audited financial evidence.
 

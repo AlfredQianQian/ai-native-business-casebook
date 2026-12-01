@@ -125,6 +125,8 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 | Chatbase | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb` | `software` | `application-delivery` |
 | Higgsfield | `application-delivery` | `subscription`, `usage-based-platform` | `human-led` | `subscription`, `usage-based` | `individual`, `enterprise` | `software` | `application-delivery` |
 | Polsia | `end-to-end` | `subscription` | `human-supervised` | `subscription` | `individual`, `smb` | `completed-work` | `workflow-completion` |
+| Mobvoi | `application-delivery` | `ai-enabled-service` | `human-led` | `transaction-based` | `individual`, `enterprise` | `physical-device` | `application-delivery` |
+| EssilorLuxottica × Meta | `application-delivery` | `ai-enabled-service` | `human-led` | `transaction-based`, `subscription` | `individual` | `physical-device` | `application-delivery` |
 | 面壁 Pinea Pi | `application-delivery` | `ai-tooling` | `human-led` | `transaction-based` | `individual`, `professional-firm` | `physical-device` | `application-delivery` |
 | Fathom AI | `workflow` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `completed-work` | `workflow-completion` |
 | Naive | `connection-layer` | `usage-based-platform` | `human-supervised` | `usage-based` | `individual`, `smb` | `software` | `application-delivery` |

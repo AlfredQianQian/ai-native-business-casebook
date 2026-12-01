@@ -211,6 +211,38 @@ This case contains **two separate company entities** with different outcomes. In
 - Keywords: AI agent, control layer, API, YC, usage pricing
 - Case: [`cases/naive.md`](cases/naive.md)
 
+### Mobvoi
+
+- Sector: AI recording hardware and enterprise AI software
+- Entity: Mobvoi (Active; listed HKEX 02438)
+- Business Model: `ai-enabled-service` — consumer AI devices plus enterprise AI software, recorded separately
+- AI Position: `application-delivery` — the customer buys the device, its transcript, or the workspace where agents execute
+- Value Capture: `application-delivery` — money comes from shipping a device and running the software attached to it
+- Human Role: `human-led`
+- Pricing: `transaction-based`
+- Deliverable: `physical-device`
+- Core Question: What happens to a model company hardware business when the device margin collapses to clear old stock?
+- Evidence Level: Mixed — HKEX interim results are primary; peer figures are company-reported and unaudited; no TicNote unit sales or subscription line disclosed
+- Sources Last Checked: 2026-12-01
+- Keywords: AI hardware, recording device, HKEX listed, margin, white-label floor
+- Case: [`cases/mobvoi.md`](cases/mobvoi.md)
+
+### EssilorLuxottica × Meta
+
+- Sector: AI smart glasses; optical and eyewear retail
+- Entity: EssilorLuxottica SA and Meta Platforms, Inc. — two entities, cite separately
+- Business Model: `ai-enabled-service` — one-time hardware purchase with the assistant monetised through subscription on Meta's side
+- AI Position: `application-delivery` — the model capability arrives as a wearable the buyer owns
+- Value Capture: `application-delivery` — the assistant runs on hardware the customer already bought; who bills for the two halves is undisclosed
+- Human Role: `human-led`
+- Pricing: `transaction-based`, `subscription`
+- Deliverable: `physical-device`
+- Core Question: When the device sells at scale, who captures the value, and what do the competing share figures actually measure?
+- Evidence Level: Mixed — wearables revenue and Reality Labs figures are primary; unit volumes and market share are third-party estimates on differing denominators
+- Sources Last Checked: 2026-12-01
+- Keywords: AI glasses, wearable, share data, Ray-Ban Meta, hardware economics
+- Case: [`cases/essilorluxottica-meta.md`](cases/essilorluxottica-meta.md)
+
 ## Physical Industries
 
 ### Evos

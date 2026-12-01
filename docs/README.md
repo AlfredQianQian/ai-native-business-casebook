@@ -5,7 +5,7 @@ description: "Project positioning, evidence standard, case list, and how this pr
 
 # AI-Native Business Casebook
 
-> **Status: v1.2.2 — Zenodo archival release.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v1.3.0 — hardware cases added.** Twenty-six researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
 ### Relationship to separate theoretical research
 
@@ -109,6 +109,8 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Chatbase](cases/chatbase.md) | Customer service AI | What is sold when a bot is trained on a company website? | Active | Needs Re-verification |2026-11-30 |
 | [Higgsfield](cases/higgsfield.md) | AI video generation | If the models are rented, what is the durable asset? | Active | Needs Re-verification | 2026-11-30 |
 | [Polsia](cases/polsia.md) | Cross-border legal AI | How does cross-border legal work become a repeatable subscription? | Active | Needs Re-verification | 2026-11-30 |
+| [Mobvoi](cases/mobvoi.md) | AI recording hardware | What happens when the device margin collapses to clear old stock? | Active | Current | 2026-12-01 |
+| [EssilorLuxottica × Meta](cases/essilorluxottica-meta.md) | AI smart glasses | When the device sells at scale, who captures the value, and what do the share figures measure? | Active | Current | 2026-12-01 |
 | [面壁 Pinea Pi](cases/mianbi-pineapi.md) | AI hardware / edge models | What happens when a model company builds the hardware itself? | Active | Needs Re-verification | 2026-11-30 |
 | [Fathom AI](cases/fathom-ai.md) | Sales workflow agents | How do agents take over prospecting, and which Fathom is which? | Active | Needs Re-verification | 2026-11-30 |
 | [Naive](cases/naive.md) | AI agent control layer | What does it mean to sell the layer between coding agents and business systems? | Active | Needs Re-verification | 2026-08-06 |
