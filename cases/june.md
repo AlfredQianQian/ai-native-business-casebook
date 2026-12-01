@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (acquisition, shutdown and funding verified; financial and usage figures founder-reported and unaudited) |
 | Research Question | How did a small, B2B-SaaS-only product analytics tool turn "no SQL required" into an asset a Nasdaq-listed incumbent chose to acquire rather than out-compete? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-11-30). Non-public notes are labelled below. |
 
 ## Quick Reference

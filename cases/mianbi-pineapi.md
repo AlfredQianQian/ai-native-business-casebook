@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (no final crowdfunding figure or unit-sales count located in the supplied sources) |
 | Research Question | Why does a small-model company with an upstream licensing business build and sell its own desktop AI box? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-10-26 and 2026-10-27). Non-public notes are labelled below. |
 
 ## Quick Reference

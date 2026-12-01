@@ -70,11 +70,11 @@ Cases are grouped by the business pattern they illustrate. Each link opens a ful
 
 ## Evidence standard
 
-The three statement classes and the separate evidence-gap register are defined canonically in [Business & Investment Intelligence's Evidence Standard](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/evidence-standard.md). Both projects link to that definition; neither extends it independently.
+Every claim carries one of six controlled evidence types (Verified, Company claim, Verified as reported, Third-party estimate, Unconfirmed claim, Hypothesis) plus a status; the full definition is in the repository README and enforced by CI.
 
 ## Citation
 
-Cite the casebook as a whole at v1.3.1. Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
+Cite the casebook as a whole at v2.0.0, Zenodo DOI [10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128). Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
 
 ---
 

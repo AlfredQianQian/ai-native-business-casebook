@@ -17,7 +17,7 @@ description: "How does a commodity service become a recurring workflow business?
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (pricing and funding verified; customer counts, integrations and unit-economics statements company-reported and unaudited) |
 | Research Question | Why does embedding company formation inside AI assistants create more value than building a better formation dashboard? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-10-09), including a correction log and a pre-publication review. Non-public notes are labelled below. |
 
 ## Quick Reference

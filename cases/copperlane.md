@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (funding and batch verified; efficiency and customer-scale figures company-reported and unaudited) |
 | Research Question | How did a two-person team take the most labour-intensive step out of mortgage origination, and why is the first company ever born from an in-batch YC merger relevant to the thesis? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-10-15). Non-public notes are labelled below. |
 
 ## Quick Reference

@@ -17,7 +17,7 @@ description: "Why did a robotics-data vendor close while the robot labs kept rai
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (shutdown, seed round and product figures corroborated; cost stack and buyer-count estimate are founder-reported) |
 | Research Question | Why did a company selling into a genuine robotics data bottleneck fail within a year of its seed round? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes, v1.1 (2026-10-26). Non-public notes are labelled below. |
 
 ## Quick Reference

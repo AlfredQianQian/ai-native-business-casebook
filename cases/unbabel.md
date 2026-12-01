@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (court dates and acquisition corroborated across press; all financial figures are media transcriptions of court files or aggregator estimates) |
 | Research Question | Why did a company whose product sat inside the AI-to-human quality gap collapse when that gap closed? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes: a cloud draft (2026-10-16) and a local final draft v2.1 (2026-10-18). Non-public notes are labelled below. |
 
 ## Quick Reference

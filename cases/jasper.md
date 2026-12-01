@@ -11,7 +11,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (funding and pivot verified; 2026 product line from a single company post) |
 | Research Question | What happens to a company whose value capture depends on a capability owned by its supplier? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes, v2.3 (2026-10-29), after source re-check. Non-public notes are labelled below. |
 
 ## Quick Reference

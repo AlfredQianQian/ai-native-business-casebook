@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (revenue figures founder-reported or taken from an expired Stripe read-only snapshot; caliber conflicts retained) |
 | Research Question | How did a founder with 16 Twitter followers build a customer-service AI company to a claimed $10M ARR without outside capital or a sales team? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-09-30). Non-public notes are labelled below. |
 
 ## Quick Reference

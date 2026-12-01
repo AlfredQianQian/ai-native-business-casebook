@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (ARR, valuation, retention and efficiency figures are founder-reported or media-cited and unaudited; no external outlets are individually named in the retained notes) |
 | Research Question | Why does a generative-video company with no foundation model of its own report faster revenue growth than the model owners it depends on? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-10-06), held in two near-identical copies. Non-public notes are labelled below and are not treated as independent corroboration. |
 
 ## Quick Reference

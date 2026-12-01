@@ -16,7 +16,7 @@ description: "How does an AI system earn operating autonomy from an experienced 
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-25 |
 | Research Question | How does an AI system earn operating autonomy from an experienced human, and what does it actually charge for? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's original Chinese research notes and cross-check report; non-public notes are labelled below. |
 
 ## Quick Reference

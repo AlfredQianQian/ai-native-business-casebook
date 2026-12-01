@@ -17,7 +17,7 @@ description: "How does a public leaderboard become an input that labs pay for?"
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (financing announced and reported; revenue, platform totals and research results company-reported) |
 | Research Question | How did a free public leaderboard become a paid evaluation business, and what does selling "neutrality" to the vendors being rated do to that model? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-11-30). Non-public notes are labelled below. |
 
 ## Quick Reference

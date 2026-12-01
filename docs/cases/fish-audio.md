@@ -17,7 +17,7 @@ description: "How does an open-source community become a paid API business?"
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (seed round corroborated by primary blog and press; pricing, API billing and licence terms checked on official pages 2026-10-21) |
 | Research Question | How did a bedroom open-source project become a $21m-ARR API business in one year, and what does the licence tiering actually protect? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes, v1.1 (2026-10-21), with a first-party source re-check dated 2026-11-30. Non-public notes are labelled below. |
 
 ## Quick Reference

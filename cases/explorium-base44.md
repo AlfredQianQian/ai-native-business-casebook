@@ -11,7 +11,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-24 |
 | Research Question | What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's original Chinese research notes and a cross-check built on SEC filings, company pages and original interviews; non-public notes are labelled below. |
 
 ## Quick Reference

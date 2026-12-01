@@ -9,7 +9,7 @@ authors:
   - family-names: QIAN
     given-names: QIAN
 version: "2.0.0"
-doi: 10.5281/zenodo.24715070
+doi: 10.5281/zenodo.24716128
 date-released: "2026-12-01"
 preferred-citation:
   type: data
@@ -31,10 +31,7 @@ abstract: >-
   form and AI-native/AI-enabled status are coded as variables. The collection
   was built iteratively and its scope was widened in v1.3.1 after boundary-
   spanning cases were added. Each case uses six controlled evidence types,
-  includes a falsifiability check, and is traceable to numbered sources. It is
-  complementary to Business & Investment Intelligence, which analyses listed
-  and established companies as a whole; the two share an evidence-first
-  discipline but differ in unit of analysis and analytical question.
+  includes a falsifiability check, and is traceable to numbered sources.
 keywords:
   - AI product
   - AI-native business

@@ -22,7 +22,7 @@ Copy this file to `cases/<company-slug>.md` and replace every bracketed placehol
 | Case Updated | [YYYY-MM-DD — last substantive revision to this file] |
 | Sources Last Checked | [YYYY-MM-DD — last date cited sources were actually re-checked] |
 | Research Question | [the single question this case is designed to answer, not a company overview] |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see `README.md`, "Evidence standard"). |
 | Provenance | [Original research / Reconstructed from dated work records / Converted from original Chinese research] |
 
 Dates describe different things: a rewrite is not a fact check. If only part of the source set was re-checked, say which part in `Post-Launch Developments`.

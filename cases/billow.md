@@ -11,7 +11,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 — current public positioning only; August 2026 performance material not re-tested |
 | Research Question | Can automation replace the accounting work without replacing the professional who signs it — and how has the go-to-market answer changed? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Reconstructed from the author's internal research notes and published note, not from a standalone final draft. Non-public material is labelled below. |
 
 ## Quick Reference

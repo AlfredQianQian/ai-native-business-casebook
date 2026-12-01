@@ -12,7 +12,7 @@
 | Case Updated | 2026-12-01 |
 | Sources Last Checked | 2026-12-01 (EssilorLuxottica's 9M 2026 release and Meta's Q3 2026 results read directly; all shipment, share and unit figures are third-party estimates) |
 | Research Question | When a platform company and an eyewear giant sell the same AI glasses under two brands, where does the economic value actually land, and how much of the reported market share survives a change of measurement definition? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-12-01). Non-public notes are labelled below. |
 
 ## Quick Reference

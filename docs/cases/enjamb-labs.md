@@ -16,7 +16,7 @@ description: "Why did the public wedge shift from a pharma workflow overlay to E
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 — YC page and current homepage; October 2026 source set retained with conflicts |
 | Research Question | Why did the public wedge shift from a pharma workflow overlay to Earned Intelligence — and what stayed constant? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's original Chinese research notes and source summary; non-public notes are labelled below. |
 
 ## Quick Reference

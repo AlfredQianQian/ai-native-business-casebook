@@ -19,30 +19,22 @@ Cite the specific case, the repository version, and its `sources_last_checked` d
 
 Each release tag and GitHub Release carries a public timestamp, so the availability date of a version can be checked independently of any later paper.
 
-The archived v1.3.1 release has a Zenodo DOI: [10.5281/zenodo.24715070](https://doi.org/10.5281/zenodo.24715070). Earlier archives: [v1.3.0](https://doi.org/10.5281/zenodo.24713305). The previous archived version is [10.5281/zenodo.24703957](https://doi.org/10.5281/zenodo.24703957). The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956). Cite the version DOI when reproducibility matters; use the concept DOI when referring to the project as a whole.
+The archived v2.0.0 release has a Zenodo DOI: [10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128). The previous archive (v1.3.1) is [10.5281/zenodo.24715070](https://doi.org/10.5281/zenodo.24715070). Earlier archives: [v1.3.0](https://doi.org/10.5281/zenodo.24713305) and [10.5281/zenodo.24703957](https://doi.org/10.5281/zenodo.24703957). The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956). Cite the version DOI when reproducibility matters; use the concept DOI when referring to the project as a whole.
 
-> **v2.0.0 DOI pending.** The controlled-vocabulary changes in this release are on `main`. The version DOI above still points to v1.3.1 until a GitHub Release for v2.0.0 is published; `CITATION.cff` should be updated to the new version DOI at that point. Do not cite v2.0.0 by DOI before its release is archived.
 
 ### Evidence-led research on AI products and businesses
 
-## How This Project Fits into a Broader Research Practice
+## Research focus and unit of analysis
 
-**AI-Native Business Casebook** and [**Business & Investment Intelligence**](https://github.com/AlfredQianQian/Business-Investment-Intelligence) are two complementary research projects within an evidence-driven approach to understanding businesses. They focus on different company populations, development stages, and analytical questions — they are **not** a method and its subordinate database.
+**AI-Native Business Casebook** studies the **AI product or business — the carrier that delivers AI capability to a paying customer**. The unit of study is whatever actually carries the capability, whether a two-person venture, an AI hardware business inside a listed company, or an alliance between a model developer and a manufacturer. Organisational form and the AI-native/AI-enabled distinction are coded as variables, not used as inclusion gates. The central question is: **where does economic value accumulate when AI changes how work is delivered, and can that position hold as the product and its competitors change?** The collection was built iteratively: Mobvoi (a listed company's AI hardware segment) and EssilorLuxottica × Meta (a two-company arrangement) extended an initial focus on ventures, and the scope was widened in v1.3.1 *after* those cases were added — a post-hoc clarification, not an ex ante sampling frame.
 
-- **[Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence)** focuses primarily on **established businesses, listed companies, and investment or M&A targets** — including private targets where sufficient financial and operating evidence exists. It examines industry dynamics, competitive positioning, business fundamentals, earnings quality, cash flow, valuation, and investment risk. Its central question is: **How does an established business perform, sustain its competitive position, and create financial value?**
-- **AI-Native Business Casebook** focuses on **AI products and businesses — the carrier that delivers AI capability to a paying customer**. The unit of study is whatever actually carries the AI capability, whether that is a two-person venture, an AI hardware business inside a listed company, or an alliance between a model developer and a manufacturer. Organisational form and the AI-native/AI-enabled distinction are coded as variables rather than used as inclusion gates. It examines operating models, human–AI division of labor, value creation and capture, monetisation, unit economics, and scalability, from concept validation through scaling, repositioning, acquisition, and failure. Its central question is: **Where does economic value accumulate when AI changes how the work is delivered, and can that position hold as the product and its competitors change?** Recent cases extended this scope: Mobvoi is a listed company whose AI hardware segment reports its own gross margin, and EssilorLuxottica × Meta is a two-company arrangement in which one partner manufactures and sells while the other supplies the model and the assistant.
-- **Boundary with BII.** Both projects may study the same listed company, including Mobvoi. The distinction is the **unit of analysis and question**, not the company's size or listing status: BII analyses the company as a whole (financial performance, earnings quality, valuation, investment risk), whereas the Casebook analyses the specific AI product or business carrying the capability and asks where value accumulates in that arrangement. A listed company can therefore appear in both projects for different analytical purposes; this is not a duplication of scope.
-- **Shared research principles.** Both projects follow an evidence-first discipline: verified facts, company-reported claims, analytical hypotheses, and evidence gaps are explicitly distinguished; every material conclusion is traceable to its sources and reasoning. The evidence requirements are adapted to each information environment — filings and data rooms for established businesses, published product/pricing evidence and founder disclosures for early-stage ventures.
-
-The two projects are **complementary, not hierarchical**. The Casebook studies emerging business models and organisational forms; BII examines business performance and financial value where a more mature operating record exists. Insights from either may inform the other, but neither is a module of the other. **Xiaohongshu @做战略的Ray** is the communication channel through which selected findings are shared with a broader Chinese-speaking audience.
-
-The Casebook exists to study what conventional business analysis may overlook: new organisational forms, changing human–AI boundaries, emerging value-capture mechanisms, and the economic conditions under which AI-native businesses can succeed or fail. Method and cases still discipline each other — without cases, a method degenerates into a template; without method, cases degenerate into marketing copy.
+The Casebook exists to study what conventional business analysis may overlook: new organisational forms, changing human–AI boundaries, emerging value-capture mechanisms, and the economic conditions under which AI businesses can succeed or fail. Method and cases still discipline each other — without cases, a method degenerates into a template; without method, cases degenerate into marketing copy.
 
 ## Evidence standard
 
 Material facts, company-reported metrics, and analytical conclusions are explicitly distinguished. Key claims are traceable to their sources, and important limitations are recorded rather than silently resolved.
 
-**Canonical definition:** the three statement classes below, the separate Value Type and Statement Class fields, the independent Unknowns / evidence-gap register, and the date semantics are defined once in the [BII Evidence Standard](https://github.com/AlfredQianQian/Business-Investment-Intelligence/blob/main/docs/evidence-standard.md). This repository follows that definition; it does not extend it separately. Unknowns are recorded as evidence gaps inside each case, not as a fourth kind of statement.
+**Provenance:** the statement-class discipline used here was adapted from the author's earlier evidence standard developed for listed-company research. It is fully defined in this repository and its controlled vocabularies are enforced by CI; no external project is required to use or interpret the dataset. Unknowns are recorded as evidence gaps inside each case, not as a fourth kind of statement.
 
 | Category | Meaning | Treatment |
 |---|---|---|
@@ -161,17 +153,19 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 - The author has no known commercial relationship with the companies covered. Where a source is a paid or sponsored article, the case says so.
 - The research text is licensed under [CC BY-NC 4.0](LICENSE). **Commercial reuse is not permitted.** Third-party names, logos, screenshots, and quoted media remain the property of their owners and are not covered by this licence.
 
-## How the Projects Interact
-
-The two projects share an evidence-first research discipline but retain independent analytical purposes.
-
-[Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence) provides a structured approach to evaluating established businesses and investment targets. The Casebook documents emerging AI-native business models, organisational forms, and their economic foundations.
-
-Research insights may flow in both directions: emerging business models can inform how established businesses are evaluated, while established-business analysis can provide reference points for assessing early-stage ventures. Neither project is a module, database, or subordinate component of the other.
-
 ## Citation
 
-A machine-readable [`CITATION.cff`](CITATION.cff) is included. If you reference a case in a paper or report, cite the specific case file together with its `sources_last_checked` date and, where useful, the relevant Evidence Register ID (for example `G005` for Gradient's reconciled transaction volume). For reproducible references, use the immutable tag URLs and format in [`VERSIONING.md`](VERSIONING.md); `main` is a living branch.
+The permanent Zenodo archive of the current release (v2.0.0) is **[10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128)**. GitHub generates APA and BibTeX formats from [`CITATION.cff`](CITATION.cff) via the **Cite this repository** button. The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956).
+
+```
+# Excerpt from CITATION.cff (CFF 1.2.0)
+title: AI-Native Business Casebook
+version: "2.0.0"
+doi: 10.5281/zenodo.24716128
+date-released: "2026-12-01"
+```
+
+If you reference a case in a paper or report, cite the specific case file together with its `sources_last_checked` date and, where useful, the relevant Evidence Register ID (for example `G005` for Gradient's reconciled transaction volume). For reproducible references, use the immutable tag URLs and format in [`VERSIONING.md`](VERSIONING.md); `main` is a living branch.
 
 ## Author
 

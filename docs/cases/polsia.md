@@ -17,7 +17,7 @@ description: "How does a cross-border legal workflow become a repeatable subscri
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (revenue figures founder-reported or media-cited and unaudited; ARR, run rate and calendar-year revenue are mixed on three bases) |
 | Research Question | What does a company actually sell when it sells "an AI that runs your company", and what does a zero-employee structure hide? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-10-04). Non-public notes are labelled below. Ben Broca and Polsia are one case: the notes record them as the same founder, not two entities. |
 
 ## Quick Reference

@@ -12,7 +12,7 @@
 | Case Updated | 2026-12-01 |
 | Sources Last Checked | 2026-12-01 (HKEX filings verified page by page; market data and press reports checked the same day) |
 | Research Question | What does a listed AI company's own segment note say about the economics of its hardware business once end-of-life inventory clearance has driven the segment gross margin to 1.3%, and can a hardware-plus-subscription model hold pricing power when a white-label copy of the same device sells for a fifth of the branded price? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-12-01) and rebuilt from the company's HKEX filings for the six months ended 2026-06-30. Non-public notes are labelled below. |
 
 ## Quick Reference

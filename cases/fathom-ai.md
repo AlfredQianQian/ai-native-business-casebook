@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (Fortune April 2026 reporting; Dealroom and company website for product detail; name collision checked via Bing) |
 | Research Question | How did three sales operators with no engineers build a $300K ARR business around one veteran's territory intuition? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-09-30). Non-public notes are labelled below. |
 
 ## Quick Reference

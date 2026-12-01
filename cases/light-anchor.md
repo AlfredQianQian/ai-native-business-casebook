@@ -11,7 +11,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (YC launch post and directory verified; revenue figures company-reported) |
 | Research Question | Can a two-person team run a portfolio of consumer brands by compressing coordination into a shared agent platform? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-11-30). Non-public notes are labelled below. |
 
 ## Quick Reference

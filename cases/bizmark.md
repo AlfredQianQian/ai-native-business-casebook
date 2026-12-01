@@ -12,7 +12,7 @@
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (Y Combinator profile verified; revenue, workload and market-size figures founder-reported and unaudited) |
 | Research Question | Can a two-person company sell AI-driven execution of factory back-office roles without asking the factory to replace its ERP? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-11-30). Non-public notes are labelled below. |
 
 ## Quick Reference

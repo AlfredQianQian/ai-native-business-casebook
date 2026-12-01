@@ -17,7 +17,7 @@ description: "Can an AI carrier bind a custom policy in minutes, and at what hum
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (funding and licence verified across trade press; ARR, valuation, churn and headcount company-reported or single-source and unconfirmed) |
 | Research Question | Why did two twenty-something founders abandon selling AI software to insurers and instead buy a licensed carrier, and what does that choice buy and cost them? |
-| Method | Structured with the Evidence Standard from [Business & Investment Intelligence](https://github.com/AlfredQianQian/Business-Investment-Intelligence). |
+| Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-10-10). Non-public notes are labelled below. |
 
 ## Quick Reference
