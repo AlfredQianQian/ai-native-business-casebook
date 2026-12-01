@@ -64,7 +64,7 @@ https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/cases/
 Example:
 
 ```text
-Alfred QIAN QIAN, "Gradient — AI-Native Accounting with the Human in Front",
+QIAN QIAN (Alfred), "Gradient — AI-Native Accounting with the Human in Front",
 AI-Native Business Casebook, v0.2.0, sources last checked 2026-11-25,
 https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/cases/gradient.md
 ```
@@ -87,4 +87,4 @@ The GitHub–Zenodo automatic integration is deliberately **not** enabled. It mi
 
 ---
 
-*Prepared by Alfred QIAN QIAN — [LinkedIn](https://www.linkedin.com/in/qqian/). Licensed under [CC BY-NC 4.0](LICENSE).*
+*Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qqian/). Licensed under [CC BY-NC 4.0](LICENSE).*

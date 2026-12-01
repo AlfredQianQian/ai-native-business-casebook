@@ -7,6 +7,14 @@ description: "Project positioning, evidence standard, case list, and how this pr
 
 > **Status: v1.2.1 — consistency patch.** Twenty-four researched cases, a ten-value economic value capture dimension within a seven-dimension controlled taxonomy, flat current classifications plus time-stamped classification histories for every company entity, claim-level evidence registers, structured metadata, immutable release links, and descriptive cross-case analysis. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
 
+### What this repository is, and what is still in progress
+
+This repository publishes **research material**: case narratives, source registers, classification histories, and metadata. The analysis here is descriptive. It does not yet set out a theory of AI-native business, and no cross-case finding in this collection should be represented as a general result.
+
+The theoretical work built on these cases is under review and unpublished. Until that paper appears, this repository is the citable record of the underlying evidence, not of the argument drawn from it. If you use the cases, cite the specific case file, its version tag, and its `sources_last_checked` date. Attribution to QIAN QIAN is required; commercial reuse is not permitted under [CC BY-NC 4.0](LICENSE).
+
+Release tags and GitHub Releases carry public timestamps. They establish when each version of this material was available, independently of any later publication.
+
 ### Evidence-led research on AI-native startups, AI-enabled professional services, and small-team business models
 
 ## How This Project Fits into a Broader Research Practice
@@ -153,6 +161,6 @@ A machine-readable [`CITATION.cff`](CITATION.cff) is included. If you reference 
 
 ## Author
 
-Alfred QIAN QIAN — [LinkedIn](https://www.linkedin.com/in/qqian/)
+QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qqian/)
 
 Released under [CC BY-NC 4.0](LICENSE). Attribution required; commercial use reserved by the author.
