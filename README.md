@@ -127,6 +127,8 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 | [`llms.txt`](llms.txt) | Low-cost machine-reading entry point; not a guarantee of AI indexing |
 | [`CROSS_CASE_ANALYSIS.md`](CROSS_CASE_ANALYSIS.md) | Descriptive comparison of the current cases, with explicit limits on what the sample supports |
 | [`CASE_TEMPLATE.md`](CASE_TEMPLATE.md) | Standard case structure for new additions |
+| [`docs/methodology/CONSTRUCT_AUDIT.md`](docs/methodology/CONSTRUCT_AUDIT.md) | Stage 1 construct audit of the seven dimensions: overlap findings, priorities and recorded decisions. Descriptive working document; does not change the schema. |
+| [`docs/methodology/CODING_PROTOCOL.md`](docs/methodology/CODING_PROTOCOL.md) | Stage 2 re-coding rules per dimension, multi-label and conflict handling, and the test design that gates any schema change. Descriptive working document. |
 | [`VERSIONING.md`](VERSIONING.md) | Immutable tag URLs and citation format for reproducible references |
 | [`scripts/validate_casebook.py`](scripts/validate_casebook.py) | Offline structural checks: JSON, taxonomy vocabulary, dimension completeness, primary/secondary shape, entity classification consistency, links, claim IDs, evidence/source mapping, controlled evidence types and status, no `not-disclosed` in `pricing` |
 | [`scripts/migrate_v2.py`](scripts/migrate_v2.py) | One-time, versioned v1.3.1→v2.0.0 migration of Evidence Register labels and pricing gaps; retained for provenance |
