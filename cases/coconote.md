@@ -146,23 +146,23 @@ Quizlet's own announcement frames the acquisition as completing the chain from c
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| C001 | Quizlet announced acquisition of Coconote | Verified | S01 / S02 | 2026-02-05 |
-| C002 | Deal value not disclosed | Verified | S01 | 2026-02-05 |
-| C003 | 1bn+ creator-content views over 18 months | Acquirer claim | S01 / S02 | 2026-02-05 |
-| C004 | Founders Brett Bauman and Zack Hargett; both ex-Loom | Company claim | S03 | 2026-11-24 |
-| C005 | Launched 2024-04 | Company claim | S03 | 2026-11-24 |
-| C006 | $100k ARR at day 45; $6.7m ARR before acquisition | Company claim — unaudited | S03 | 2026-11-24 |
-| C007 | ~50% EBITDA margin for most months | Company claim — unaudited | S03 | 2026-11-24 |
-| C008 | ~$20,000 combined founder capital | Company claim | S03 | 2026-11-24 |
-| C009 | Launch pricing $19.99/month, $99/year; ~80% annual | Company claim | S03 | 2026-11-24 |
-| C010 | $99 → $129 price test reported positive | Company claim | S03 | 2026-11-24 |
-| C011 | Current web price $59/year | Verified as published | S04 | 2026-11-24 |
-| C012 | ~25 part-time creators | Company claim | S03 | 2026-11-24 |
-| C013 | Onboarding/save-flow experiment results | Company claim — scoped experiments | S03 | 2026-11-24 |
-| C014 | 1.5m students and $200k MRR before acquisition | Third-party claim — conflicts with C006 | S05 | 2026 |
-| C015 | Workflow completion, not transcription, is the value layer | Hypothesis | Derived | 2026-11-30 |
+| C001 | Quizlet announced acquisition of Coconote | Verified | Supported |  | S01 / S02 | 2026-02-05 |
+| C002 | Deal value not disclosed | Verified | Supported |  | S01 | 2026-02-05 |
+| C003 | 1bn+ creator-content views over 18 months | Company claim | Supported | Acquirer claim | S01 / S02 | 2026-02-05 |
+| C004 | Founders Brett Bauman and Zack Hargett; both ex-Loom | Company claim | Supported |  | S03 | 2026-11-24 |
+| C005 | Launched 2024-04 | Company claim | Supported |  | S03 | 2026-11-24 |
+| C006 | $100k ARR at day 45; $6.7m ARR before acquisition | Company claim | Supported | Company claim — unaudited | S03 | 2026-11-24 |
+| C007 | ~50% EBITDA margin for most months | Company claim | Supported | Company claim — unaudited | S03 | 2026-11-24 |
+| C008 | ~$20,000 combined founder capital | Company claim | Supported |  | S03 | 2026-11-24 |
+| C009 | Launch pricing $19.99/month, $99/year; ~80% annual | Company claim | Supported |  | S03 | 2026-11-24 |
+| C010 | $99 → $129 price test reported positive | Company claim | Supported |  | S03 | 2026-11-24 |
+| C011 | Current web price $59/year | Verified | Supported | Verified as published | S04 | 2026-11-24 |
+| C012 | ~25 part-time creators | Company claim | Supported |  | S03 | 2026-11-24 |
+| C013 | Onboarding/save-flow experiment results | Company claim | Supported | Company claim — scoped experiments | S03 | 2026-11-24 |
+| C014 | 1.5m students and $200k MRR before acquisition | Third-party estimate | Conflict; Unconfirmed | Third-party claim — conflicts with C006 | S05 | 2026 |
+| C015 | Workflow completion, not transcription, is the value layer | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

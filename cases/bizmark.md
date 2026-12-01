@@ -153,27 +153,27 @@ The source is explicit that it is too early to claim a moat. Bizmark has an angl
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| BZ001 | Bizmark, Inc., founded 2026, headquartered in San Francisco, YC S26 | Verified as reported | S01, S04 | accessed 2026-11-30 |
-| BZ002 | Two-person team; independent profile records two employees as of 2026-09-17 | Verified as reported | S01, S04 | 2026-09-17 |
-| BZ003 | Founders Rodrigo Mosqueira and Oscar Aguilar are cousins | Verified as reported | S02 | accessed 2026-11-30 |
-| BZ004 | Mosqueira: University of Chicago CS and Booth MBA; first employee at a Brazilian e-commerce logistics company | Verified as reported | S02 | accessed 2026-11-30 |
-| BZ005 | Prior company reached 100,000 orders per month, 10,000 SKUs and $60m revenue | Company claim | S02 | accessed 2026-11-30 |
-| BZ006 | Aguilar: operations research at Stanford and Georgia Tech; ML deployment at Intel, Amazon and Johnson & Johnson | Verified as reported | S02 | accessed 2026-11-30 |
-| BZ007 | Agency for Aguilar's government AI work conflicts: US Air Force versus Department of War | Verified as conflicting reports | S01, S02 | accessed 2026-11-30 |
-| BZ008 | Otto handles quoting, scheduling, rescheduling and purchasing planning | Company claim | S01, S03 | accessed 2026-11-30 |
-| BZ009 | No ERP replacement; learns existing systems in days, live in weeks | Company claim | S01, S03 | accessed 2026-11-30 |
-| BZ010 | ARR of $108k at S26 filing point, unaudited | Company claim | S01 | accessed 2026-11-30 |
-| BZ011 | Workload equal to nine full-time employees in the prior month, unaudited | Company claim | S01 | accessed 2026-11-30 |
-| BZ012 | Approximately $12k per employee-equivalent per year | Derived | Derived | 2026-11-30 |
-| BZ013 | Roughly 150 factory conversations during problem discovery | Company claim | S03 | accessed 2026-11-30 |
-| BZ014 | Market estimate of 250,000 US manufacturers and $25b | Company claim, industry estimate | S01 | accessed 2026-11-30 |
-| BZ015 | Otto described by founders as "manufacturing's OpenClaw"; term undefined in sources | Company claim | S01 | accessed 2026-11-30 |
-| BZ016 | Several US factories live; customer count, names and funding undisclosed | Verified as disclosure gap | S01, S02, S05 | accessed 2026-11-30 |
-| BZ017 | Paperless Parts identified as a same-category competitor via a third-party list | Verified as third-party listing | S04 | accessed 2026-11-30 |
-| BZ018 | Customer size band of $10m to several billions not used in case text | Verified as rejected figure | S04, S05 | accessed 2026-11-30 |
-| BZ019 | No-ERP-replacement as wedge; adaptation cost as decisive variable | Hypothesis | Derived | 2026-11-30 |
+| BZ001 | Bizmark, Inc., founded 2026, headquartered in San Francisco, YC S26 | Verified as reported | Unconfirmed |  | S01, S04 | accessed 2026-11-30 |
+| BZ002 | Two-person team; independent profile records two employees as of 2026-09-17 | Verified as reported | Unconfirmed |  | S01, S04 | 2026-09-17 |
+| BZ003 | Founders Rodrigo Mosqueira and Oscar Aguilar are cousins | Verified as reported | Unconfirmed |  | S02 | accessed 2026-11-30 |
+| BZ004 | Mosqueira: University of Chicago CS and Booth MBA; first employee at a Brazilian e-commerce logistics company | Verified as reported | Unconfirmed |  | S02 | accessed 2026-11-30 |
+| BZ005 | Prior company reached 100,000 orders per month, 10,000 SKUs and $60m revenue | Company claim | Supported |  | S02 | accessed 2026-11-30 |
+| BZ006 | Aguilar: operations research at Stanford and Georgia Tech; ML deployment at Intel, Amazon and Johnson & Johnson | Verified as reported | Unconfirmed |  | S02 | accessed 2026-11-30 |
+| BZ007 | Agency for Aguilar's government AI work conflicts: US Air Force versus Department of War | Verified as reported | Conflict; Unconfirmed | Verified as conflicting reports | S01, S02 | accessed 2026-11-30 |
+| BZ008 | Otto handles quoting, scheduling, rescheduling and purchasing planning | Company claim | Supported |  | S01, S03 | accessed 2026-11-30 |
+| BZ009 | No ERP replacement; learns existing systems in days, live in weeks | Company claim | Supported |  | S01, S03 | accessed 2026-11-30 |
+| BZ010 | ARR of $108k at S26 filing point, unaudited | Company claim | Supported |  | S01 | accessed 2026-11-30 |
+| BZ011 | Workload equal to nine full-time employees in the prior month, unaudited | Company claim | Supported |  | S01 | accessed 2026-11-30 |
+| BZ012 | Approximately $12k per employee-equivalent per year | Hypothesis | Supported | Derived | Derived | 2026-11-30 |
+| BZ013 | Roughly 150 factory conversations during problem discovery | Company claim | Supported |  | S03 | accessed 2026-11-30 |
+| BZ014 | Market estimate of 250,000 US manufacturers and $25b | Company claim | Supported | Company claim, industry estimate | S01 | accessed 2026-11-30 |
+| BZ015 | Otto described by founders as "manufacturing's OpenClaw"; term undefined in sources | Company claim | Supported |  | S01 | accessed 2026-11-30 |
+| BZ016 | Several US factories live; customer count, names and funding undisclosed | Verified as reported | Evidence gap; Unconfirmed | Verified as disclosure gap | S01, S02, S05 | accessed 2026-11-30 |
+| BZ017 | Paperless Parts identified as a same-category competitor via a third-party list | Verified | Supported | Verified as third-party listing | S04 | accessed 2026-11-30 |
+| BZ018 | Customer size band of $10m to several billions not used in case text | Verified as reported | Rejected; Unconfirmed | Verified as rejected figure | S04, S05 | accessed 2026-11-30 |
+| BZ019 | No-ERP-replacement as wedge; adaptation cost as decisive variable | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

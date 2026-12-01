@@ -164,24 +164,24 @@ The strategic claim is that placement is the scarce asset. doola names six AI en
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| DL001 | Founded 2020 in New York as Distributed, Inc.; YC S20; renamed doola in 2021 | Verified as reported | S02, S05 | 2020–2021 |
-| DL002 | Arjun Mahadevan, Wharton maths/economics, former Dropbox Growth Product Manager (not data scientist); JP Pincheira CTO | Verified as reported | S01, S05 | 2021–2026 |
-| DL003 | Predecessor Standups failed, ~$30k lost by founder's own account; not a YC loss | Company claim | S05 | 2021 |
-| DL004 | AI Business-in-a-Box: formation, EIN, registered agent, banking, bookkeeping, tax including Form 5472, Formation API and MCP | Verified as reported | S01 | 2026 |
-| DL005 | Published pricing: $297/year entry tier and $1,999/year compliance tier | Verified | S01 | 2026 |
-| DL006 | $13m cumulative funding: $3m seed (2021-11), $8m Series A (2022-11), $1m+ strategic (2024-01) | Verified as reported | S02, S03, S05 | 2021–2024 |
-| DL007 | Customer count 14,000+ (2026-05) to 15,000+ (2026-06-08) to 22,000+ (2026-06-24) | Company claim | S03 | 2026 |
-| DL008 | 175+ countries served | Company claim | S03 | 2026 |
-| DL009 | MCP rollout: Claude/Replit 2026-04-29, ChatGPT 2026-05-14, Lovable 2026-05-21, Vercel 2026-06-08; "only platform across six AI environments" | Company claim | S03 | 2026 |
-| DL010 | Team ~43; compliance and accounting mainly in Bangalore | Verified as reported | S05 | 2026 |
-| DL011 | Valuation: ~$40m versus ~$100m, both retained, unconfirmed | Verified as reported conflict, unconfirmed | S04, S05 | 2024–2026 |
-| DL012 | ARR never disclosed; third-party estimates $8m–$22m; $9m estimate rejected for lack of source | Not disclosed | S05 | 2026 |
-| DL013 | 2021 seed-round statement that doola was "growing profitably on unit economics", never updated | Company claim | S05 | 2021 |
-| DL014 | 400,000+ monthly US business applications, explicitly a 2022 company figure | Verified as reported (dated) | S05 | 2022 |
-| DL015 | Distribution inside AI environments gives near-zero marginal acquisition cost | Hypothesis | Derived | 2026-11-30 |
-| DL016 | Placement and regulatory trust are the moat; platform encapsulation and fast-followers are the risks | Hypothesis | Derived | 2026-11-30 |
+| DL001 | Founded 2020 in New York as Distributed, Inc.; YC S20; renamed doola in 2021 | Verified as reported | Unconfirmed |  | S02, S05 | 2020–2021 |
+| DL002 | Arjun Mahadevan, Wharton maths/economics, former Dropbox Growth Product Manager (not data scientist); JP Pincheira CTO | Verified as reported | Unconfirmed |  | S01, S05 | 2021–2026 |
+| DL003 | Predecessor Standups failed, ~$30k lost by founder's own account; not a YC loss | Company claim | Supported |  | S05 | 2021 |
+| DL004 | AI Business-in-a-Box: formation, EIN, registered agent, banking, bookkeeping, tax including Form 5472, Formation API and MCP | Verified as reported | Unconfirmed |  | S01 | 2026 |
+| DL005 | Published pricing: $297/year entry tier and $1,999/year compliance tier | Verified | Supported |  | S01 | 2026 |
+| DL006 | $13m cumulative funding: $3m seed (2021-11), $8m Series A (2022-11), $1m+ strategic (2024-01) | Verified as reported | Unconfirmed |  | S02, S03, S05 | 2021–2024 |
+| DL007 | Customer count 14,000+ (2026-05) to 15,000+ (2026-06-08) to 22,000+ (2026-06-24) | Company claim | Supported |  | S03 | 2026 |
+| DL008 | 175+ countries served | Company claim | Supported |  | S03 | 2026 |
+| DL009 | MCP rollout: Claude/Replit 2026-04-29, ChatGPT 2026-05-14, Lovable 2026-05-21, Vercel 2026-06-08; "only platform across six AI environments" | Company claim | Supported |  | S03 | 2026 |
+| DL010 | Team ~43; compliance and accounting mainly in Bangalore | Verified as reported | Unconfirmed |  | S05 | 2026 |
+| DL011 | Valuation: ~$40m versus ~$100m, both retained, unconfirmed | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict, unconfirmed | S04, S05 | 2024–2026 |
+| DL012 | ARR never disclosed; third-party estimates $8m–$22m; $9m estimate rejected for lack of source | Unconfirmed claim | Evidence gap; Unconfirmed | Not disclosed | S05 | 2026 |
+| DL013 | 2021 seed-round statement that doola was "growing profitably on unit economics", never updated | Company claim | Supported |  | S05 | 2021 |
+| DL014 | 400,000+ monthly US business applications, explicitly a 2022 company figure | Verified as reported | Unconfirmed | Verified as reported (dated) | S05 | 2022 |
+| DL015 | Distribution inside AI environments gives near-zero marginal acquisition cost | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| DL016 | Placement and regulatory trust are the moat; platform encapsulation and fast-followers are the risks | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

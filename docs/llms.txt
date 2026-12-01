@@ -1,18 +1,18 @@
 # AI-Native Business Casebook
 
-> An evidence-led research collection on AI-native startups, AI-enabled professional services, and small-team business models, from concept validation through scaling, repositioning, acquisition, and failure. The organising question is: where does economic value accumulate in an AI-native business? Every case separates verified facts, company claims, and analytical hypotheses, and states what would change the author's assessment.
+> An evidence-led research collection on AI products and businesses — the carrier that delivers AI capability to a paying customer (a venture, a unit inside a listed company, or a cross-company arrangement), from concept validation through scaling, repositioning, acquisition, and failure. The organising question is: where does economic value accumulate when AI changes how work is delivered? Organisational form and AI-native/AI-enabled status are coding variables, not inclusion criteria. The collection was built iteratively and its scope was widened in v1.3.1 after two boundary-spanning cases were added. Every case separates six controlled evidence types, and states what would change the author's assessment.
 
 > A complementary research project alongside Business & Investment Intelligence: https://github.com/AlfredQianQian/Business-Investment-Intelligence
 >
 > Business & Investment Intelligence focuses on established businesses, listed companies, and investment or M&A targets.
 >
-> This Casebook focuses on emerging AI-native ventures, one-person companies (OPCs), and small-team business models.
+> This Casebook focuses on AI products and businesses: the unit of analysis is the AI product or business (26 cases, 27 entities, 30 entity-period records), not the legal company. BII may cover the same listed company (e.g. Mobvoi) but analyses the company as a whole; the Casebook analyses the specific AI product or business carrying the capability.
 >
 > Both share an evidence-first research discipline but serve different analytical purposes. Neither is subordinate to the other.
 
 > License: CC BY-NC 4.0. Attribution required; commercial use reserved. See LICENSE.
 
-> Human-readable site: https://alfredqianqian.github.io/ai-native-business-casebook/ — the same 24 cases as rendered pages, regenerated from this repository by scripts/build_pages.py.
+> Human-readable site: https://alfredqianqian.github.io/ai-native-business-casebook/ — the same 26 cases as rendered pages, regenerated from this repository by scripts/build_pages.py.
 
 ## Start here
 

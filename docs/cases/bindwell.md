@@ -147,23 +147,23 @@ The strategic statement from the founder is precise: "Since we're not selling AI
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| BD001 | $6m seed round co-led by General Catalyst and A Capital | Verified | S01 | 2025-11-13 |
-| BD002 | Paul Graham personal investment and the 45-minute pivot conversation | Verified | S01 | 2025-11-13 |
-| BD003 | Founders Tyler Rose (18) and Navvye Anand (19) | Verified | S01 | 2025-11-13 |
-| BD004 | Founded 2024; YC Winter 2025 batch | Verified | S01 | 2025-11-13 |
-| BD005 | 2023 Wolfram Summer Research; PLAPT work cited in Nature Scientific Reports | Verified | S01 | 2025-11-13 |
-| BD006 | Model changed from selling AI tools to licensing self-discovered molecules | Verified | S01 | 2025-11-13 |
-| BD007 | Foldwell reported 4× faster than AlphaFold 3 | Company claim | S01 | 2025-11-13 |
-| BD008 | PLAPT reported to scan known synthesised compounds in under six hours | Company claim | S01 | 2025-11-13 |
-| BD009 | APPT reported 1.7× on Affinity Benchmark v5.5 | Company claim | S01 | 2025-11-13 |
-| BD010 | Uncertainty quantification flags unreliable predictions | Company claim | S01 | 2025-11-13 |
-| BD011 | No revenue or ARR disclosed; first licence not signed | Verified as reported | S01 | 2025-11-13 |
-| BD012 | Four full-time staff; synthesis and testing outsourced | Company claim | S01 | 2025-11-13 |
-| BD013 | First product targets fall armyworm; regulatory filing planned 2026 | Company claim | S01 | 2025-11-13 |
-| BD014 | Fewer than 20 new US active ingredients in the last decade vs ~40 previously | Verified as reported sector context | S01 | 2025-11-13 |
-| BD015 | Owning the molecule changes the competitive set from tool vendors to licensees | Hypothesis | Derived | 2026-11-30 |
+| BD001 | $6m seed round co-led by General Catalyst and A Capital | Verified | Supported |  | S01 | 2025-11-13 |
+| BD002 | Paul Graham personal investment and the 45-minute pivot conversation | Verified | Supported |  | S01 | 2025-11-13 |
+| BD003 | Founders Tyler Rose (18) and Navvye Anand (19) | Verified | Supported |  | S01 | 2025-11-13 |
+| BD004 | Founded 2024; YC Winter 2025 batch | Verified | Supported |  | S01 | 2025-11-13 |
+| BD005 | 2023 Wolfram Summer Research; PLAPT work cited in Nature Scientific Reports | Verified | Supported |  | S01 | 2025-11-13 |
+| BD006 | Model changed from selling AI tools to licensing self-discovered molecules | Verified | Supported |  | S01 | 2025-11-13 |
+| BD007 | Foldwell reported 4× faster than AlphaFold 3 | Company claim | Supported |  | S01 | 2025-11-13 |
+| BD008 | PLAPT reported to scan known synthesised compounds in under six hours | Company claim | Supported |  | S01 | 2025-11-13 |
+| BD009 | APPT reported 1.7× on Affinity Benchmark v5.5 | Company claim | Supported |  | S01 | 2025-11-13 |
+| BD010 | Uncertainty quantification flags unreliable predictions | Company claim | Supported |  | S01 | 2025-11-13 |
+| BD011 | No revenue or ARR disclosed; first licence not signed | Verified as reported | Unconfirmed |  | S01 | 2025-11-13 |
+| BD012 | Four full-time staff; synthesis and testing outsourced | Company claim | Supported |  | S01 | 2025-11-13 |
+| BD013 | First product targets fall armyworm; regulatory filing planned 2026 | Company claim | Supported |  | S01 | 2025-11-13 |
+| BD014 | Fewer than 20 new US active ingredients in the last decade vs ~40 previously | Verified as reported | Unconfirmed | Verified as reported sector context | S01 | 2025-11-13 |
+| BD015 | Owning the molecule changes the competitive set from tool vendors to licensees | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

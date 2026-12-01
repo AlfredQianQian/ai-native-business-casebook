@@ -51,7 +51,7 @@ Canonical base URL: `https://github.com/AlfredQianQian/ai-native-business-casebo
 - Business Model: `ai-tooling` at launch and currently; current product shape is `data-infrastructure` / custom models (billing model not disclosed)
 - AI Position: `connection-layer` at launch; `data-infrastructure` currently
 - Human Role: `human-supervised`
-- Pricing: `not-disclosed`
+- Pricing: not publicly disclosed (see evidence_gaps.pricing)
 - Deliverable: `completed-work` at launch; `data` currently
 - Core Question: Why did the public wedge shift from a pharma workflow overlay to Earned Intelligence — and what stayed constant?
 - Evidence Level: Mixed — YC batch and published positioning verified; traction, accuracy and certifications company-reported
@@ -137,7 +137,7 @@ This case contains **two separate company entities** with different outcomes. In
 - AI Position: `back-office` — internal R&D, not a customer-facing tool
 - Value Capture: `ip-licensing` — owns the molecule, licenses it to incumbents
 - Human Role: `human-supervised` — lab validation, field trials, regulatory process
-- Pricing: `not-disclosed`
+- Pricing: not publicly disclosed (see evidence_gaps.pricing)
 - Deliverable: `data` (molecular IP)
 - Core Question: Why sell the molecule instead of the tool that finds it?
 - Evidence Level: Limited — $6m seed and pivot verified; all performance claims company-reported
@@ -153,7 +153,7 @@ This case contains **two separate company entities** with different outcomes. In
 - AI Position: `execution-layer` — agents run marketing, logistics, inventory, back office
 - Value Capture: `shared-operating-platform` — one decision record compounds across brands
 - Human Role: `human-supervised` — brand judgement, supply chain, compliance
-- Pricing: `not-disclosed`
+- Pricing: not publicly disclosed (see evidence_gaps.pricing)
 - Deliverable: `completed-work`
 - Core Question: Can two people run ten brands on one shared operating memory?
 - Evidence Level: Mixed — YC facts verified; $10m product sales (not ARR) company-reported; brand count conflicts 7 vs 10

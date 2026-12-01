@@ -170,35 +170,35 @@ The autonomous-driving analogy compares Baidu's Jiyue joint venture, now defunct
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| MP001 | Pinea Pi Lite priced at $1,999 early-bird and Pro at $2,999, one-time buyout | Company claim, media reported | S01 | 2026-10-25 |
-| MP002 | Lite configuration: Intel Core Ultra X7 358H, 64GB LPDDR5x, 1TB NVMe, 180 TOPS, Ubuntu 24.04 | Media reported | S01 | 2026-10-25 |
-| MP003 | Pro configuration: Jetson AGX Orin 64GB, 275 TOPS, 1080p camera, six-mic ring array, Ubuntu 22.04, robotics workloads | Media reported | S01 | 2026-10-25 |
-| MP004 | Three natives: agent-native, multimodal-native with 48 kHz synthesis, edge-native with no token billing and no subscription lock | Company claim, relayed | S01 | 2026-10-25 |
-| MP005 | AI companion Piny with face and voice recognition and editable, auditable, exportable personal memory | Company claim, relayed | S01 | 2026-10-25 |
-| MP006 | Three target users: makers, AI developers replacing cloud API bills, independent professionals keeping data on device | Company claim, relayed | S01 | 2026-10-25 |
-| MP007 | Mianbi valuation above RMB 20bn and A-share IPO preparation | Media reported | S01, S07 | 2026-10-25 |
-| MP008 | MiniCPM downloads above 50m and GitHub stars above 150k as of 2026-08, company figure | Company claim | S01 | 2026-10-25 |
-| MP009 | Samsung Galaxy Z Fold8, Fold8 Ultra and Flip8 ranges equipped with MiniCPM in 2026-07 | Company claim, media relayed | S01 | 2026-10-25 |
-| MP010 | Li Dahai career: Peking University mathematics, Google China founding employee, Wandoujia, Zhihu CTO from 2018, Mianbi CEO 2023, full-time 2024-06 | Media reported | S01 | 2026-10-25 |
-| MP011 | Density law: parameters for a given intelligence level halve about every 3.5 months | Company judgment | S01 | 2026-10-25 |
-| MP012 | Pinea Pi announced 2026-02-04 alongside MiniCPM-o 4.5 as an edge intelligent development board for makers and universities, mid-year launch planned | Verified, multi-source | S02 | 2026-02-04 |
-| MP013 | Positioning drift from development board in February to personal desktop AI node in October | Verified, two-period comparison | S01, S02 | 2026-10-25 |
-| MP014 | Early reports saying the device is based on Jetson AGX Orin refer to the Pro; Lite uses Intel Core Ultra X7 358H | Verified, two-source reconciliation | S01, S02 | 2026-10-25 |
-| MP015 | Kickstarter run from late September to end of October 2026 with a $30 deposit preorder, versus no crowdfunding platform found on 2026-10-25 | Source conflict, both retained | S06, S01 | 2026-10-25 |
-| MP016 | No Pinea Pi unit sales or final crowdfunding figure found; author declines to estimate | Verified as reported disclosure gap | S01 | 2026-10-25 |
-| MP017 | Pinea Pi described as a market-education product, with hardware profit secondary | Media characterisation | S05 | 2026-02-05 |
-| MP018 | Box as a starting point and software-hardware validation channel; real revenue in B2B model plus scenario adaptation for phone and car makers, focused on smart cockpit | Company claim, first-hand interview | S03 | 2026-02-04 |
-| MP019 | No public statement about future subscription fees or paid skills located | Verified as reported disclosure gap | S01, S03 | 2026-02-04 |
-| MP020 | Pro Jetson module separate-market price above RMB 10,000 | Industry pricing reference, not official BOM | S01 | 2026-10-25 |
-| MP021 | Payback of roughly seven to ten months against a $200 to $300 monthly API bill, excluding electricity and maintenance | Derived calculation | Derived | 2026-10-26 |
-| MP022 | Violoop campaign: 2026-09-16 Kickstarter launch, $1m in 20 hours, $1,143,837 from 1,971 backers in two days, above RMB 15.92m by mid-October, angel and Pre-A including Lenovo Capital | Media reported | S04 | 2026-10-15 |
-| MP023 | Violoop is an external desktop Agent with a different customer, use and price band, so it cannot prove Pinea Pi demand | Analytical, author's stated limit | Derived | 2026-10-26 |
-| MP024 | Three routes in desktop local AI: boards, finished personal AI computers, model-company integrated node | Media reported synthesis | S01, S07 | 2026-10-25 |
-| MP025 | Autonomous-driving comparison: Baidu Jiyue joint venture now defunct, Huawei tied to carmakers, Waymo self-operated Robotaxi | Verified industry fact with analytical framing | S07 | 2026-10-26 |
-| MP026 | Box as a showroom whose value lies in the B2B model business, with revenue expected from phones and cars | Hypothesis | Derived | 2026-11-30 |
-| MP027 | Model-hardware tuning plus open-source distribution is a first-mover advantage; moat status depends on developer projects and terminal-maker mass production | Hypothesis | Derived | 2026-11-30 |
+| MP001 | Pinea Pi Lite priced at $1,999 early-bird and Pro at $2,999, one-time buyout | Company claim | Supported | Company claim, media reported | S01 | 2026-10-25 |
+| MP002 | Lite configuration: Intel Core Ultra X7 358H, 64GB LPDDR5x, 1TB NVMe, 180 TOPS, Ubuntu 24.04 | Third-party estimate | Unconfirmed | Media reported | S01 | 2026-10-25 |
+| MP003 | Pro configuration: Jetson AGX Orin 64GB, 275 TOPS, 1080p camera, six-mic ring array, Ubuntu 22.04, robotics workloads | Third-party estimate | Unconfirmed | Media reported | S01 | 2026-10-25 |
+| MP004 | Three natives: agent-native, multimodal-native with 48 kHz synthesis, edge-native with no token billing and no subscription lock | Company claim | Supported | Company claim, relayed | S01 | 2026-10-25 |
+| MP005 | AI companion Piny with face and voice recognition and editable, auditable, exportable personal memory | Company claim | Supported | Company claim, relayed | S01 | 2026-10-25 |
+| MP006 | Three target users: makers, AI developers replacing cloud API bills, independent professionals keeping data on device | Company claim | Supported | Company claim, relayed | S01 | 2026-10-25 |
+| MP007 | Mianbi valuation above RMB 20bn and A-share IPO preparation | Third-party estimate | Unconfirmed | Media reported | S01, S07 | 2026-10-25 |
+| MP008 | MiniCPM downloads above 50m and GitHub stars above 150k as of 2026-08, company figure | Company claim | Supported |  | S01 | 2026-10-25 |
+| MP009 | Samsung Galaxy Z Fold8, Fold8 Ultra and Flip8 ranges equipped with MiniCPM in 2026-07 | Company claim | Supported | Company claim, media relayed | S01 | 2026-10-25 |
+| MP010 | Li Dahai career: Peking University mathematics, Google China founding employee, Wandoujia, Zhihu CTO from 2018, Mianbi CEO 2023, full-time 2024-06 | Third-party estimate | Unconfirmed | Media reported | S01 | 2026-10-25 |
+| MP011 | Density law: parameters for a given intelligence level halve about every 3.5 months | Company claim | Supported | Company judgment | S01 | 2026-10-25 |
+| MP012 | Pinea Pi announced 2026-02-04 alongside MiniCPM-o 4.5 as an edge intelligent development board for makers and universities, mid-year launch planned | Verified | Supported | Verified, multi-source | S02 | 2026-02-04 |
+| MP013 | Positioning drift from development board in February to personal desktop AI node in October | Verified | Supported | Verified, two-period comparison | S01, S02 | 2026-10-25 |
+| MP014 | Early reports saying the device is based on Jetson AGX Orin refer to the Pro; Lite uses Intel Core Ultra X7 358H | Verified | Supported | Verified, two-source reconciliation | S01, S02 | 2026-10-25 |
+| MP015 | Kickstarter run from late September to end of October 2026 with a $30 deposit preorder, versus no crowdfunding platform found on 2026-10-25 | Verified | Conflict | Source conflict, both retained | S06, S01 | 2026-10-25 |
+| MP016 | No Pinea Pi unit sales or final crowdfunding figure found; author declines to estimate | Verified as reported | Evidence gap; Unconfirmed | Verified as reported disclosure gap | S01 | 2026-10-25 |
+| MP017 | Pinea Pi described as a market-education product, with hardware profit secondary | Third-party estimate | Unconfirmed | Media characterisation | S05 | 2026-02-05 |
+| MP018 | Box as a starting point and software-hardware validation channel; real revenue in B2B model plus scenario adaptation for phone and car makers, focused on smart cockpit | Company claim | Supported | Company claim, first-hand interview | S03 | 2026-02-04 |
+| MP019 | No public statement about future subscription fees or paid skills located | Verified as reported | Evidence gap; Unconfirmed | Verified as reported disclosure gap | S01, S03 | 2026-02-04 |
+| MP020 | Pro Jetson module separate-market price above RMB 10,000 | Third-party estimate | Unconfirmed | Industry pricing reference, not official BOM | S01 | 2026-10-25 |
+| MP021 | Payback of roughly seven to ten months against a $200 to $300 monthly API bill, excluding electricity and maintenance | Hypothesis | Supported | Derived calculation | Derived | 2026-10-26 |
+| MP022 | Violoop campaign: 2026-09-16 Kickstarter launch, $1m in 20 hours, $1,143,837 from 1,971 backers in two days, above RMB 15.92m by mid-October, angel and Pre-A including Lenovo Capital | Third-party estimate | Unconfirmed | Media reported | S04 | 2026-10-15 |
+| MP023 | Violoop is an external desktop Agent with a different customer, use and price band, so it cannot prove Pinea Pi demand | Hypothesis | Supported | Analytical, author's stated limit | Derived | 2026-10-26 |
+| MP024 | Three routes in desktop local AI: boards, finished personal AI computers, model-company integrated node | Third-party estimate | Unconfirmed | Media reported synthesis | S01, S07 | 2026-10-25 |
+| MP025 | Autonomous-driving comparison: Baidu Jiyue joint venture now defunct, Huawei tied to carmakers, Waymo self-operated Robotaxi | Verified | Supported | Verified industry fact with analytical framing | S07 | 2026-10-26 |
+| MP026 | Box as a showroom whose value lies in the B2B model business, with revenue expected from phones and cars | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| MP027 | Model-hardware tuning plus open-source distribution is a first-mover advantage; moat status depends on developer projects and terminal-maker mass production | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

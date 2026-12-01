@@ -158,19 +158,19 @@ The earlier insight — *in a validated industry, the integration is the product
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| E001 | YC Spring 2026 (P26), team of 2, San Francisco, partner Nicolas Dessaigne | Verified | S01 / S03 | 2026-11-30 |
-| E002 | Founding year: 2025 (YC) vs 2026 (directories) | Verified conflict | S01 / S05 | 2026-11-30 |
-| E003 | "Earned Intelligence" / "Intelligence is earned" positioning | Verified as published | S01 / S02 | 2026-11-30 |
-| E004 | Work with 13 AI and robotics labs | Company claim | S01 / S02 | 2026-11-30 |
-| E005 | Named integration targets and their functionality | Company claim | S02 / S03 | 2026-11-30 |
-| E006 | 130+ life-science companies served | Company claim | S03 | 2026-10-17 |
-| E007 | 500+ pharma employees using product within three weeks | Company claim | S03 | 2026-10-17 |
-| E008 | 48h vs 8 months; ~23× fewer errors; 98% first-pass Pinnacle 21 | Company claim | S03 | 2026-10-17 |
-| E009 | SOC 2 Type II / ISO 27001 / HIPAA posture | Company claim | S02 | 2026-11-30 |
-| E010 | ~$500k seed, January 2026, YC-led | Unconfirmed claim — single secondary source | S06 | 2026-10-17 |
-| E011 | Proprietary expert record, not the connector, is the durable asset | Hypothesis | Derived | 2026-11-30 |
+| E001 | YC Spring 2026 (P26), team of 2, San Francisco, partner Nicolas Dessaigne | Verified | Supported |  | S01 / S03 | 2026-11-30 |
+| E002 | Founding year: 2025 (YC) vs 2026 (directories) | Verified | Conflict | Verified conflict | S01 / S05 | 2026-11-30 |
+| E003 | "Earned Intelligence" / "Intelligence is earned" positioning | Verified | Supported | Verified as published | S01 / S02 | 2026-11-30 |
+| E004 | Work with 13 AI and robotics labs | Company claim | Supported |  | S01 / S02 | 2026-11-30 |
+| E005 | Named integration targets and their functionality | Company claim | Supported |  | S02 / S03 | 2026-11-30 |
+| E006 | 130+ life-science companies served | Company claim | Supported |  | S03 | 2026-10-17 |
+| E007 | 500+ pharma employees using product within three weeks | Company claim | Supported |  | S03 | 2026-10-17 |
+| E008 | 48h vs 8 months; ~23× fewer errors; 98% first-pass Pinnacle 21 | Company claim | Supported |  | S03 | 2026-10-17 |
+| E009 | SOC 2 Type II / ISO 27001 / HIPAA posture | Company claim | Supported |  | S02 | 2026-11-30 |
+| E010 | ~$500k seed, January 2026, YC-led | Unconfirmed claim | Unconfirmed | Unconfirmed claim — single secondary source | S06 | 2026-10-17 |
+| E011 | Proprietary expert record, not the connector, is the durable asset | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

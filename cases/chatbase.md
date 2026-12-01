@@ -161,27 +161,27 @@ The internal notes judge "chat with PDF" to be non-proprietary; retrieval-augmen
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| CB001 | Demo tweet on 2023-02-04 from a 16-follower account; 1,500+ likes | Verified as reported | S01, S02 | 2023-02-04 |
-| CB002 | First paying customer at $10/month reported 30 minutes after the tweet | Verified as reported; conflict retained | S01, S02 | 2023-02-04 |
-| CB003 | Alternative timing "within 2 hours" retained as a rejected caliber | Rejected caliber | S02 | not recorded |
-| CB004 | MVP built in two weeks; six-week and two-month calibers retained | Company claim; conflict retained | S03, S01 | not recorded |
-| CB005 | Meta issued no return offer; offer-rescinded and "chose not to stay" calibers retained | Verified as reported; conflict retained | S04, S03 | not recorded |
-| CB006 | $0 outside capital and no sales team through a claimed $8M ARR | Company claim, multi-source corroborated | S03, S01, S04 | not recorded |
-| CB007 | Two failed courses while building the product | Verified as reported | S03, S01 | not recorded |
-| CB008 | O-1 visa granted 2026-04; later resident in San Francisco | Verified as reported | S03 | 2026-04 |
-| CB009 | $1M offer for the source code declined in month 3 | Company claim | S01, S03 | 2023 (month 3) |
-| CB010 | Revenue milestones from $10K MRR (2023-03) to $10M ARR (2026-05) | Company claim, unaudited | S06, S07 | 2023-03 to 2026-05 |
-| CB011 | TrustMRR Stripe snapshot: $19.2M cumulative, $863,632 MRR, 12,424 subscriptions | Snapshot, not audited | S05 | 2026-07-31 |
-| CB012 | Snapshot API key expired after 2026-07-31; figures not real-time | Verified as reported | S05 | 2026-07-31 |
-| CB013 | 10,000+ businesses in 80+ countries; 92% retention; 18 staff at a claimed $8M ARR | Company claim | S06, S07 | 2025-12 |
-| CB014 | Five pricing tiers: Free / $40 / $150 / $500 / Enterprise | Company claim | S07 | not recorded |
-| CB015 | 2024 target $1M MRR, actual $390K; hiring difficulty stated by founder | Company claim | S06 | 2024-12 |
-| CB016 | Growth levers: content, influencer marketing, paid ads, SEO; short video and newsletters "did not work"; timing credited | Company claim | S06 | not recorded |
-| CB017 | Product evolution from PDF chat to website-trained chatbot to an agent harness with executable actions | Company claim / verified as published | S07, S01 | 2023-2026 |
-| CB018 | Distribution, not technology, is the durable mechanism | Hypothesis | Derived | 2026-11-30 |
-| CB019 | No name collision with another "Chatbase"; distinct from "Chatbot Base" products | Verification note | S07 | 2026-09-30 |
+| CB001 | Demo tweet on 2023-02-04 from a 16-follower account; 1,500+ likes | Verified as reported | Unconfirmed |  | S01, S02 | 2023-02-04 |
+| CB002 | First paying customer at $10/month reported 30 minutes after the tweet | Verified as reported | Conflict; Unconfirmed | Verified as reported; conflict retained | S01, S02 | 2023-02-04 |
+| CB003 | Alternative timing "within 2 hours" retained as a rejected caliber | Verified | Rejected | Rejected caliber | S02 | not recorded |
+| CB004 | MVP built in two weeks; six-week and two-month calibers retained | Company claim | Conflict | Company claim; conflict retained | S03, S01 | not recorded |
+| CB005 | Meta issued no return offer; offer-rescinded and "chose not to stay" calibers retained | Verified as reported | Conflict; Unconfirmed | Verified as reported; conflict retained | S04, S03 | not recorded |
+| CB006 | $0 outside capital and no sales team through a claimed $8M ARR | Company claim | Supported | Company claim, multi-source corroborated | S03, S01, S04 | not recorded |
+| CB007 | Two failed courses while building the product | Verified as reported | Unconfirmed |  | S03, S01 | not recorded |
+| CB008 | O-1 visa granted 2026-04; later resident in San Francisco | Verified as reported | Unconfirmed |  | S03 | 2026-04 |
+| CB009 | $1M offer for the source code declined in month 3 | Company claim | Supported |  | S01, S03 | 2023 (month 3) |
+| CB010 | Revenue milestones from $10K MRR (2023-03) to $10M ARR (2026-05) | Company claim | Supported | Company claim, unaudited | S06, S07 | 2023-03 to 2026-05 |
+| CB011 | TrustMRR Stripe snapshot: $19.2M cumulative, $863,632 MRR, 12,424 subscriptions | Unconfirmed claim | Unconfirmed | Snapshot, not audited | S05 | 2026-07-31 |
+| CB012 | Snapshot API key expired after 2026-07-31; figures not real-time | Verified as reported | Unconfirmed |  | S05 | 2026-07-31 |
+| CB013 | 10,000+ businesses in 80+ countries; 92% retention; 18 staff at a claimed $8M ARR | Company claim | Supported |  | S06, S07 | 2025-12 |
+| CB014 | Five pricing tiers: Free / $40 / $150 / $500 / Enterprise | Company claim | Supported |  | S07 | not recorded |
+| CB015 | 2024 target $1M MRR, actual $390K; hiring difficulty stated by founder | Company claim | Supported |  | S06 | 2024-12 |
+| CB016 | Growth levers: content, influencer marketing, paid ads, SEO; short video and newsletters "did not work"; timing credited | Company claim | Supported |  | S06 | not recorded |
+| CB017 | Product evolution from PDF chat to website-trained chatbot to an agent harness with executable actions | Company claim | Supported | Company claim / verified as published | S07, S01 | 2023-2026 |
+| CB018 | Distribution, not technology, is the durable mechanism | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| CB019 | No name collision with another "Chatbase"; distinct from "Chatbot Base" products | Unconfirmed claim | Unconfirmed | Verification note | S07 | 2026-09-30 |
 
 ### Sources
 

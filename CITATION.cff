@@ -8,36 +8,39 @@ message: >-
 authors:
   - family-names: QIAN
     given-names: QIAN
-version: "1.3.1"
+version: "2.0.0"
 doi: 10.5281/zenodo.24715070
-date-released: "2026-11-30"
+date-released: "2026-12-01"
 preferred-citation:
   type: data
-  title: AI-Native Business Casebook (v1.3.1)
+  title: AI-Native Business Casebook (v2.0.0)
   authors:
     - family-names: QIAN
       given-names: QIAN
   year: 2026
-  version: "1.3.1"
-  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.1
+  version: "2.0.0"
+  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.0.0
 license: CC-BY-NC-4.0
 repository-code: https://github.com/AlfredQianQian/ai-native-business-casebook
 url: https://github.com/AlfredQianQian/ai-native-business-casebook
 abstract: >-
-  An evidence-led research collection focused on emerging AI-native ventures,
-  one-person companies (OPCs), AI-enabled professional services, and small-team
-  business models. Each case separates verified facts, company claims, and
-  analytical hypotheses, includes a falsifiability check, and is traceable to
-  numbered sources. It is a complementary research project alongside Business
-  & Investment Intelligence, which focuses on established businesses and
-  investment analysis. Both projects share an evidence-first discipline while
-  addressing different company populations and analytical questions.
+  An evidence-led research collection of AI products and businesses: the unit
+  of analysis is the AI product or business that delivers capability to a paying
+  customer (26 cases, 27 entities, 30 entity-period records), whether a venture,
+  a unit inside a listed company, or a cross-company arrangement. Organisational
+  form and AI-native/AI-enabled status are coded as variables. The collection
+  was built iteratively and its scope was widened in v1.3.1 after boundary-
+  spanning cases were added. Each case uses six controlled evidence types,
+  includes a falsifiability check, and is traceable to numbered sources. It is
+  complementary to Business & Investment Intelligence, which analyses listed
+  and established companies as a whole; the two share an evidence-first
+  discipline but differ in unit of analysis and analytical question.
 keywords:
+  - AI product
   - AI-native business
   - business case study
   - agentic operations
   - professional services
   - unit economics
   - evidence standard
-  - small teams
-  - AI startups
+  - open dataset

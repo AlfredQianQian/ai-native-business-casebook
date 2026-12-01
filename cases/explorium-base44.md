@@ -161,19 +161,19 @@ The two company statuses are deliberately kept separate. Merging them into one l
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source. Entity is noted because the case covers two companies.
 
-| ID | Entity | Claim | Evidence Type | Source | Source Date |
+| ID | Entity | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|---|
-| XB001 | Explorium | Shutdown announced 2026-11-03 | Verified | S01 / S03 | 2026-11-03/04 |
-| XB002 | Explorium | More than $127m cumulative funding | Verified as reported | S03 | 2026-11-04 |
-| XB003 | Explorium | 350,000+ registered users | Company claim — not paying customers | S09 | 2026-11-24 |
-| XB004 | Base44 | Wix acquisition announced 2025-06-18 at ~$80m initial consideration | Verified | S05 / S06 | 2025-06-18 |
-| XB005 | Base44 | Founder plus 8 employees at acquisition | Verified | S06 | 2025-06-18 |
-| XB006 | Base44 | ARR approaching $250m | Verified as Wix-reported run rate | S04 | 2026-11-10 |
-| XB007 | Base44 | Non-GAAP gross margin ~0 (Q1) to 58% (Q3) | Verified | S04 | 2026-11-10 |
-| XB008 | Base44 | Annual subscriptions >20% of new customers, September 2026 | Verified | S04 | 2026-11-10 |
-| XB009 | Base44 | $25m retention award included in initial consideration | Verified | S05 / S09 | 2025-06-18 |
-| XB010 | Wix group | Q3 GAAP net loss $13.7m — excluded from Base44 assessment | Verified | S04 | 2026-11-10 |
-| XB011 | Both | Input product vs output product is the useful comparison | Hypothesis | Derived | 2026-11-24 |
+| XB001 | Explorium | Shutdown announced 2026-11-03 | Verified | Supported |  | S01 / S03 | 2026-11-03/04 |
+| XB002 | Explorium | More than $127m cumulative funding | Verified as reported | Unconfirmed |  | S03 | 2026-11-04 |
+| XB003 | Explorium | 350,000+ registered users | Company claim | Supported | Company claim — not paying customers | S09 | 2026-11-24 |
+| XB004 | Base44 | Wix acquisition announced 2025-06-18 at ~$80m initial consideration | Verified | Supported |  | S05 / S06 | 2025-06-18 |
+| XB005 | Base44 | Founder plus 8 employees at acquisition | Verified | Supported |  | S06 | 2025-06-18 |
+| XB006 | Base44 | ARR approaching $250m | Verified as reported | Unconfirmed | Verified as Wix-reported run rate | S04 | 2026-11-10 |
+| XB007 | Base44 | Non-GAAP gross margin ~0 (Q1) to 58% (Q3) | Verified | Supported |  | S04 | 2026-11-10 |
+| XB008 | Base44 | Annual subscriptions >20% of new customers, September 2026 | Verified | Supported |  | S04 | 2026-11-10 |
+| XB009 | Base44 | $25m retention award included in initial consideration | Verified | Supported |  | S05 / S09 | 2025-06-18 |
+| XB010 | Wix group | Q3 GAAP net loss $13.7m — excluded from Base44 assessment | Verified | Supported |  | S04 | 2026-11-10 |
+| XB011 | Both | Input product vs output product is the useful comparison | Hypothesis | Supported |  | Derived | 2026-11-24 |
 
 ### Sources
 

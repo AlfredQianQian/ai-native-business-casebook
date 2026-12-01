@@ -150,26 +150,26 @@ Amplitude's public comments described June as the first team to connect a large 
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| JU001 | Founders Enzo Avigo and Ferruccio Balestreri, both formerly at Intercom | Verified as reported | S01, S05 | 2025-07-08 |
-| JU002 | Origin: Avigo could not write SQL and waited on the data team | Company claim | S01 | 2025-07-08 |
-| JU003 | Founded 2021; Y Combinator W21 | Verified as reported | S04, S06 | accessed 2026-11-30 |
-| JU004 | Approximately $2m seed led by Point Nine | Company claim, unaudited | S05 | accessed 2026-11-30 |
-| JU005 | Dealroom records $1.9m seed plus $125k YC and undisclosed s16vc | Verified as reported | S04 | accessed 2026-11-30 |
-| JU006 | Company-level analytics: adoption and renewal reported per account, not per user | Company claim | S05 | accessed 2026-11-30 |
-| JU007 | June AI, launched approximately 2023, translates natural language to GPT-4 SQL with a visible, editable query | Company claim | S03 | 2023 |
-| JU008 | Amplitude referred to LLMs generally, not GPT-4, in Q2 2025 | Verified as reported | S02 | 2025-07 |
-| JU009 | Amplitude named June as the first team to connect an LLM to product analytics | Verified as acquirer statement | S02 | 2025-07 |
-| JU010 | Shutdown announced 2025-07-08, service ceased 2025-08-08, team joined Amplitude | Verified | S01, S02 | 2025-07-08 |
-| JU011 | Acqui-hire of people rather than product; consideration undisclosed | Verified as reported | S01, S02 | 2025-07-08 |
-| JU012 | More than 1,000 startups onboarded by the team over five years | Company claim | S01 | 2025-07-08 |
-| JU013 | Conflicting profitability statements: "close to profitable" and "from zero to profitable" | Company claim, conflicting | S01, S05 | 2025-07-08 |
-| JU014 | Team size conflict: 2–10 on LinkedIn, 14 in Crustdata, about 8 in the shutdown letter | Verified as conflicting reports | S01, S05, S06 | 2025-07-08 / accessed 2026-11-30 |
-| JU015 | Revenue undisclosed; LeadIQ estimate of $1m–$10m unconfirmed and not adopted | Verified as disclosure gap | S05, S07 | accessed 2026-11-30 |
-| JU016 | G2 4.9 and "Twilio Segment fastest-growing app" lack primary sources | Verified as disclosure gap | S07 | 2026-11-30 |
-| JU017 | Narrow company-level unit of analysis and community distribution, not text-to-SQL, were the durable assets | Hypothesis | Derived | 2026-11-30 |
-| JU018 | Amplitude stated its Made Easy direction drew partly on June | Verified as acquirer statement | S02 | 2025-07 |
+| JU001 | Founders Enzo Avigo and Ferruccio Balestreri, both formerly at Intercom | Verified as reported | Unconfirmed |  | S01, S05 | 2025-07-08 |
+| JU002 | Origin: Avigo could not write SQL and waited on the data team | Company claim | Supported |  | S01 | 2025-07-08 |
+| JU003 | Founded 2021; Y Combinator W21 | Verified as reported | Unconfirmed |  | S04, S06 | accessed 2026-11-30 |
+| JU004 | Approximately $2m seed led by Point Nine | Company claim | Supported | Company claim, unaudited | S05 | accessed 2026-11-30 |
+| JU005 | Dealroom records $1.9m seed plus $125k YC and undisclosed s16vc | Verified as reported | Unconfirmed |  | S04 | accessed 2026-11-30 |
+| JU006 | Company-level analytics: adoption and renewal reported per account, not per user | Company claim | Supported |  | S05 | accessed 2026-11-30 |
+| JU007 | June AI, launched approximately 2023, translates natural language to GPT-4 SQL with a visible, editable query | Company claim | Supported |  | S03 | 2023 |
+| JU008 | Amplitude referred to LLMs generally, not GPT-4, in Q2 2025 | Verified as reported | Unconfirmed |  | S02 | 2025-07 |
+| JU009 | Amplitude named June as the first team to connect an LLM to product analytics | Verified as reported | Unconfirmed | Verified as acquirer statement | S02 | 2025-07 |
+| JU010 | Shutdown announced 2025-07-08, service ceased 2025-08-08, team joined Amplitude | Verified | Supported |  | S01, S02 | 2025-07-08 |
+| JU011 | Acqui-hire of people rather than product; consideration undisclosed | Verified as reported | Unconfirmed |  | S01, S02 | 2025-07-08 |
+| JU012 | More than 1,000 startups onboarded by the team over five years | Company claim | Supported |  | S01 | 2025-07-08 |
+| JU013 | Conflicting profitability statements: "close to profitable" and "from zero to profitable" | Company claim | Conflict | Company claim, conflicting | S01, S05 | 2025-07-08 |
+| JU014 | Team size conflict: 2–10 on LinkedIn, 14 in Crustdata, about 8 in the shutdown letter | Verified as reported | Conflict; Unconfirmed | Verified as conflicting reports | S01, S05, S06 | 2025-07-08 / accessed 2026-11-30 |
+| JU015 | Revenue undisclosed; LeadIQ estimate of $1m–$10m unconfirmed and not adopted | Verified as reported | Evidence gap; Unconfirmed | Verified as disclosure gap | S05, S07 | accessed 2026-11-30 |
+| JU016 | G2 4.9 and "Twilio Segment fastest-growing app" lack primary sources | Verified as reported | Evidence gap; Unconfirmed | Verified as disclosure gap | S07 | 2026-11-30 |
+| JU017 | Narrow company-level unit of analysis and community distribution, not text-to-SQL, were the durable assets | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| JU018 | Amplitude stated its Made Easy direction drew partly on June | Verified as reported | Unconfirmed | Verified as acquirer statement | S02 | 2025-07 |
 
 ### Sources
 

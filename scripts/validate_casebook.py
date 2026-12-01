@@ -12,6 +12,8 @@ Checks:
   - INDEX.md / README.md relative links resolve
   - each case has Quick Reference, Evidence Register and numbered Sources
   - Claim IDs are unique; register -> source and source -> claim mappings resolve
+  - Evidence Type is a controlled vocabulary; Evidence Status is controlled
+  - pricing dimension no longer contains 'not-disclosed' (moved to evidence_gaps)
   - DATASET.dataset_version matches CITATION.cff version and README Status line;
     CFF spec version is pinned to 1.2.0 and CFF type values are valid for the schema
   - date fields are complete YYYY-MM-DD values and agree across DATASET.json,
@@ -30,6 +32,14 @@ errors = []
 
 SOURCE_ID = r"S\d{2,}"          # S01, S10, S100 ...
 CLAIM_ID = r"[A-Z]{1,2}\d{3}"   # G001, B012, XB011 ...
+
+# Controlled vocabularies introduced in v2.0.0. Evidence Type has exactly six
+# lawful values; Evidence Status values are '; '-separated and may combine.
+EVIDENCE_TYPES = {
+    "Verified", "Company claim", "Verified as reported",
+    "Third-party estimate", "Unconfirmed claim", "Hypothesis",
+}
+EVIDENCE_STATUSES = {"Supported", "Conflict", "Rejected", "Evidence gap", "Unconfirmed"}
 
 
 def err(message):
@@ -59,10 +69,12 @@ def parse_taxonomy():
 
 
 def check_dimensions(values, where, vocab):
-    """Require every taxonomy dimension to be present."""
+    """Require every taxonomy dimension, except pricing which may be absent
+    when no public mechanism exists (recorded instead in evidence_gaps)."""
     if not isinstance(values, dict):
         return
-    missing = sorted(set(vocab) - set(values))
+    required = set(vocab) - {"pricing"}
+    missing = sorted(required - set(values))
     if missing:
         err(f"{where}: missing classification dimensions {missing}")
 
@@ -146,6 +158,11 @@ def check_entity(case_id, entity, vocab):
     else:
         flat = flatten_object(entity["classification"], f"{where}.classification", vocab,
                               require_arrays=True)
+
+    # If pricing has no public value, an evidence_gaps entry must say so.
+    has_pricing = bool(flat.get("pricing"))
+    if not has_pricing and not entity.get("evidence_gaps", {}).get("pricing"):
+        err(f"{where}: pricing is empty but evidence_gaps.pricing is not recorded")
 
     history = entity.get("classification_history", [])
     if not history:
@@ -281,8 +298,8 @@ def check_case(path, vocab):
 
     claim_ids = []
     in_register = False
-    register_rows = []   # (cells, source_column_index)
-    source_idx = None
+    register_rows = []   # (cells, source_column_index, type_index, status_index)
+    source_idx = type_idx = status_idx = None
     for line in text.splitlines():
         if line.startswith("### Evidence Register"):
             in_register = True
@@ -298,12 +315,20 @@ def check_case(path, vocab):
                     source_idx = cells.index("Source")
                 else:
                     err(f"{name}: Evidence Register has no Source column")
+                if "Evidence Type" in cells:
+                    type_idx = cells.index("Evidence Type")
+                else:
+                    err(f"{name}: Evidence Register has no Evidence Type column")
+                if "Evidence Status" in cells:
+                    status_idx = cells.index("Evidence Status")
+                else:
+                    err(f"{name}: Evidence Register has no Evidence Status column")
                 continue
             if set("".join(cells)) <= set("-: "):
                 continue
             if re.fullmatch(CLAIM_ID, cells[0]):
                 claim_ids.append(cells[0])
-                register_rows.append((cells, source_idx))
+                register_rows.append((cells, source_idx, type_idx, status_idx))
 
     if not claim_ids:
         err(f"{name}: Evidence Register has no claim IDs")
@@ -317,11 +342,24 @@ def check_case(path, vocab):
 
     # Only inspect the Source column: claim text may contain tokens such as
     # "YC S26" that look like a source ID but are not.
-    for cells, idx in register_rows:
+    for cells, idx, tidx, sidx in register_rows:
+        cid = cells[0]
         source_cell = cells[idx] if idx is not None and idx < len(cells) else ""
         for ref in set(re.findall(r"\b" + SOURCE_ID + r"\b", source_cell)):
             if ref not in source_defs:
                 err(f"{name}: register references undefined source {ref}")
+
+        # Evidence Type must be a controlled value; free text is a migration error.
+        etype = cells[tidx] if tidx is not None and tidx < len(cells) else ""
+        if etype not in EVIDENCE_TYPES:
+            err(f"{name} {cid}: Evidence Type '{etype}' is not in the controlled vocabulary "
+                f"{sorted(EVIDENCE_TYPES)}")
+
+        # Evidence Status is a '; '-separated list of controlled values.
+        status_cell = cells[sidx] if sidx is not None and sidx < len(cells) else ""
+        for st in [s.strip() for s in status_cell.split(";") if s.strip()]:
+            if st not in EVIDENCE_STATUSES:
+                err(f"{name} {cid}: Evidence Status '{st}' is not in {sorted(EVIDENCE_STATUSES)}")
 
     id_set = set(claim_ids)
     for line in text.splitlines():
@@ -388,6 +426,12 @@ def main():
             err(f"{cid}: no entities defined")
         for entity in entities:
             entity_flat = check_entity(cid, entity, vocab)
+            # 'not-disclosed' is an evidence state, not a pricing mechanism.
+            for pricing in [entity.get("classification", {}).get("pricing", [])]:
+                for value in (pricing if isinstance(pricing, list) else [pricing]):
+                    if value == "not-disclosed":
+                        err(f"{cid}/{entity.get('name', '?')}: 'not-disclosed' must not appear in "
+                            f"pricing; record it in evidence_gaps instead")
             for dim in vocab:
                 entity_union[dim].update(entity_flat[dim])
         for dim in vocab:

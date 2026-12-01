@@ -168,36 +168,36 @@ No rival took the customer list. Customers left because a model API did the work
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| UB001 | Founded 2013 in Lisbon; first Portuguese company in Y Combinator (W14) | Verified as reported | S05 | 2026-10-16 |
-| UB002 | Five founders at formation; Vasco Pedro as CEO | Verified as reported | S05 | 2026-10-16 |
-| UB003 | Founder age not disclosed | Disclosure gap | S07 | 2026-10-18 |
-| UB004 | About $91m cumulative funding, incl. $23m Series B (2018) and $60m Series C (2019, Point72-led) | Verified as reported | S05 | 2026-10-16 |
-| UB005 | Alternative funding figure "over $100m" | Unconfirmed — conflicting | S02 | 2026-07 |
-| UB006 | COMET open-source quality metric adopted as an industry standard | Verified as published | S05 | 2026-10-16 |
-| UB007 | TowerLLM claimed to outperform GPT-4o | Company claim | S05 | 2026-10-16 |
-| UB008 | 55,000 freelance translators at peak | Company claim | S05 | 2026-10-16 |
-| UB009 | Product is a plugin embedded in Zendesk / Salesforce / Intercom with per-segment MT Score routing | Verified as published | S07 | 2026-10-18 |
-| UB010 | Customers Booking.com, Microsoft, easyJet; one account adds Facebook / Oculus | Verified as reported | S05 | 2026-10-16 |
-| UB011 | 2023 prediction: human involvement in translation to fall from 95% to zero in three years | Verified as reported statement | S06 | 2023 |
-| UB012 | Revenue about €15.7m (2024-06) to €8.541m (2025-06), −45.6% | Verified as reported (court files via press) | S01 | 2026-01-08 |
-| UB013 | Customer count "nearly halved" over the same period | Verified as reported | S02 | 2026-07 |
-| UB014 | Peak valuation about €300m (2025) | Verified as reported | S01 | 2026-01-08 |
-| UB015 | Sold to TransPerfect 2025-08-22 at an undisclosed, "relatively low" price; Pedro stayed for integration | Verified as reported | S04 | 2025-08-22 |
-| UB016 | Buenavista €12.75m *pauliana* claim filed 2025-12, outcome not located | Verified as reported | S07 | 2026-10-18 |
-| UB017 | Lisbon court declared bankruptcy 2026-03-10 | Verified as reported | S02 | 2026-03-10 |
-| UB018 | Liquidation approved 2026-07; debt €15.5m | Verified as reported | S03 | 2026-07-02 |
-| UB019 | Creditor count conflict: about 36 (Lusa / AMAN) versus 31 (other court transcription) | Unconfirmed — conflicting | S03 / S07 | 2026-07-02 |
-| UB020 | "I am defeated by Artificial Intelligence" — founder statement reported in court coverage | Verified as reported | S02 | 2026-07 |
-| UB021 | No full-time employees remained at liquidation; four quarters of negative EBITDA; SVB-linked debt | Verified as reported | S01 / S02 | 2026-07 |
-| UB022 | Value capture was a rent on the gap between MT quality and enterprise trust; the gap closed | Hypothesis | Derived | 2026-11-30 |
-| UB023 | COMET helped accelerate the commoditisation the business depended on | Hypothesis | Derived | 2026-11-30 |
-| UB024 | Creditors' committee proposed by Iberis Bluetech Fund II and III with claims of €4.2m and €7.2m | Verified as reported | S03 | 2026-07-02 |
-| UB025 | Wuessen held €2.4m claim and a pledge over a Unbabel bank account; contested committee and IAPMEI status | Verified as reported | S03 | 2026-07-02 |
-| UB026 | IAPMEI listed as preferential creditor on the 31-creditor list | Verified as reported | S03 | 2026-07-02 |
-| UB027 | €14.1m RRP grant received; certified spend short, about €1.3m to return | Verified as reported | S03 | 2026-07-02 |
-| UB028 | Buenavista was not a creditor per Wuessen; insolvency practitioner recognised its claim | Verified as reported | S03 | 2026-07-02 |
+| UB001 | Founded 2013 in Lisbon; first Portuguese company in Y Combinator (W14) | Verified as reported | Unconfirmed |  | S05 | 2026-10-16 |
+| UB002 | Five founders at formation; Vasco Pedro as CEO | Verified as reported | Unconfirmed |  | S05 | 2026-10-16 |
+| UB003 | Founder age not disclosed | Unconfirmed claim | Evidence gap; Unconfirmed | Disclosure gap | S07 | 2026-10-18 |
+| UB004 | About $91m cumulative funding, incl. $23m Series B (2018) and $60m Series C (2019, Point72-led) | Verified as reported | Unconfirmed |  | S05 | 2026-10-16 |
+| UB005 | Alternative funding figure "over $100m" | Unconfirmed claim | Conflict; Unconfirmed | Unconfirmed — conflicting | S02 | 2026-07 |
+| UB006 | COMET open-source quality metric adopted as an industry standard | Verified | Supported | Verified as published | S05 | 2026-10-16 |
+| UB007 | TowerLLM claimed to outperform GPT-4o | Company claim | Supported |  | S05 | 2026-10-16 |
+| UB008 | 55,000 freelance translators at peak | Company claim | Supported |  | S05 | 2026-10-16 |
+| UB009 | Product is a plugin embedded in Zendesk / Salesforce / Intercom with per-segment MT Score routing | Verified | Supported | Verified as published | S07 | 2026-10-18 |
+| UB010 | Customers Booking.com, Microsoft, easyJet; one account adds Facebook / Oculus | Verified as reported | Unconfirmed |  | S05 | 2026-10-16 |
+| UB011 | 2023 prediction: human involvement in translation to fall from 95% to zero in three years | Verified as reported | Unconfirmed | Verified as reported statement | S06 | 2023 |
+| UB012 | Revenue about €15.7m (2024-06) to €8.541m (2025-06), −45.6% | Verified as reported | Unconfirmed | Verified as reported (court files via press) | S01 | 2026-01-08 |
+| UB013 | Customer count "nearly halved" over the same period | Verified as reported | Unconfirmed |  | S02 | 2026-07 |
+| UB014 | Peak valuation about €300m (2025) | Verified as reported | Unconfirmed |  | S01 | 2026-01-08 |
+| UB015 | Sold to TransPerfect 2025-08-22 at an undisclosed, "relatively low" price; Pedro stayed for integration | Verified as reported | Unconfirmed |  | S04 | 2025-08-22 |
+| UB016 | Buenavista €12.75m *pauliana* claim filed 2025-12, outcome not located | Verified as reported | Unconfirmed |  | S07 | 2026-10-18 |
+| UB017 | Lisbon court declared bankruptcy 2026-03-10 | Verified as reported | Unconfirmed |  | S02 | 2026-03-10 |
+| UB018 | Liquidation approved 2026-07; debt €15.5m | Verified as reported | Unconfirmed |  | S03 | 2026-07-02 |
+| UB019 | Creditor count conflict: about 36 (Lusa / AMAN) versus 31 (other court transcription) | Unconfirmed claim | Conflict; Unconfirmed | Unconfirmed — conflicting | S03 / S07 | 2026-07-02 |
+| UB020 | "I am defeated by Artificial Intelligence" — founder statement reported in court coverage | Verified as reported | Unconfirmed |  | S02 | 2026-07 |
+| UB021 | No full-time employees remained at liquidation; four quarters of negative EBITDA; SVB-linked debt | Verified as reported | Unconfirmed |  | S01 / S02 | 2026-07 |
+| UB022 | Value capture was a rent on the gap between MT quality and enterprise trust; the gap closed | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| UB023 | COMET helped accelerate the commoditisation the business depended on | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| UB024 | Creditors' committee proposed by Iberis Bluetech Fund II and III with claims of €4.2m and €7.2m | Verified as reported | Unconfirmed |  | S03 | 2026-07-02 |
+| UB025 | Wuessen held €2.4m claim and a pledge over a Unbabel bank account; contested committee and IAPMEI status | Verified as reported | Unconfirmed |  | S03 | 2026-07-02 |
+| UB026 | IAPMEI listed as preferential creditor on the 31-creditor list | Verified as reported | Unconfirmed |  | S03 | 2026-07-02 |
+| UB027 | €14.1m RRP grant received; certified spend short, about €1.3m to return | Verified as reported | Unconfirmed |  | S03 | 2026-07-02 |
+| UB028 | Buenavista was not a creditor per Wuessen; insolvency practitioner recognised its claim | Verified as reported | Unconfirmed |  | S03 | 2026-07-02 |
 
 ### Sources
 

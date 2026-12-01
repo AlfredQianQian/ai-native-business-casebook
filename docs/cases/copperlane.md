@@ -163,23 +163,23 @@ Penny handles the document work: reading statements and returns, checking them, 
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| CP001 | $4.1m seed closed June 2026, TQ Ventures lead | Verified as reported | S04, S05 | 2026-06 |
-| CP002 | Per-origination cost: $11,800 (YC launch) vs ~$12,000 (company blog), both retained | Verified as reported conflict | S01, S04 | 2026 |
-| CP003 | ~4 hours of document review compressed to minutes; 25× efficiency claimed | Company claim | S01, S04 | 2026 |
-| CP004 | Founders Athan Zhang (Princeton CS, ex-Five Rings) and Brianna Lin (Penn M&T, ex-trader) | Verified as reported | S03, S07 | 2026 |
-| CP005 | YC W26; first company from an in-batch YC merger, as reported | Verified as reported | S02, S03, S07 | 2026 |
-| CP006 | Team of two at the YC page snapshot | Verified | S02 | 2026 |
-| CP007 | Headquarters: San Francisco vs Mountain View | Verified as reported conflict | S02, S08 | 2026 |
-| CP008 | Seed participant lists differ across company blog, FinSMEs/VC Tavern and Dealroom | Verified as reported conflict | S04, S05, S06 | 2026 |
-| CP009 | Penny workflow: read bank statements/tax returns/credit reports, verify, chase, draft explanation letter, hand off clean file | Company claim | S01, S03 | 2026 |
-| CP010 | Early embedding with a lender processing tens of billions in annual volume | Company claim | S03 | 2026 |
-| CP011 | Market context: ~8m US mortgages/year and $2tn+ vs $2.4tn (company blog) | Verified as reported sector context | S01, S04 | 2026 |
-| CP012 | ARR/MRR not disclosed; founder ages not disclosed | Verified as reported | S02, S07 | 2026 |
-| CP013 | Human-in-the-loop; final approval by the human loan officer | Verified as reported | S01, S03 | 2026 |
-| CP014 | Domain knowledge and system placement, not the model, are the stated barriers | Hypothesis | Derived | 2026-11-30 |
-| CP015 | The unit economics are an AI-inference-cost vs loan-officer-wage scissors gap | Hypothesis | Derived | 2026-11-30 |
+| CP001 | $4.1m seed closed June 2026, TQ Ventures lead | Verified as reported | Unconfirmed |  | S04, S05 | 2026-06 |
+| CP002 | Per-origination cost: $11,800 (YC launch) vs ~$12,000 (company blog), both retained | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict | S01, S04 | 2026 |
+| CP003 | ~4 hours of document review compressed to minutes; 25× efficiency claimed | Company claim | Supported |  | S01, S04 | 2026 |
+| CP004 | Founders Athan Zhang (Princeton CS, ex-Five Rings) and Brianna Lin (Penn M&T, ex-trader) | Verified as reported | Unconfirmed |  | S03, S07 | 2026 |
+| CP005 | YC W26; first company from an in-batch YC merger, as reported | Verified as reported | Unconfirmed |  | S02, S03, S07 | 2026 |
+| CP006 | Team of two at the YC page snapshot | Verified | Supported |  | S02 | 2026 |
+| CP007 | Headquarters: San Francisco vs Mountain View | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict | S02, S08 | 2026 |
+| CP008 | Seed participant lists differ across company blog, FinSMEs/VC Tavern and Dealroom | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict | S04, S05, S06 | 2026 |
+| CP009 | Penny workflow: read bank statements/tax returns/credit reports, verify, chase, draft explanation letter, hand off clean file | Company claim | Supported |  | S01, S03 | 2026 |
+| CP010 | Early embedding with a lender processing tens of billions in annual volume | Company claim | Supported |  | S03 | 2026 |
+| CP011 | Market context: ~8m US mortgages/year and $2tn+ vs $2.4tn (company blog) | Verified as reported | Unconfirmed | Verified as reported sector context | S01, S04 | 2026 |
+| CP012 | ARR/MRR not disclosed; founder ages not disclosed | Verified as reported | Unconfirmed |  | S02, S07 | 2026 |
+| CP013 | Human-in-the-loop; final approval by the human loan officer | Verified as reported | Unconfirmed |  | S01, S03 | 2026 |
+| CP014 | Domain knowledge and system placement, not the model, are the stated barriers | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| CP015 | The unit economics are an AI-inference-cost vs loan-officer-wage scissors gap | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

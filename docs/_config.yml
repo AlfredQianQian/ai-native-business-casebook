@@ -2,18 +2,18 @@
 # GitHub Pages configuration — project site served from /docs
 # Site URL: https://alfredqianqian.github.io/ai-native-business-casebook/
 title: AI-Native Business Casebook
-description: Evidence-led research on AI-native startups, one-person companies, and small-team business models — verified facts, company claims, and analytical hypotheses kept separate.
+description: Evidence-led research on AI products and businesses — six controlled evidence types kept separate and enforced by CI.
 author:
   name: QIAN QIAN
   alternate_name: Alfred
-version: "1.2.1"
+version: "2.0.0"
 keywords:
+  - AI product
   - AI-native business
-  - one-person company
   - agentic operations
   - business case study
   - evidence standard
-  - llms.txt
+  - open dataset
 theme: jekyll-theme-minimal
 baseurl: "/ai-native-business-casebook"
 url: "https://alfredqianqian.github.io"

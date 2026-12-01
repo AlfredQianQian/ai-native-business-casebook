@@ -161,24 +161,24 @@ Corgi's application layer replaces the document-and-judgement back office with L
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| CG001 | Founded 2024 in YC Summer batch; founders Nico Laqua and Emily Yuan | Verified as reported | S03, S08 | 2024 |
-| CG002 | ~$35m acquisition of a licensed legacy insurer; ~18 months of regulatory approval | Verified as reported | S03, S08 | 2024–2025 |
-| CG003 | 49-state full-stack underwriting licence plus captive reinsurer; July 2025 vs "late 2025" accounts retained | Verified as reported conflict | S04, S07, S03 | 2025 |
-| CG004 | ARR ~$6m (2025-05) rising to $40m+ by end-2025 | Company claim, unaudited | S02 | 2025 |
-| CG005 | ~40% month-over-month growth | Company/investor claim | S02 | 2025 |
-| CG006 | Churn: "zero churn" vs "sub-1%", both retained | Verified as reported conflict | S02, S03 | 2025 |
-| CG007 | 40,000+ startup customers across 49 states; precise figure unconfirmed | Company claim, unconfirmed | S08 | 2026 |
-| CG008 | $108m total funding (Seed + Series A); Kindred Ventures, YC, Contrary, Oliver Jung, SV Angel reported | Verified as reported | S04, S05, S06 | 2025 |
-| CG009 | ~$6.3bn valuation from a single source | Unconfirmed | S03 | 2025 |
-| CG010 | Headcount ~70 vs ~100+, conflicting and unconfirmed | Verified as reported conflict, unconfirmed | S03 | 2025–2026 |
-| CG011 | Under-10-minute quote and same-day bind; modular coverage tiers | Company claim | S01 | 2026 |
-| CG012 | AI Liability / AI Malpractice covering hallucination, bias, training data and agentic action; ISO exclusion context | Company claim | S01, S03 | 2026 |
-| CG013 | AI agents replace underwriting, claims, policy administration and risk assessment; contracts treated as software | Company claim | S03, S08 | 2025 |
-| CG014 | Carrier rather than broker structure | Verified as reported | S02, S03 | 2025 |
-| CG015 | Licence, capital and data flywheel — not the model — are the barriers | Hypothesis | Derived | 2026-11-30 |
-| CG016 | Regulation and capital are both the moat and the growth ceiling | Hypothesis | Derived | 2026-11-30 |
+| CG001 | Founded 2024 in YC Summer batch; founders Nico Laqua and Emily Yuan | Verified as reported | Unconfirmed |  | S03, S08 | 2024 |
+| CG002 | ~$35m acquisition of a licensed legacy insurer; ~18 months of regulatory approval | Verified as reported | Unconfirmed |  | S03, S08 | 2024–2025 |
+| CG003 | 49-state full-stack underwriting licence plus captive reinsurer; July 2025 vs "late 2025" accounts retained | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict | S04, S07, S03 | 2025 |
+| CG004 | ARR ~$6m (2025-05) rising to $40m+ by end-2025 | Company claim | Supported | Company claim, unaudited | S02 | 2025 |
+| CG005 | ~40% month-over-month growth | Company claim | Supported | Company/investor claim | S02 | 2025 |
+| CG006 | Churn: "zero churn" vs "sub-1%", both retained | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict | S02, S03 | 2025 |
+| CG007 | 40,000+ startup customers across 49 states; precise figure unconfirmed | Company claim | Supported | Company claim, unconfirmed | S08 | 2026 |
+| CG008 | $108m total funding (Seed + Series A); Kindred Ventures, YC, Contrary, Oliver Jung, SV Angel reported | Verified as reported | Unconfirmed |  | S04, S05, S06 | 2025 |
+| CG009 | ~$6.3bn valuation from a single source | Unconfirmed claim | Unconfirmed | Unconfirmed | S03 | 2025 |
+| CG010 | Headcount ~70 vs ~100+, conflicting and unconfirmed | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict, unconfirmed | S03 | 2025–2026 |
+| CG011 | Under-10-minute quote and same-day bind; modular coverage tiers | Company claim | Supported |  | S01 | 2026 |
+| CG012 | AI Liability / AI Malpractice covering hallucination, bias, training data and agentic action; ISO exclusion context | Company claim | Supported |  | S01, S03 | 2026 |
+| CG013 | AI agents replace underwriting, claims, policy administration and risk assessment; contracts treated as software | Company claim | Supported |  | S03, S08 | 2025 |
+| CG014 | Carrier rather than broker structure | Verified as reported | Unconfirmed |  | S02, S03 | 2025 |
+| CG015 | Licence, capital and data flywheel — not the model — are the barriers | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| CG016 | Regulation and capital are both the moat and the growth ceiling | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

@@ -56,7 +56,8 @@ The case-level `classification` is a convenience union of all entities in that c
 | `usage-based` | Credits, calls, or metered consumption |
 | `outcome-based` | Task, role, or result based |
 | `transaction-based` | Fee tied to a transaction or processed value |
-| `not-disclosed` | No reliable public price available |
+
+Unreported pricing is **not** a value of this dimension. When no reliable public pricing mechanism exists, the `pricing` dimension is omitted from that entity's current classification and the absence is recorded in `evidence_gaps.pricing` in `DATASET.json`. `not-disclosed` was removed in v2.0.0.
 
 ## 5. Customer Type (`customer_type`)
 
@@ -101,27 +102,27 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 | Case / entity | AI position | Business model | Human relationship | Pricing | Customer | Deliverable | Value capture |
 |---|---|---|---|---|---|---|---|
 | Gradient | `back-office` | `ai-native-service` | `human-led` | `subscription` | `smb` | `completed-work` | `professional-augmentation` |
-| Billow — launch | `workflow` | `ai-tooling` | `human-supervised` | `not-disclosed` | `professional-firm` | `completed-work` | `workflow-automation` |
+| Billow — launch | `workflow` | `ai-tooling` | `human-supervised` | — | `professional-firm` | `completed-work` | `workflow-automation` |
 | Billow — current | `workflow` + `front-office` | `ai-tooling` + `ai-native-service` | `human-supervised` | `subscription` | `professional-firm`, `smb` | `completed-work` | `workflow-automation` |
-| Enjamb — launch | `connection-layer` | `ai-tooling` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` | `knowledge-data-infrastructure` |
-| Enjamb — current | `data-infrastructure` | `ai-tooling`¹ | `human-supervised` | `not-disclosed` | `research-lab` | `data` | `knowledge-data-infrastructure` |
+| Enjamb — launch | `connection-layer` | `ai-tooling` | `human-supervised` | — | `enterprise` | `completed-work` | `knowledge-data-infrastructure` |
+| Enjamb — current | `data-infrastructure` | `ai-tooling`¹ | `human-supervised` | — | `research-lab` | `data` | `knowledge-data-infrastructure` |
 | Explorium | `data-infrastructure` | `usage-based-platform` | `human-supervised` | `usage-based` | `enterprise` | `data` | `decision-input` |
 | Base44 | `application-delivery` | `subscription` | `human-led` | `subscription`, `usage-based` | `smb`, `individual` | `software` | `application-delivery` |
 | Evos | `execution-layer` | `outcome-based-service` | `graded-autonomy` | `outcome-based` | `smb` | `outcome` | `operational-outcome` |
-| Jasper — launch | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `software` | `borrowed-capability-arbitrage`² |
-| Jasper — current | `workflow` | `ai-enabled-service` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` | `workflow-automation` |
+| Jasper — launch | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `software` | `borrowed-capability-arbitrage`³ |
+| Jasper — current | `workflow` | `ai-enabled-service` | `human-supervised` | — | `enterprise` | `completed-work` | `workflow-automation` |
 | Coconote | `front-office` | `subscription` | `human-led` | `subscription` | `individual` | `completed-work` | `workflow-completion` |
-| Bindwell | `back-office` | `ai-tooling`² | `human-supervised` | `not-disclosed` | `enterprise` | `data` | `ip-licensing` |
-| Light Anchor | `execution-layer` | `ai-native-service` | `human-supervised` | `not-disclosed` | `smb` | `completed-work` | `shared-operating-platform` |
-| Unbabel | `workflow` | `ai-enabled-service` | `human-supervised` | `not-disclosed` | `enterprise` | `completed-work` | `borrowed-capability-arbitrage` |
+| Bindwell | `back-office` | `ai-tooling`² | `human-supervised` | — | `enterprise` | `data` | `ip-licensing` |
+| Light Anchor | `execution-layer` | `ai-native-service` | `human-supervised` | — | `smb` | `completed-work` | `shared-operating-platform` |
+| Unbabel | `workflow` | `ai-enabled-service` | `human-supervised` | — | `enterprise` | `completed-work` | `borrowed-capability-arbitrage` |
 | EidonAI | `data-infrastructure` | `usage-based-platform` | `human-supervised` | `usage-based` | `research-lab` | `data` | `knowledge-data-infrastructure` |
 | Fish Audio | `application-delivery` | `usage-based-platform`, `subscription` | `human-supervised` | `usage-based`, `subscription` | `individual`, `enterprise` | `software` | `application-delivery` |
-| Copperlane | `workflow`, `back-office` | `ai-native-service` | `human-supervised` | `not-disclosed` | `professional-firm` | `completed-work` | `workflow-automation` |
-| Corgi | `end-to-end`, `execution-layer` | `ai-native-service` | `human-supervised` | `not-disclosed` | `smb` | `outcome` | `operational-outcome` |
+| Copperlane | `workflow`, `back-office` | `ai-native-service` | `human-supervised` | — | `professional-firm` | `completed-work` | `workflow-automation` |
+| Corgi | `end-to-end`, `execution-layer` | `ai-native-service` | `human-supervised` | — | `smb` | `outcome` | `operational-outcome` |
 | doola | `connection-layer`, `workflow` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `completed-work` | `workflow-completion` |
 | June | `front-office` | `subscription` | `human-led` | `subscription` | `smb`, `enterprise` | `decision` | `decision-input` |
 | Arena | `data-infrastructure` | `usage-based-platform` | `human-led` | `usage-based` | `enterprise`, `research-lab` | `decision` | `decision-input` |
-| Bizmark | `execution-layer` | `ai-native-service` | `human-supervised` | `not-disclosed` | `smb` | `completed-work` | `workflow-automation` |
+| Bizmark | `execution-layer` | `ai-native-service` | `human-supervised` | — | `smb` | `completed-work` | `workflow-automation` |
 | Chatbase | `front-office` | `subscription` | `human-supervised` | `subscription` | `smb` | `software` | `application-delivery` |
 | Higgsfield | `application-delivery` | `subscription`, `usage-based-platform` | `human-led` | `subscription`, `usage-based` | `individual`, `enterprise` | `software` | `application-delivery` |
 | Polsia | `end-to-end` | `subscription` | `human-supervised` | `subscription` | `individual`, `smb` | `completed-work` | `workflow-completion` |
@@ -131,11 +132,11 @@ Added in v0.3.0. This dimension asks **where the money is actually made**, not w
 | Fathom AI | `workflow` | `subscription` | `human-supervised` | `subscription` | `smb`, `individual` | `completed-work` | `workflow-completion` |
 | Naive | `connection-layer` | `usage-based-platform` | `human-supervised` | `usage-based` | `individual`, `smb` | `software` | `application-delivery` |
 
+¹ Enjamb's current revenue model is **not disclosed**. `ai-tooling` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. The `usage-based-platform` label was removed in v0.2.1 to avoid implying an undisclosed billing model. Authoritative records are in `DATASET.json`: `classification` for the current state and `classification_history` for the dated launch/current comparison.
+
 ² Bindwell's `ai-tooling` describes the internal product shape (Foldwell / PLAPT / APPT); billing is **not disclosed** and revenue is expected from IP licensing, not tool sales. It does not imply a verified subscription or usage model.
 
 ³ Jasper's launch-era value capture is recorded as `borrowed-capability-arbitrage` because the reported gross margin came from a temporary gap between model capability and user proficiency, not from a proprietary asset. The current value capture moves to governance/workflow. See `cases/jasper.md`.
-
-¹ Enjamb's current revenue model is **not disclosed**. `ai-tooling` describes the product shape (data, environments, evals, custom models), not a verified billing mechanism. The `usage-based-platform` label was removed in v0.2.1 to avoid implying an undisclosed billing model. Authoritative records are in `DATASET.json`: `classification` for the current state and `classification_history` for the dated launch/current comparison.
 
 ## Rules for use
 

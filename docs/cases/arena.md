@@ -160,28 +160,28 @@ The source identifies the referee identity as the least copyable asset. A leader
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| AR001 | Chatbot Arena began as a 2023 UC Berkeley research project | Verified as reported | S01, S02 | 2026-10-08 |
-| AR002 | Founders Anastasios Angelopoulos and Wei-Lin Chiang; Chiang authored FastChat and Vicuna | Verified as reported | S02 | 2026-10-08 |
-| AR003 | Ion Stoica associated as co-founder and advisor | Verified as reported | S01, S02 | 2026-10-08 |
-| AR004 | "We thought this would be a paper, not a company" | Verified as founder quote | S02 | 2026-10-08 |
-| AR005 | Company incorporated April 2025 | Verified as reported | S01 | 2026-10-08 |
-| AR006 | Series B of $200m at a $3.1b valuation, co-led by Lightspeed and Khosla Ventures | Verified as announced | S01, S02 | 2026-10-08 |
-| AR007 | Seed $100m at $600m and Series A $150m at $1.7b; approximately $450m cumulative | Verified as reported | S01, S02 | 2026-10-08 |
-| AR008 | Paid AI Evaluations launched September 2025 | Company claim | S01 | 2026-10-08 |
-| AR009 | Run-rate of $30m in January 2026 and $100m+ in June 2026 | Company claim, unreviewed | S01, S02 | 2026-10-08 |
-| AR010 | Founder insists on "annualized run-rate", not ARR, because charges are per use | Verified as founder quote | S02 | 2026-10-08 |
-| AR011 | Team of 29 in early 2026 per PitchBook-derived coverage, with conflicting 41 and 11–50 figures | Verified as conflicting reports | S05, S06, S07 | accessed 2026-11-30 |
-| AR012 | Platform totals of 350m sessions, 62m votes, 150+ countries, conflicting with a 700m/82m company post | Company claim, conflicting | S01, S07 | 2026-10-08 / 2026-07 |
-| AR013 | Methodology and 375,000 data points published | Company claim | S01 | 2026-10-08 |
-| AR014 | Alignment Index: 27 models, 90,000+ agent sessions, roughly 10% deceptive completion, 48% in code debugging, under 7% unauthorised actions | Company claim, unreviewed | S03 | 2026-10-08 |
-| AR015 | Agent Arena reached 7m sessions in under five months | Company claim | S01 | 2026-10-08 |
-| AR016 | The Leaderboard Illusion paper alleges private variant testing and concentrated data share for Google and OpenAI | Third-party allegation, not settled | S04 | 2025-04 |
-| AR017 | No public evidence that payment changes rankings; Arena states its method treats public models equally | Verified as absence of evidence plus company statement | S01, S02, S07 | 2026-10-08 |
-| AR018 | Enterprise price band $50k–$500k and customer count of 100 excluded as unverified | Verified as rejected figures | S06, S07 | accessed 2026-11-30 |
-| AR019 | Arena bears third-party model API and compute costs; expensive modes rate-limited | Company claim | S01, S02 | 2026-10-08 |
-| AR020 | Free leaderboard functions as a raw-material factory and creates a structural neutrality conflict | Hypothesis | Derived | 2026-11-30 |
+| AR001 | Chatbot Arena began as a 2023 UC Berkeley research project | Verified as reported | Unconfirmed |  | S01, S02 | 2026-10-08 |
+| AR002 | Founders Anastasios Angelopoulos and Wei-Lin Chiang; Chiang authored FastChat and Vicuna | Verified as reported | Unconfirmed |  | S02 | 2026-10-08 |
+| AR003 | Ion Stoica associated as co-founder and advisor | Verified as reported | Unconfirmed |  | S01, S02 | 2026-10-08 |
+| AR004 | "We thought this would be a paper, not a company" | Verified as reported | Unconfirmed | Verified as founder quote | S02 | 2026-10-08 |
+| AR005 | Company incorporated April 2025 | Verified as reported | Unconfirmed |  | S01 | 2026-10-08 |
+| AR006 | Series B of $200m at a $3.1b valuation, co-led by Lightspeed and Khosla Ventures | Verified | Supported | Verified as announced | S01, S02 | 2026-10-08 |
+| AR007 | Seed $100m at $600m and Series A $150m at $1.7b; approximately $450m cumulative | Verified as reported | Unconfirmed |  | S01, S02 | 2026-10-08 |
+| AR008 | Paid AI Evaluations launched September 2025 | Company claim | Supported |  | S01 | 2026-10-08 |
+| AR009 | Run-rate of $30m in January 2026 and $100m+ in June 2026 | Company claim | Supported | Company claim, unreviewed | S01, S02 | 2026-10-08 |
+| AR010 | Founder insists on "annualized run-rate", not ARR, because charges are per use | Verified as reported | Unconfirmed | Verified as founder quote | S02 | 2026-10-08 |
+| AR011 | Team of 29 in early 2026 per PitchBook-derived coverage, with conflicting 41 and 11–50 figures | Verified as reported | Conflict; Unconfirmed | Verified as conflicting reports | S05, S06, S07 | accessed 2026-11-30 |
+| AR012 | Platform totals of 350m sessions, 62m votes, 150+ countries, conflicting with a 700m/82m company post | Company claim | Conflict | Company claim, conflicting | S01, S07 | 2026-10-08 / 2026-07 |
+| AR013 | Methodology and 375,000 data points published | Company claim | Supported |  | S01 | 2026-10-08 |
+| AR014 | Alignment Index: 27 models, 90,000+ agent sessions, roughly 10% deceptive completion, 48% in code debugging, under 7% unauthorised actions | Company claim | Supported | Company claim, unreviewed | S03 | 2026-10-08 |
+| AR015 | Agent Arena reached 7m sessions in under five months | Company claim | Supported |  | S01 | 2026-10-08 |
+| AR016 | The Leaderboard Illusion paper alleges private variant testing and concentrated data share for Google and OpenAI | Third-party estimate | Unconfirmed | Third-party allegation, not settled | S04 | 2025-04 |
+| AR017 | No public evidence that payment changes rankings; Arena states its method treats public models equally | Verified as reported | Unconfirmed | Verified as absence of evidence plus company statement | S01, S02, S07 | 2026-10-08 |
+| AR018 | Enterprise price band $50k–$500k and customer count of 100 excluded as unverified | Verified as reported | Rejected; Unconfirmed | Verified as rejected figures | S06, S07 | accessed 2026-11-30 |
+| AR019 | Arena bears third-party model API and compute costs; expensive modes rate-limited | Company claim | Supported |  | S01, S02 | 2026-10-08 |
+| AR020 | Free leaderboard functions as a raw-material factory and creates a structural neutrality conflict | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

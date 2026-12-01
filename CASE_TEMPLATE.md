@@ -139,11 +139,11 @@ If no material change was identified in the sources checked, say so explicitly r
 
 ### Evidence Register
 
-Give every material claim a stable ID so a reader or AI system can trace it. `Derived` means author inference, not a source. For paired cases add an `Entity` column.
+Give every material claim a stable ID so a reader or AI system can trace it. Evidence Type is a **controlled vocabulary** of exactly six values: `Verified`, `Company claim`, `Verified as reported`, `Third-party estimate`, `Unconfirmed claim`, `Hypothesis`. `Verified` requires two independent public sources or a regulatory filing; `Verified as reported` only confirms that a source said something and is **excluded** from Verified-only analysis. Evidence Status is `; `-separated from {`Supported`, `Conflict`, `Rejected`, `Evidence gap`, `Unconfirmed`}. Preserve any original qualifier wording in Evidence Note rather than inventing a new type. For paired cases add an `Entity` column.
 
-| ID | Claim | Evidence Type | Source | Source Date |
-|---|---|---|---|---|
-| X001 | [specific claim, with number/date] | Verified / Company claim / Unconfirmed claim / Hypothesis | S01 / Derived | YYYY-MM-DD |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
+|---|---|---|---|---|---|---|
+| X001 | [specific claim, with number/date] | Company claim | Unconfirmed | [original qualifier, if any] | S01 | YYYY-MM-DD |
 
 ### Sources — numbered, with `Supports` back-references:
 

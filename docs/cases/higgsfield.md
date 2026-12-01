@@ -166,26 +166,26 @@ The claimed asset is the workflow that turns a single brief into a coherent film
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| HG001 | Higgsfield founded 2023 in San Francisco; browser platform launched 2025-03 | Verified as reported | S01, S04 | 2026-10-06 |
-| HG002 | Founder Alex Mashrabov; AI Factory acquired by Snap for $166M; top-three algorithm competition at 19 | Verified as reported | S01, S02, S05 | 2026-10-06 |
-| HG003 | Co-founders Mahee de Silva and Erzat Dulat | Verified as reported | S02 | 2026-10-06 |
-| HG004 | ARR ~$200M (late 2025) → $500M (2026-06) → $700M (2026-08) → $1B (2026-09) | Company claim, unaudited | S01, S02, S04, S05 | 2025-12 to 2026-09 |
-| HG005 | "18 months from platform launch to $1B ARR" is the founder's framing, counted from 2025-03 | Company claim | S01, S04 | 2026-09 |
-| HG006 | 32M creator users; close to 1M paying subscribers; 78% of the Fortune 500 | Company claim | S01, S04 | 2026-09 |
-| HG007 | Negative gross margin in the first 10 months; positive from early 2026 | Company claim | S01 | 2026-01 to 2026-03 |
-| HG008 | ~80% gross margin after switching to fine-tuned open models | Company claim | S02 | 2026-10-06 |
-| HG009 | Subscription above 60% of revenue; remainder API usage-based | Company claim | S01, S04 | 2026-10-06 |
-| HG010 | 300% enterprise net revenue retention | Company claim | S01 | 2026-10-06 |
-| HG011 | 97% reduction in enterprise video production cost, no baseline disclosed | Company claim | S01 | 2026-10-06 |
-| HG012 | $400M Series B led by DST Global at a reported $5.4B post-money valuation, 2026-08 | Verified as reported | S02, S04, S05 | 2026-08 |
-| HG013 | Enterprise sales team under 20; several hundred employees overall | Company claim / reported | S01, S04 | 2026-10-06 |
-| HG014 | Orchestrates Seedance, Kling, Veo, Wan, Grok Imagine, Nano Banana, Flux, Seedream and GPT Image; Soul consistency model | Company claim | S01, S02 | 2026-10-06 |
-| HG015 | Sora shutdown described as an unexpected demand boost | Company/media claim | S01 | 2026 |
-| HG016 | Orchestration, not model ownership, is the durable value layer | Hypothesis | Derived | 2026-11-30 |
-| HG017 | Supplier/competitor overlap is the structural risk | Hypothesis | Derived | 2026-11-30 |
-| HG018 | The two Chinese source copies are near-duplicates, not independent corroboration | Verification note | S01, S02, S03 | 2026-10-06 |
+| HG001 | Higgsfield founded 2023 in San Francisco; browser platform launched 2025-03 | Verified as reported | Unconfirmed |  | S01, S04 | 2026-10-06 |
+| HG002 | Founder Alex Mashrabov; AI Factory acquired by Snap for $166M; top-three algorithm competition at 19 | Verified as reported | Unconfirmed |  | S01, S02, S05 | 2026-10-06 |
+| HG003 | Co-founders Mahee de Silva and Erzat Dulat | Verified as reported | Unconfirmed |  | S02 | 2026-10-06 |
+| HG004 | ARR ~$200M (late 2025) → $500M (2026-06) → $700M (2026-08) → $1B (2026-09) | Company claim | Supported | Company claim, unaudited | S01, S02, S04, S05 | 2025-12 to 2026-09 |
+| HG005 | "18 months from platform launch to $1B ARR" is the founder's framing, counted from 2025-03 | Company claim | Supported |  | S01, S04 | 2026-09 |
+| HG006 | 32M creator users; close to 1M paying subscribers; 78% of the Fortune 500 | Company claim | Supported |  | S01, S04 | 2026-09 |
+| HG007 | Negative gross margin in the first 10 months; positive from early 2026 | Company claim | Supported |  | S01 | 2026-01 to 2026-03 |
+| HG008 | ~80% gross margin after switching to fine-tuned open models | Company claim | Supported |  | S02 | 2026-10-06 |
+| HG009 | Subscription above 60% of revenue; remainder API usage-based | Company claim | Supported |  | S01, S04 | 2026-10-06 |
+| HG010 | 300% enterprise net revenue retention | Company claim | Supported |  | S01 | 2026-10-06 |
+| HG011 | 97% reduction in enterprise video production cost, no baseline disclosed | Company claim | Supported |  | S01 | 2026-10-06 |
+| HG012 | $400M Series B led by DST Global at a reported $5.4B post-money valuation, 2026-08 | Verified as reported | Unconfirmed |  | S02, S04, S05 | 2026-08 |
+| HG013 | Enterprise sales team under 20; several hundred employees overall | Company claim | Supported | Company claim / reported | S01, S04 | 2026-10-06 |
+| HG014 | Orchestrates Seedance, Kling, Veo, Wan, Grok Imagine, Nano Banana, Flux, Seedream and GPT Image; Soul consistency model | Company claim | Supported |  | S01, S02 | 2026-10-06 |
+| HG015 | Sora shutdown described as an unexpected demand boost | Company claim | Supported | Company/media claim | S01 | 2026 |
+| HG016 | Orchestration, not model ownership, is the durable value layer | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| HG017 | Supplier/competitor overlap is the structural risk | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| HG018 | The two Chinese source copies are near-duplicates, not independent corroboration | Unconfirmed claim | Unconfirmed | Verification note | S01, S02, S03 | 2026-10-06 |
 
 ### Sources
 

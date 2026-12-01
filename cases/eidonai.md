@@ -166,30 +166,30 @@ The price of generic egocentric video fell from EidonAI's quoted $60–100/hour 
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| EI001 | Shutdown announced 2026-09-23 by co-founder Sam Padilla on X | Verified (primary) | S01 | 2026-09-23 |
-| EI002 | $3.5m seed round, 2024-11, led by Framework Ventures | Verified | S02 | 2024-11 |
-| EI003 | Timeline: gamified data app (early 2024) → seed (2024-11) → robotics-data pivot (early 2025) | Verified as reported | S02 | 2026-10-26 |
-| EI004 | Eidon Tracker: IMU wearable, 7-DoF arm tracking plus egocentric video; Eidon Glove 16-DoF | Verified as reported | S02 | 2026-10-26 |
-| EI005 | More than 50 collectors across multiple countries | Verified as reported | S01 / S02 | 2026-09-23 |
-| EI006 | About 3,000 hours collected in five months, half video-only and half sensor-paired | Verified | S01 / S02 | 2026-09-23 |
-| EI007 | Open-sourced 1,274 paired hours, 13,451 clips, about 9 TB, 27 contributors | Verified | S01 / S02 | 2026-09-23 |
-| EI008 | Pricing $60/hour for video plus arm tracking in 1,000-hour batches; up to $100/hour with finger motion | Verified — founder account | S01 | 2026-09-23 |
-| EI009 | Collector pay about 10% of sale price | Company claim (founder accounting) | S01 | 2026-09-23 |
-| EI010 | Cost stack of hardware, breakage, tariffs, assembly, QA and re-recording, all before sale | Company claim (founder accounting) | S01 | 2026-09-23 |
-| EI011 | Generic egocentric video at $2–5/hour against $5–20/hour production cost | Verified (competitor founder) | S03 | 2026-07-07 |
-| EI012 | Hardware fixed data format; unstored sensor readings unrecoverable; Tracker cannot capture finger joints | Verified (founder admission) | S01 | 2026-09-23 |
-| EI013 | "If we had bet on finger-tracking gloves, Eidon might still be here" | Founder statement (counterfactual) | S01 | 2026-09-23 |
-| EI014 | 20–50 global decision makers able to approve million-dollar data purchases | Company claim (founder estimate) | S05 | 2026-10 |
-| EI015 | Figure AI Index: 44,000 weekly active contributors, 16m clips, over $1bn in data and compute over 12 months | Verified as reported (company announcement via press) | S04 | 2026-10-26 |
-| EI016 | 67.5% of open-sourced paired data is laundry folding | Verified as reported | S02 | 2026-10-26 |
-| EI017 | One-to-three-year window for independent data-collection companies | Company claim (founder judgement) | S01 / S02 | 2026-09-23 |
-| EI018 | Scale paradox: customer wanted 3,000 hours/month; five months produced about 3,000 hours | Company claim (founder accounting) | S01 | 2026-09-23 |
-| EI019 | Anna Karenina principle used by founder to describe device failures | Verified (primary X post) | S01 | 2026-09-23 |
-| EI020 | 15 Chinese data-service firms raised about ¥4.47bn in one year; JD.com mobilised up to 600,000 crowdworkers | Verified as reported sector context | S06 | 2026-10-26 |
-| EI021 | Pre-financed costs plus a falling asset price make additional volume destructive | Hypothesis | Derived | 2026-11-30 |
-| EI022 | Recorded data is a moat only when the collection scenario is exclusive | Hypothesis | Derived | 2026-11-30 |
+| EI001 | Shutdown announced 2026-09-23 by co-founder Sam Padilla on X | Verified | Supported | Verified (primary) | S01 | 2026-09-23 |
+| EI002 | $3.5m seed round, 2024-11, led by Framework Ventures | Verified | Supported |  | S02 | 2024-11 |
+| EI003 | Timeline: gamified data app (early 2024) → seed (2024-11) → robotics-data pivot (early 2025) | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
+| EI004 | Eidon Tracker: IMU wearable, 7-DoF arm tracking plus egocentric video; Eidon Glove 16-DoF | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
+| EI005 | More than 50 collectors across multiple countries | Verified as reported | Unconfirmed |  | S01 / S02 | 2026-09-23 |
+| EI006 | About 3,000 hours collected in five months, half video-only and half sensor-paired | Verified | Supported |  | S01 / S02 | 2026-09-23 |
+| EI007 | Open-sourced 1,274 paired hours, 13,451 clips, about 9 TB, 27 contributors | Verified | Supported |  | S01 / S02 | 2026-09-23 |
+| EI008 | Pricing $60/hour for video plus arm tracking in 1,000-hour batches; up to $100/hour with finger motion | Verified | Supported | Verified — founder account | S01 | 2026-09-23 |
+| EI009 | Collector pay about 10% of sale price | Company claim | Supported | Company claim (founder accounting) | S01 | 2026-09-23 |
+| EI010 | Cost stack of hardware, breakage, tariffs, assembly, QA and re-recording, all before sale | Company claim | Supported | Company claim (founder accounting) | S01 | 2026-09-23 |
+| EI011 | Generic egocentric video at $2–5/hour against $5–20/hour production cost | Verified | Supported | Verified (competitor founder) | S03 | 2026-07-07 |
+| EI012 | Hardware fixed data format; unstored sensor readings unrecoverable; Tracker cannot capture finger joints | Verified | Supported | Verified (founder admission) | S01 | 2026-09-23 |
+| EI013 | "If we had bet on finger-tracking gloves, Eidon might still be here" | Company claim | Supported | Founder statement (counterfactual) | S01 | 2026-09-23 |
+| EI014 | 20–50 global decision makers able to approve million-dollar data purchases | Company claim | Supported | Company claim (founder estimate) | S05 | 2026-10 |
+| EI015 | Figure AI Index: 44,000 weekly active contributors, 16m clips, over $1bn in data and compute over 12 months | Verified as reported | Unconfirmed | Verified as reported (company announcement via press) | S04 | 2026-10-26 |
+| EI016 | 67.5% of open-sourced paired data is laundry folding | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
+| EI017 | One-to-three-year window for independent data-collection companies | Company claim | Supported | Company claim (founder judgement) | S01 / S02 | 2026-09-23 |
+| EI018 | Scale paradox: customer wanted 3,000 hours/month; five months produced about 3,000 hours | Company claim | Supported | Company claim (founder accounting) | S01 | 2026-09-23 |
+| EI019 | Anna Karenina principle used by founder to describe device failures | Verified | Supported | Verified (primary X post) | S01 | 2026-09-23 |
+| EI020 | 15 Chinese data-service firms raised about ¥4.47bn in one year; JD.com mobilised up to 600,000 crowdworkers | Verified as reported | Unconfirmed | Verified as reported sector context | S06 | 2026-10-26 |
+| EI021 | Pre-financed costs plus a falling asset price make additional volume destructive | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| EI022 | Recorded data is a moat only when the collection scenario is exclusive | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

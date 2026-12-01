@@ -160,28 +160,28 @@ The architecture places the API between coding agents and business systems, whic
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| NV001 | $28.5M Series A led by Nexus Venture Partners | Company claim via note | S01, S03 | 2026-08-06 |
-| NV002 | About $32M cumulative funding, about RMB 230M | Company claim via note | S01 | 2026-08-06 |
-| NV003 | Earlier "2.8 yi" (280 million) figure rejected as a conversion error and replaced by $28.5M | Note-internal correction; the correction itself is verifiable in the note | S01 | 2026-08-06 |
-| NV004 | 30K+ developers | Company claim | S01 | 2026-08-06 |
-| NV005 | Revenue up 10x in six months and annualized at the tens-of-millions level | Company claim | S01 | 2026-08-06 |
-| NV006 | YC Spring 2025, directory under Relixir, YC follow-on in the Series A | Company claim via note | S01, S02 | 2026-08-06 |
-| NV007 | Founders Sean Dorje (CEO) and Dennis Zax (CTO), 20, UC Berkeley dropouts, coding since 14 | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
-| NV008 | Prior ventures ezML with 10K+ users and Relixir with 20+ teams | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
-| NV009 | Palo Alto, remote-first, about 10 employees | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
-| NV010 | Angels Tim Zheng, JD Sherman, Gokul Rajaram and Zachary Sims, with Zetta and Liquid 2 | Company claim | S01, S04 | 2026-08-06 |
-| NV011 | API registers LLC, Stripe, email, phone, database, cloud and QuickBooks, callable from coding agents | Company claim | S01, S05 | 2026-08-06 |
-| NV012 | Human KYC and fee payment remain with the user | Company claim | S01 | 2026-08-06 |
-| NV013 | Model routing, memory caching and serverless runtime to cut inference cost | Company claim | S01 | 2026-08-06 |
-| NV014 | Governance with spending caps, capability limits, human sign-off and preset virtual-card limits | Company claim | S01 | 2026-08-06 |
-| NV015 | 100+ third-party tools and 300+ model routes | Company claim | S01 | 2026-08-06 |
-| NV016 | Observed uses: faceless video accounts, unattended car rental and AI automation agencies | Company claim | S01 | 2026-08-06 |
-| NV017 | Ceiling of inference cost, KYC labor and enterprise insourcing | Hypothesis | Derived | 2026-08-13 |
-| NV018 | Control layer between agents and business systems as the moat | Hypothesis | Derived | 2026-08-13 |
-| NV019 | Inference savings as a retention mechanism | Hypothesis | Derived | 2026-08-13 |
-| NV020 | No source URLs retained in the author's note | Verified (provenance) | S01, S02 | 2026-08-13 |
+| NV001 | $28.5M Series A led by Nexus Venture Partners | Company claim | Supported | Company claim via note | S01, S03 | 2026-08-06 |
+| NV002 | About $32M cumulative funding, about RMB 230M | Company claim | Supported | Company claim via note | S01 | 2026-08-06 |
+| NV003 | Earlier "2.8 yi" (280 million) figure rejected as a conversion error and replaced by $28.5M | Unconfirmed claim | Unconfirmed | Note-internal correction; the correction itself is verifiable in the note | S01 | 2026-08-06 |
+| NV004 | 30K+ developers | Company claim | Supported |  | S01 | 2026-08-06 |
+| NV005 | Revenue up 10x in six months and annualized at the tens-of-millions level | Company claim | Supported |  | S01 | 2026-08-06 |
+| NV006 | YC Spring 2025, directory under Relixir, YC follow-on in the Series A | Company claim | Supported | Company claim via note | S01, S02 | 2026-08-06 |
+| NV007 | Founders Sean Dorje (CEO) and Dennis Zax (CTO), 20, UC Berkeley dropouts, coding since 14 | Unconfirmed claim | Unconfirmed | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
+| NV008 | Prior ventures ezML with 10K+ users and Relixir with 20+ teams | Unconfirmed claim | Unconfirmed | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
+| NV009 | Palo Alto, remote-first, about 10 employees | Unconfirmed claim | Unconfirmed | Reported in internal note; not independently retrievable | S01 | 2026-08-06 |
+| NV010 | Angels Tim Zheng, JD Sherman, Gokul Rajaram and Zachary Sims, with Zetta and Liquid 2 | Company claim | Supported |  | S01, S04 | 2026-08-06 |
+| NV011 | API registers LLC, Stripe, email, phone, database, cloud and QuickBooks, callable from coding agents | Company claim | Supported |  | S01, S05 | 2026-08-06 |
+| NV012 | Human KYC and fee payment remain with the user | Company claim | Supported |  | S01 | 2026-08-06 |
+| NV013 | Model routing, memory caching and serverless runtime to cut inference cost | Company claim | Supported |  | S01 | 2026-08-06 |
+| NV014 | Governance with spending caps, capability limits, human sign-off and preset virtual-card limits | Company claim | Supported |  | S01 | 2026-08-06 |
+| NV015 | 100+ third-party tools and 300+ model routes | Company claim | Supported |  | S01 | 2026-08-06 |
+| NV016 | Observed uses: faceless video accounts, unattended car rental and AI automation agencies | Company claim | Supported |  | S01 | 2026-08-06 |
+| NV017 | Ceiling of inference cost, KYC labor and enterprise insourcing | Hypothesis | Supported |  | Derived | 2026-08-13 |
+| NV018 | Control layer between agents and business systems as the moat | Hypothesis | Supported |  | Derived | 2026-08-13 |
+| NV019 | Inference savings as a retention mechanism | Hypothesis | Supported |  | Derived | 2026-08-13 |
+| NV020 | No source URLs retained in the author's note | Verified | Supported | Verified (provenance) | S01, S02 | 2026-08-13 |
 
 ### Sources
 

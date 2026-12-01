@@ -11,6 +11,7 @@ description: "Immutable release tags and citation guidance."
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v2.0.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.0.0 | Evidence Register moved to a controlled vocabulary (six evidence types + status); `not-disclosed` removed from `pricing` and recorded in `evidence_gaps`; analysis unit clarified as AI product/business; Zenodo DOI pending Release publication |
 | v1.3.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.1 | Verification pass on the two hardware cases; research scope widened to cover product lines and partner arrangements; cross-case case count corrected |
 | v1.3.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.0 | Two hardware cases added — Mobvoi and EssilorLuxottica × Meta; 26 cases total |
 | v1.2.2 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.2.2 | Zenodo archival release — research boundary clarified and author name standardised; DOI 10.5281/zenodo.24703957 |
@@ -35,7 +36,7 @@ There are two citation targets, and they intentionally use different tags:
 - **Cases added in v1.1.0** (twelve cases, including `unbabel.md`, `eidonai.md`, `fish-audio.md`, `copperlane.md`, `corgi.md`, `doola.md`, `june.md`, `arena.md`, `bizmark.md`, `chatbase.md`, `higgsfield.md`, `polsia.md`) — cite `v1.1.0`.
 - **Cases added in v1.3.0** (`mobvoi.md`, `essilorluxottica-meta.md`) — first published in `v1.3.0`; the current corrected text is in `v1.3.1` and later.
 - **Cases added in v1.2.0** (`mianbi-pineapi.md`, `fathom-ai.md`, `naive.md`) — cite `v1.2.0`.
-- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.3.0`, the current default citation (`CITATION.cff` `preferred-citation`). Earlier tags do not carry the clarified research-boundary statement or the Zenodo DOI.
+- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v1.3.1`, the latest archived citation with a Zenodo DOI. `v2.0.0` on `main` carries the controlled evidence vocabulary and will become the default citation once its Release is published and its DOI is minted. Earlier tags do not carry the clarified research-boundary statement or the Zenodo DOI.
 
 Each case's `pinned_url` in `DATASET.json` points to the tag in which it first appeared.
 
@@ -85,7 +86,8 @@ A new release creates a new immutable tag. Older tags are not rewritten. If an e
 
 ## Zenodo archive
 
-- Version DOI (v1.3.1): https://doi.org/10.5281/zenodo.24715070
+- Version DOI (v1.3.1 — latest archived): https://doi.org/10.5281/zenodo.24715070
+- v2.0.0 (controlled evidence vocabulary) — **DOI pending**: publish the GitHub Release to mint a new version DOI, then update `CITATION.cff` and this file.
 - Previous version DOI (v1.3.0): https://doi.org/10.5281/zenodo.24713305
 - Previous version DOI (v1.2.2): https://doi.org/10.5281/zenodo.24703957
 - Concept DOI: https://doi.org/10.5281/zenodo.24703956

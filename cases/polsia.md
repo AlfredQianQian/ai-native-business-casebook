@@ -164,28 +164,28 @@ Nine agents, Claude reasoning and MCP tool access can be approximated with LangG
 
 Stable IDs for the material claims in this case. `Derived` means author inference, not a source.
 
-| ID | Claim | Evidence Type | Source | Source Date |
+| ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| PS001 | Ben Broca = Ben Cera = Victor-Benjamin Broca, 40; one case, not two | Verified (internal deduplication record) | S01, S11, S13 | 2026-10-04 |
-| PS002 | Prior roles: CloudKitchens, Hutch with $10M from Zillow, Wall Street rates trading; École Centrale Paris and Columbia | Verified as reported | S03, S13 | 2026-07-29 |
-| PS003 | Polsia founded late 2025; name is "AI slop" spelled backwards; one founder, zero employees | Company claim | S01 | 2026-10-04 |
-| PS004 | Nine agents plus an "AI CEO" with nightly planning and a morning report | Company claim | S01, S02 | 2026-10-04 |
-| PS005 | Execution loop: research → code → ads → support → collections | Company claim | S01 | 2026-10-04 |
-| PS006 | Stack: Claude, MCP, Stripe, Render, Anthropic/OpenAI, Meta, GitHub and AWS | Company claim | S01 | 2026-10-04 |
-| PS007 | 0 → $1M ARR in about 30 days | Company claim, unaudited | S01, S02, S04 | 2025-12 to 2026-01 |
-| PS008 | $4.5M run rate claimed 2026-03 | Company claim via media | S05 | 2026-03-26 |
-| PS009 | Close to $10M annualised with 7,600+ companies (2026-05) | Company claim via media | S04, S06 | 2026-05 |
-| PS010 | 10,000 paying customers and $10M 2026 revenue guidance (WSJ) | Media-cited company claim | S03 | 2026-07-29 |
-| PS011 | Early deck: 8 weeks, $228K ARR, 477 companies; sought $10M | Company claim (pitch deck) | S07 | not recorded |
-| PS012 | $30M round led by Sound Ventures at a reported $250M valuation, 2026-05 | Verified as reported | S04, S06, S10, S12 | 2026-05 |
-| PS013 | AI bill $500K (2026-03) → about $1.2M/month (2026-04) → about $100K/month after the 2026-06 open-model switch | Company/media claim | S09, S03 | 2026-03 to 2026-08 |
-| PS014 | Trustpilot 2.1/5, about 70% one-star; complaints about unusable output and failed deployment | Third-party rating | S06 | 2026-10-04 |
-| PS015 | ARR dip in 2026-06 from $10.75M to $10.42M | Third-party report | S08 | 2026-06 |
-| PS016 | 8,509 active companies (2026-06) | Third-party report | S08 | 2026-06 |
-| PS017 | $49/month subscription plus a 20% take of customer revenue | Company claim | S01 | 2026-10-04 |
-| PS018 | Founder: "Compromise only yields mediocre results, so I don't hire"; the financing data room was produced with Polsia | Company claim | S01, S02 | 2026-10-04 |
-| PS019 | Workflow completion, not a proprietary model, is the value mechanism | Hypothesis | Derived | 2026-11-30 |
-| PS020 | Zero-employee structure shifts accountability risk to customers and founder | Hypothesis | Derived | 2026-11-30 |
+| PS001 | Ben Broca = Ben Cera = Victor-Benjamin Broca, 40; one case, not two | Verified | Supported | Verified (internal deduplication record) | S01, S11, S13 | 2026-10-04 |
+| PS002 | Prior roles: CloudKitchens, Hutch with $10M from Zillow, Wall Street rates trading; École Centrale Paris and Columbia | Verified as reported | Unconfirmed |  | S03, S13 | 2026-07-29 |
+| PS003 | Polsia founded late 2025; name is "AI slop" spelled backwards; one founder, zero employees | Company claim | Supported |  | S01 | 2026-10-04 |
+| PS004 | Nine agents plus an "AI CEO" with nightly planning and a morning report | Company claim | Supported |  | S01, S02 | 2026-10-04 |
+| PS005 | Execution loop: research → code → ads → support → collections | Company claim | Supported |  | S01 | 2026-10-04 |
+| PS006 | Stack: Claude, MCP, Stripe, Render, Anthropic/OpenAI, Meta, GitHub and AWS | Company claim | Supported |  | S01 | 2026-10-04 |
+| PS007 | 0 → $1M ARR in about 30 days | Company claim | Supported | Company claim, unaudited | S01, S02, S04 | 2025-12 to 2026-01 |
+| PS008 | $4.5M run rate claimed 2026-03 | Company claim | Supported | Company claim via media | S05 | 2026-03-26 |
+| PS009 | Close to $10M annualised with 7,600+ companies (2026-05) | Company claim | Supported | Company claim via media | S04, S06 | 2026-05 |
+| PS010 | 10,000 paying customers and $10M 2026 revenue guidance (WSJ) | Third-party estimate | Unconfirmed | Media-cited company claim | S03 | 2026-07-29 |
+| PS011 | Early deck: 8 weeks, $228K ARR, 477 companies; sought $10M | Company claim | Supported | Company claim (pitch deck) | S07 | not recorded |
+| PS012 | $30M round led by Sound Ventures at a reported $250M valuation, 2026-05 | Verified as reported | Unconfirmed |  | S04, S06, S10, S12 | 2026-05 |
+| PS013 | AI bill $500K (2026-03) → about $1.2M/month (2026-04) → about $100K/month after the 2026-06 open-model switch | Company claim | Supported | Company/media claim | S09, S03 | 2026-03 to 2026-08 |
+| PS014 | Trustpilot 2.1/5, about 70% one-star; complaints about unusable output and failed deployment | Third-party estimate | Unconfirmed | Third-party rating | S06 | 2026-10-04 |
+| PS015 | ARR dip in 2026-06 from $10.75M to $10.42M | Third-party estimate | Unconfirmed | Third-party report | S08 | 2026-06 |
+| PS016 | 8,509 active companies (2026-06) | Third-party estimate | Unconfirmed | Third-party report | S08 | 2026-06 |
+| PS017 | $49/month subscription plus a 20% take of customer revenue | Company claim | Supported |  | S01 | 2026-10-04 |
+| PS018 | Founder: "Compromise only yields mediocre results, so I don't hire"; the financing data room was produced with Polsia | Company claim | Supported |  | S01, S02 | 2026-10-04 |
+| PS019 | Workflow completion, not a proprietary model, is the value mechanism | Hypothesis | Supported |  | Derived | 2026-11-30 |
+| PS020 | Zero-employee structure shifts accountability risk to customers and founder | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources
 

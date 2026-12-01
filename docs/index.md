@@ -1,15 +1,15 @@
 ---
 title: "AI-Native Business Casebook"
-description: "Evidence-led research on AI-native startups, one-person companies, and small-team business models. 24 cases, separate statement classes, traceable sources."
+description: "Evidence-led research on AI products and businesses. 26 cases, 27 entities, six controlled evidence types, traceable sources."
 ---
 
 # AI-Native Business Casebook
 
-> **Status: v1.3.1.** Twenty-six researched cases, twenty-seven company entities, a seven-dimension controlled taxonomy, claim-level evidence registers, and automated structural validation.
+> **Status: v2.0.0.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records, a seven-dimension controlled taxonomy, claim-level evidence registers with six controlled evidence types, and CI-enforced validation.
 
-An evidence-led research collection on emerging AI-native ventures, one-person companies (OPCs), and small-team business models, from concept validation and early commercialisation through scaling, repositioning, acquisition, and failure.
+An evidence-led research collection on AI products and businesses — the carrier that delivers AI capability to a paying customer, whether a venture, a unit inside a listed company, or a cross-company arrangement — from concept validation and early commercialisation through scaling, repositioning, acquisition, and failure. Organisational form and AI-native/AI-enabled status are coding variables, not inclusion criteria.
 
-Every case separates **verified facts**, **company claims**, and **analytical hypotheses**. Evidence gaps are recorded as gaps, not as a fourth kind of statement. Each case states what would change the assessment.
+Every claim is coded with one of six controlled **evidence types** (`Verified`, `Company claim`, `Verified as reported`, `Third-party estimate`, `Unconfirmed claim`, `Hypothesis`) and a status (`Supported`, `Conflict`, `Rejected`, `Evidence gap`, `Unconfirmed`). Evidence gaps are recorded as gaps, not as a fourth kind of statement. Each case states what would change the assessment.
 
 ## The organising question
 

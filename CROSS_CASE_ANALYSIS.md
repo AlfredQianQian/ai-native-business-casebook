@@ -1,6 +1,8 @@
 # Cross-Case Analysis — Descriptive Comparison
 
-This file compares the **current twenty-six cases**. It is deliberately descriptive: with 26 cases (27 company entities) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
+This file compares the **current twenty-six cases**. It is deliberately descriptive: with 26 cases (27 AI products/businesses, 30 entity-period records) the sample cannot support general claims about AI-native businesses. It can support clearer questions, consistent vocabulary, and a small number of bounded observations.
+
+**Method boundary (read before citing).** The unit of analysis is the AI product or business that carries capability to a paying customer, not the legal company; organisational form and AI-native/AI-enabled status are coding variables, not inclusion criteria. The sample was assembled iteratively, and the scope was widened in v1.3.1 *after* the Mobvoi and EssilorLuxottica × Meta cases were added. Any paper drawing on this dataset must describe that sampling history rather than present the criteria as fixed ex ante. Claims below are organised by the six controlled evidence types (`Verified`, `Company claim`, `Verified as reported`, `Third-party estimate`, `Unconfirmed claim`, `Hypothesis`); `Verified as reported` confirms source provenance only and is excluded from Verified-only reasoning.
 
 No theoretical framework, proposition, or model from separately prepared academic manuscripts is reproduced here. Additions to this file should stay within what the cases show; theoretical development belongs in those manuscripts.
 
