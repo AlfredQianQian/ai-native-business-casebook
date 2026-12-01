@@ -445,9 +445,11 @@ def main():
         err(f"README.md Status version v{status.group(1)} does not match "
             f"DATASET.dataset_version {data.get('dataset_version')}")
 
-    # Prefer the published DOI in CFF once a Zenodo archive exists.
-    if "doi:" not in cff and data.get("dataset_version", "0").startswith("1.2."):
-        err("CITATION.cff: missing doi field for the Zenodo archived release")
+    # Every archived release must carry a real DOI in CFF. Do not scope this
+    # to a version range: a future v1.3 or v2.0 must satisfy it too.
+    doi_match = re.search(r"^doi:\s*(10\.\d{4,9}/\S+)\s*$", cff, re.M)
+    if not doi_match:
+        err("CITATION.cff: missing or invalid DOI (expected a 10.x DOI value)")
 
     finish()
 

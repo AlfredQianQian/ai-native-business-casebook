@@ -73,6 +73,8 @@ https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/cases/
 
 A new release creates a new immutable tag. Older tags are not rewritten. If an error is found in a tagged version, the correction is published as a new patch tag and noted in the new Release Notes.
 
+**Published releases are immutable.** Metadata or documentation corrections must be introduced through a subsequent release, never by moving or rewriting an existing published tag. This applies in particular once a tag is linked to a Zenodo DOI: moving the tag would break the archival citation. A known example is v1.2.2, whose tag still shows the v1.2.1 status line in its README; the tag stays as published, and later releases carry the corrected version metadata.
+
 ## Zenodo archive
 
 - Version DOI (v1.2.2): https://doi.org/10.5281/zenodo.24703957
@@ -80,13 +82,13 @@ A new release creates a new immutable tag. Older tags are not rewritten. If an e
 
 Both were minted on 2026-12-01 by the Zenodo–GitHub integration. The archive contains the public Casebook only; no unpublished theoretical manuscript is deposited there.
 
-## Zenodo readiness
+## Zenodo metadata standard
 
-`CITATION.cff` follows CFF specification **1.2.0** (a fixed specification version, not the project version). It declares top-level `type: dataset` and `preferred-citation.type: data`, the values the CFF 1.2.0 schema accepts for a research collection. The file passes `cffconvert --validate`, and `scripts/validate_casebook.py` checks the specification version and type values on every push.
+`CITATION.cff` follows CFF specification **1.2.0** (a fixed specification version, not the project version). It declares top-level `type: dataset` and `preferred-citation.type: data`, the values the CFF 1.2.0 schema accepts for a research collection. The author is recorded as `family-names: QIAN` and `given-names: QIAN`; Alfred is an English name and is not part of the academic name. The file passes `cffconvert --validate`, and `scripts/validate_casebook.py` checks the specification version, type values, and DOI on every push.
 
-No DOI is declared yet. A persistent DOI is planned after the JSIS submission has a decision, so that the archived casebook can be described as supporting research material for that paper rather than as a parallel theoretical contribution.
+The GitHub–Zenodo integration is enabled. Publishing a GitHub Release mints a new version DOI and keeps a stable concept DOI. Because the integration assigns the `Software` resource type by default, the Casebook record was corrected to `Dataset` after publication; Zenodo allows metadata changes on a published record without changing its DOI. The archived file set is the public Casebook only. Unpublished theoretical manuscripts, model diagrams, and proposition lists are never deposited here.
 
-The GitHub–Zenodo automatic integration is deliberately **not** enabled. It mints a DOI for every release, including consistency patches such as v1.2.1. The intended path is a manual deposit of a stable snapshot, with DOI metadata added to `CITATION.cff` under `identifiers` and `doi` once assigned.
+A Zenodo DOI establishes when a public version of the Casebook existed. It does not establish priority over unpublished theoretical work. The author keeps a separate, dated research archive for manuscript drafts, submission receipts, reviewer reports, and revision history.
 
 ---
 
