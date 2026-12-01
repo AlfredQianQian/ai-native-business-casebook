@@ -12,8 +12,8 @@ Checks:
   - INDEX.md / README.md relative links resolve
   - each case has Quick Reference, Evidence Register and numbered Sources
   - Claim IDs are unique; register -> source and source -> claim mappings resolve
-  - DATASET.dataset_version matches CITATION.cff version; CFF spec version is
-    pinned to 1.2.0 and CFF type values are valid for the schema
+  - DATASET.dataset_version matches CITATION.cff version and README Status line;
+    CFF spec version is pinned to 1.2.0 and CFF type values are valid for the schema
   - date fields are complete YYYY-MM-DD values and agree across DATASET.json,
     Case Metadata, Quick Reference and INDEX.md
 
@@ -434,6 +434,20 @@ def main():
     if cff_version and cff_version.group(1) != data.get("dataset_version"):
         err(f"CITATION.cff version {cff_version.group(1)} does not match "
             f"DATASET.dataset_version {data.get('dataset_version')}")
+
+    # README status line must carry the same version as DATASET and CITATION.
+    # A missed bump here is what left the v1.2.2 tag showing v1.2.1 in its README.
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    status = re.search(r"^\>\s+\*\*Status: v([0-9.]+)\b", readme, re.M)
+    if not status:
+        err("README.md: missing Status line with a vX.Y.Z version")
+    elif status.group(1) != data.get("dataset_version"):
+        err(f"README.md Status version v{status.group(1)} does not match "
+            f"DATASET.dataset_version {data.get('dataset_version')}")
+
+    # Prefer the published DOI in CFF once a Zenodo archive exists.
+    if "doi:" not in cff and data.get("dataset_version", "0").startswith("1.2."):
+        err("CITATION.cff: missing doi field for the Zenodo archived release")
 
     finish()
 
