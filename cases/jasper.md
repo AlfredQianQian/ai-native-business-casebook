@@ -159,7 +159,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | J010 | Timothy Young appointed CEO 2023-09-27 | Verified | Supported |  | S02 / S03 | 2023-09-27 |
 | J011 | Internal valuation marked down ~20% | Unconfirmed claim | Unconfirmed | Unconfirmed — former-employee account | S02 | 2023-09 |
 | J012 | 850+ enterprise customers in 2024-10 | Company claim | Supported |  | S03 | 2024-10 |
-| J013 | 2026-08 product line: Product IQ, Claude connector, GEO Agent | Company claim | Supported | Verified as published | S04 | 2026-08 |
+| J013 | 2026-08 product line: Product IQ, Claude connector, GEO Agent | Verified | Supported | Verified as published | S04 | 2026-08 |
 | J014 | Wrapper margin is a rent on a knowledge gap | Hypothesis | Supported |  | Derived | 2026-11-30 |
 | J015 | "$120m → $55m ARR collapse" rejected for lack of audit support | Verified as reported | Rejected | Rejected claim | S05 | 2026-10-29 |
 

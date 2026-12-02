@@ -162,8 +162,8 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | B005 | 6m41s close; accruals 5 days to 0.5 days; 2–3 hours to zero | Company claim | Supported |  | S03 | 2026-08-14 |
 | B006 | 1,284 of 1,287 lines matched, 3 exceptions | Company claim | Supported |  | S01 | 2026-11-30 |
 | B007 | SOC 2 Type II, HIPAA, GDPR and control posture | Company claim | Supported |  | S01 | 2026-11-30 |
-| B008 | Core tier at $1,500/month; custom tier above 20 entities | Company claim | Supported | Verified as published | S01 | 2026-11-30 |
-| B009 | "Hire your AI accountant" headline and $1 bookkeeping promotion | Company claim | Supported | Verified as published | S01 | 2026-11-30 |
+| B008 | Core tier at $1,500/month; custom tier above 20 entities | Verified | Supported | Verified as published | S01 | 2026-11-30 |
+| B009 | "Hire your AI accountant" headline and $1 bookkeeping promotion | Verified | Supported | Verified as published | S01 | 2026-11-30 |
 | B010 | CPA oversight / AI accountants | Company claim | Supported |  | S01 | 2026-11-30 |
 | B011 | Forbes Councils article authored by the CTO | Company claim | Supported |  | S04 | 2026-08-14 |
 | B012 | Exception rate determines unit economics | Hypothesis | Supported |  | Derived | 2026-11-30 |

@@ -187,9 +187,9 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | FA007 | Shijia Liao, chief scientist, former NVIDIA researcher; Fish Speech trained on one consumer RTX 4090 | Verified as reported | Unconfirmed |  | S01 / S08 | 2024-07 |
 | FA008 | Rissa Cao, CEO, formerly Amazon Alexa and Meta; PixAI co-founder | Company claim | Supported | Company statement | S01 / S08 | 2026-07-28 |
 | FA009 | Fish Speech GitHub stars in the 31k–33.3k range across sources | Unconfirmed claim | Conflict | Source conflict retained (reclassified v2.4.0) | S04 / S08 | 2026-10-21 |
-| FA010 | Subscription tiers: free, Plus $11, Pro $75, Max $749, Enterprise custom | Company claim | Supported | Verified as published | S02 | 2026-10-21 |
-| FA011 | API rates: TTS $15/million bytes, ASR $0.36/hour, Voice Design $0.01/call | Company claim | Supported | Verified as published | S03 | 2026-10-21 |
-| FA012 | Community licence; flagship weights under research licence; commercial use via paid API | Company claim | Supported | Verified as published | S04 | 2026-10-21 |
+| FA010 | Subscription tiers: free, Plus $11, Pro $75, Max $749, Enterprise custom | Verified | Supported | Verified as published | S02 | 2026-10-21 |
+| FA011 | API rates: TTS $15/million bytes, ASR $0.36/hour, Voice Design $0.01/call | Verified | Supported | Verified as published | S03 | 2026-10-21 |
+| FA012 | Community licence; flagship weights under research licence; commercial use via paid API | Verified | Supported | Verified as published | S04 | 2026-10-21 |
 | FA013 | TTS-Arena first for seven months; 66% blind-listener preference for S2.1 Pro | Company claim | Supported |  | S01 / S08 | 2026-07-28 |
 | FA014 | Enterprises and developers contribute about two-thirds of revenue | Company claim | Supported | Company claim via press | S06 | 2026-10 |
 | FA015 | Partner logos including HeyGen, LiveKit, Retell, Sanas and OpenArt | Company claim | Supported | Verified as published | S05 | 2026-10-21 |

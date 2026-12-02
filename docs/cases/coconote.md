@@ -163,7 +163,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | C008 | ~$20,000 combined founder capital | Company claim | Supported |  | S03 | 2026-11-24 |
 | C009 | Launch pricing $19.99/month, $99/year; ~80% annual | Company claim | Supported |  | S03 | 2026-11-24 |
 | C010 | $99 → $129 price test reported positive | Company claim | Supported |  | S03 | 2026-11-24 |
-| C011 | Current web price $59/year | Company claim | Supported | Verified as published | S04 | 2026-11-24 |
+| C011 | Current web price $59/year | Verified | Supported | Verified as published | S04 | 2026-11-24 |
 | C012 | ~25 part-time creators | Company claim | Supported |  | S03 | 2026-11-24 |
 | C013 | Onboarding/save-flow experiment results | Company claim | Supported | Company claim — scoped experiments | S03 | 2026-11-24 |
 | C014 | 1.5m students and $200k MRR before acquisition | Third-party estimate | Conflict; Unconfirmed | Third-party claim — conflicts with C006 | S05 | 2026 |

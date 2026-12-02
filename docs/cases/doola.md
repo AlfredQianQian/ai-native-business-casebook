@@ -170,7 +170,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | DL002 | Arjun Mahadevan, Wharton maths/economics, former Dropbox Growth Product Manager (not data scientist); JP Pincheira CTO | Verified as reported | Unconfirmed |  | S01, S05 | 2021–2026 |
 | DL003 | Predecessor Standups failed, ~$30k lost by founder's own account; not a YC loss | Company claim | Supported |  | S05 | 2021 |
 | DL004 | AI Business-in-a-Box: formation, EIN, registered agent, banking, bookkeeping, tax including Form 5472, Formation API and MCP | Verified as reported | Unconfirmed |  | S01 | 2026 |
-| DL005 | Published pricing: $297/year entry tier and $1,999/year compliance tier | Company claim | Supported |  | S01 | 2026 |
+| DL005 | Published pricing: $297/year entry tier and $1,999/year compliance tier | Verified | Supported |  | S01 | 2026 |
 | DL006 | $13m cumulative funding: $3m seed (2021-11), $8m Series A (2022-11), $1m+ strategic (2024-01) | Verified as reported | Unconfirmed |  | S02, S03, S05 | 2021–2024 |
 | DL007 | Customer count 14,000+ (2026-05) to 15,000+ (2026-06-08) to 22,000+ (2026-06-24) | Company claim | Supported |  | S03 | 2026 |
 | DL008 | 175+ countries served | Company claim | Supported |  | S03 | 2026 |

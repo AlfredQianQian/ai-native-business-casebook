@@ -152,7 +152,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | LA006 | 70% average weekly growth | Company claim | Supported | Company claim — unaudited | S01 | 2026-11-24 |
 | LA007 | Ten brands under operation | Company claim | Conflict | Company claim; conflicts with S02 | S01 | 2026-11-24 |
 | LA008 | Seven brands under operation | Verified as reported | Conflict | Verified as published; conflicts with S01 | S02 | 2026-11-30 |
-| LA009 | Three modes: agency, market operator, in-house brands | Company claim | Supported | Verified as published | S01 | 2026-11-24 |
+| LA009 | Three modes: agency, market operator, in-house brands | Verified | Supported | Verified as published | S01 | 2026-11-24 |
 | LA010 | Company World Model: creatives, spend, inventory, suppliers, tickets | Company claim | Supported |  | S01 | 2026-11-24 |
 | LA011 | Agents operate where no API exists, checking each change | Company claim | Supported |  | S01 | 2026-11-24 |
 | LA012 | Website qualifies autonomous coverage as "most of it" | Company claim | Supported | Verified as published | S01 | 2026-11-24 |
