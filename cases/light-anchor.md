@@ -144,20 +144,20 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| LA001 | Founders Chase Kim and Sangha Park, ex-Sendbird | Verified | Supported |  | S01 | 2026-11-24 |
-| LA002 | YC Fall 2026 batch; team size 2 | Verified | Supported |  | S01 / S02 | 2026-11-30 |
-| LA003 | Launch post on 2026-11-24 | Verified | Supported |  | S01 | 2026-11-24 |
+| LA001 | Founders Chase Kim and Sangha Park, ex-Sendbird | Company claim | Supported |  | S01 | 2026-11-24 |
+| LA002 | YC Fall 2026 batch; team size 2 | Company claim | Supported |  | S01 / S02 | 2026-11-30 |
+| LA003 | Launch post on 2026-11-24 | Company claim | Supported |  | S01 | 2026-11-24 |
 | LA004 | $10m annualised product revenue in three months | Company claim | Supported | Company claim — unaudited | S01 | 2026-11-24 |
 | LA005 | 20,000+ US customers | Company claim | Supported | Company claim — unaudited | S01 | 2026-11-24 |
 | LA006 | 70% average weekly growth | Company claim | Supported | Company claim — unaudited | S01 | 2026-11-24 |
 | LA007 | Ten brands under operation | Company claim | Conflict | Company claim; conflicts with S02 | S01 | 2026-11-24 |
-| LA008 | Seven brands under operation | Verified | Conflict | Verified as published; conflicts with S01 | S02 | 2026-11-30 |
-| LA009 | Three modes: agency, market operator, in-house brands | Verified | Supported | Verified as published | S01 | 2026-11-24 |
+| LA008 | Seven brands under operation | Verified as reported | Conflict | Verified as published; conflicts with S01 | S02 | 2026-11-30 |
+| LA009 | Three modes: agency, market operator, in-house brands | Company claim | Supported | Verified as published | S01 | 2026-11-24 |
 | LA010 | Company World Model: creatives, spend, inventory, suppliers, tickets | Company claim | Supported |  | S01 | 2026-11-24 |
 | LA011 | Agents operate where no API exists, checking each change | Company claim | Supported |  | S01 | 2026-11-24 |
-| LA012 | Website qualifies autonomous coverage as "most of it" | Verified | Supported | Verified as published | S01 | 2026-11-24 |
+| LA012 | Website qualifies autonomous coverage as "most of it" | Company claim | Supported | Verified as published | S01 | 2026-11-24 |
 | LA013 | nooni reported 2.4× daily budget and 4.3× ROAS | Company claim | Supported | Company / partner claim | S01 | 2026-11-24 |
-| LA014 | Open roles in brand ops, Meta ads and AI UGC | Verified | Supported |  | S02 | 2026-11-30 |
+| LA014 | Open roles in brand ops, Meta ads and AI UGC | Verified as reported | Supported |  | S02 | 2026-11-30 |
 | LA015 | Shared decision record, not the agent, is the compounding asset | Hypothesis | Supported |  | Derived | 2026-11-30 |
 
 ### Sources

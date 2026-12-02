@@ -144,12 +144,12 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| BD001 | $6m seed round co-led by General Catalyst and A Capital | Verified | Supported |  | S01 | 2025-11-13 |
-| BD002 | Paul Graham personal investment and the 45-minute pivot conversation | Verified | Supported |  | S01 | 2025-11-13 |
-| BD003 | Founders Tyler Rose (18) and Navvye Anand (19) | Verified | Supported |  | S01 | 2025-11-13 |
-| BD004 | Founded 2024; YC Winter 2025 batch | Verified | Supported |  | S01 | 2025-11-13 |
-| BD005 | 2023 Wolfram Summer Research; PLAPT work cited in Nature Scientific Reports | Verified | Supported |  | S01 | 2025-11-13 |
-| BD006 | Model changed from selling AI tools to licensing self-discovered molecules | Verified | Supported |  | S01 | 2025-11-13 |
+| BD001 | $6m seed round co-led by General Catalyst and A Capital | Verified as reported | Supported |  | S01 | 2025-11-13 |
+| BD002 | Paul Graham personal investment and the 45-minute pivot conversation | Verified as reported | Supported |  | S01 | 2025-11-13 |
+| BD003 | Founders Tyler Rose (18) and Navvye Anand (19) | Verified as reported | Supported |  | S01 | 2025-11-13 |
+| BD004 | Founded 2024; YC Winter 2025 batch | Verified as reported | Supported |  | S01 | 2025-11-13 |
+| BD005 | 2023 Wolfram Summer Research; PLAPT work cited in Nature Scientific Reports | Verified as reported | Supported |  | S01 | 2025-11-13 |
+| BD006 | Model changed from selling AI tools to licensing self-discovered molecules | Verified as reported | Supported |  | S01 | 2025-11-13 |
 | BD007 | Foldwell reported 4× faster than AlphaFold 3 | Company claim | Supported |  | S01 | 2025-11-13 |
 | BD008 | PLAPT reported to scan known synthesised compounds in under six hours | Company claim | Supported |  | S01 | 2025-11-13 |
 | BD009 | APPT reported 1.7× on Affinity Benchmark v5.5 | Company claim | Supported |  | S01 | 2025-11-13 |

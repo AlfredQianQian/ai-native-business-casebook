@@ -148,17 +148,17 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| G001 | $4M pre-seed financing, October 2026 | Verified | Supported |  | S02 | 2026-10-20 |
-| G002 | Investor list: VentureFriends, Acadian, TinyVC, Heartfelt, Kima | Verified | Supported |  | S02 | 2026-10-20 |
-| G003 | Starting price $500/month; no setup fee, no hourly billing | Verified | Supported |  | S01 | 2026-11-24 |
+| G001 | $4M pre-seed financing, October 2026 | Verified as reported | Supported |  | S02 | 2026-10-20 |
+| G002 | Investor list: VentureFriends, Acadian, TinyVC, Heartfelt, Kima | Verified as reported | Supported |  | S02 | 2026-10-20 |
+| G003 | Starting price $500/month; no setup fee, no hourly billing | Company claim | Supported |  | S01 | 2026-11-24 |
 | G004 | Five-business-day close commitment | Verified | Supported | Verified (published text) | S01 | 2026-11-24 |
 | G005 | More than $40M in transactions reconciled | Company claim | Supported |  | S02 | 2026-10-20 |
 | G006 | Team experience with 300+ startups — not Gradient customer count | Company claim | Supported |  | S01 | 2026-11-24 |
-| G007 | Founder identities and prior roles | Verified | Supported |  | S02 | 2026-10-20 |
+| G007 | Founder identities and prior roles | Verified as reported | Supported |  | S02 | 2026-10-20 |
 | G008 | Team of 7 at reporting date | Verified | Supported |  | S02 / S03 | 2026-10-20 |
 | G009 | Under-one-hour onboarding | Company claim | Supported |  | S01 | 2026-11-24 |
 | G010 | Customer data not used for model training | Company claim | Supported |  | S01 | 2026-11-24 |
-| G011 | Bench ceased operations 2024-12-27 after $113M raised | Verified | Supported |  | S04 | 2024-12-27 |
+| G011 | Bench ceased operations 2024-12-27 after $113M raised | Verified as reported | Supported |  | S04 | 2024-12-27 |
 | G012 | Fixed-fee economics depend on CPA hours per client | Hypothesis | Supported |  | Derived | 2026-11-25 |
 
 ### Sources

@@ -167,7 +167,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | V001 | $9m pre-seed announced 2026-10-14; Uncork and Field Ventures co-lead | Verified | Supported |  | S01 / S04 | 2026-10-14 |
 | V002 | Approximately 20 customers at time of Forbes report | Verified as reported | Unconfirmed |  | S02 | 2026-10-14 |
 | V003 | 300+ integrations | Company claim | Supported | Company claim — published statement, capability untested | S07 | 2026-11-25 |
-| V004 | Task / Role / Function tiers at $1,000 / $2,500 / $5,000 per month; $0.003 overage | Verified | Supported | Verified as published | S07 | 2026-11-25 |
+| V004 | Task / Role / Function tiers at $1,000 / $2,500 / $5,000 per month; $0.003 overage | Company claim | Supported | Verified as published | S07 | 2026-11-25 |
 | V005 | ARR above $1m four weeks after launch | Company claim | Supported | Company claim — annualised run rate | S02 / S07 | 2026-11-25 |
 | V006 | ~3,500 audit decisions, 97% accuracy, $600k invoice value | Company claim | Supported | Company claim — accuracy definition undisclosed; value is not savings or revenue | S07 | 2026-11-25 |
 | V007 | Check-call approval 77.7% → 97.3%; 348 emails / 170 shipments / 80 days | Company claim | Supported | Company claim — founding GTM lead quoted in trade press | S03 | 2026-10 |

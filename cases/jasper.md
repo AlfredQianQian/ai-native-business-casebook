@@ -147,21 +147,21 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| J001 | $125m Series A led by Insight Partners | Verified | Supported |  | S01 | 2022-10-18 |
-| J002 | Valuation reported as $1.5bn after correction from $1.7bn | Verified | Supported |  | S01 | 2022-10-18 |
-| J003 | TechCrunch correction note retained in the record | Verified | Supported |  | S01 | 2022-10-18 |
+| J001 | $125m Series A led by Insight Partners | Verified as reported | Supported |  | S01 | 2022-10-18 |
+| J002 | Valuation reported as $1.5bn after correction from $1.7bn | Verified as reported | Supported |  | S01 | 2022-10-18 |
+| J003 | TechCrunch correction note retained in the record | Verified as reported | Supported |  | S01 | 2022-10-18 |
 | J004 | ARR $42.5m in 2021, $80m in 2022 | Company claim | Supported | Company claim / third-party report | S02 | 2024-02 |
 | J005 | $80/month majority subscription price | Company claim | Supported |  | S02 | 2024-02 |
 | J006 | 120,000 customers at 2022-10 peak | Company claim | Supported |  | S02 | 2024-02 |
-| J007 | Three founders; agency → Proof → Jasper sequence | Verified | Supported |  | S02 | 2024-02 |
+| J007 | Three founders; agency → Proof → Jasper sequence | Verified as reported | Supported |  | S02 | 2024-02 |
 | J008 | ChatGPT released 43 days after the funding round | Verified | Supported |  | S01 / S02 | 2022-11-30 |
-| J009 | Layoffs announced 2023-07; enterprise focus | Verified | Supported | Verified (company announcement) | S03 | 2023-07-10 |
+| J009 | Layoffs announced 2023-07; enterprise focus | Company claim | Supported | Verified (company announcement) | S03 | 2023-07-10 |
 | J010 | Timothy Young appointed CEO 2023-09-27 | Verified | Supported |  | S02 / S03 | 2023-09-27 |
 | J011 | Internal valuation marked down ~20% | Unconfirmed claim | Unconfirmed | Unconfirmed — former-employee account | S02 | 2023-09 |
 | J012 | 850+ enterprise customers in 2024-10 | Company claim | Supported |  | S03 | 2024-10 |
-| J013 | 2026-08 product line: Product IQ, Claude connector, GEO Agent | Verified | Supported | Verified as published | S04 | 2026-08 |
+| J013 | 2026-08 product line: Product IQ, Claude connector, GEO Agent | Company claim | Supported | Verified as published | S04 | 2026-08 |
 | J014 | Wrapper margin is a rent on a knowledge gap | Hypothesis | Supported |  | Derived | 2026-11-30 |
-| J015 | "$120m → $55m ARR collapse" rejected for lack of audit support | Verified | Rejected | Rejected claim | S05 | 2026-10-29 |
+| J015 | "$120m → $55m ARR collapse" rejected for lack of audit support | Verified as reported | Rejected | Rejected claim | S05 | 2026-10-29 |
 
 ### Sources
 

@@ -2,16 +2,16 @@
 Gradient,ai_position,back-office,V,G004; G005,Linked claims: G004; G005
 Gradient,business_model,ai-native-service,P,G005; G009,Linked claims: G005; G009
 Gradient,human_relationship,human-led,H,G012,G012 is Hypothesis (fixed-fee economics depend on CPA hours); no claim states who performs or owns judgement
-Gradient,pricing,subscription,V,G003,Linked claims: G003
+Gradient,pricing,subscription,P,G003,Linked claims: G003
 Gradient,customer_type,smb,H,,无声明支撑，标签属推断
 Gradient,deliverable,completed-work,V,G004; G005,Linked claims: G004; G005
 Gradient,economic_value_capture_mechanism,professional-augmentation,H,G012,G012 is Hypothesis; no claim states the value-capture logic
 Billow,ai_position,workflow,P,B004; B005; B006,Linked claims: B004; B005; B006
-Billow,business_model,ai-tooling,V,B008,Linked claims: B008
+Billow,business_model,ai-tooling,P,B008,Linked claims: B008
 Billow,human_relationship,human-supervised,P,B010,Linked claims: B010
-Billow,pricing,subscription,V,B008,Linked claims: B008
+Billow,pricing,subscription,P,B008,Linked claims: B008
 Billow,customer_type,professional-firm,H,,无声明支撑，标签属推断
-Billow,deliverable,completed-work,V,B009,Linked claims: B009
+Billow,deliverable,completed-work,P,B009,Linked claims: B009
 Billow,economic_value_capture_mechanism,workflow-automation,P,B005,Linked claims: B005
 Enjamb Labs,ai_position,data-infrastructure,P,E005; E006,Linked claims: E005; E006
 Enjamb Labs,business_model,ai-tooling,P,E005; E009,Linked claims: E005; E009
@@ -35,13 +35,13 @@ Base44,customer_type,smb,P,XB003,Linked claims: XB003
 Base44,deliverable,software,P,XB003,Linked claims: XB003
 Base44,economic_value_capture_mechanism,application-delivery,P,XB003,Linked claims: XB003
 Evos,ai_position,execution-layer,P,V006; V007,Linked claims: V006; V007
-Evos,business_model,outcome-based-service,V,V004,Linked claims: V004
+Evos,business_model,outcome-based-service,P,V004,Linked claims: V004
 Evos,human_relationship,graded-autonomy,P,V007; V009,Linked claims: V007; V009
-Evos,pricing,outcome-based,V,V004,Linked claims: V004
+Evos,pricing,outcome-based,P,V004,Linked claims: V004
 Evos,customer_type,smb,P,V002,Linked claims: V002
 Evos,deliverable,outcome,P,V006; V007,Linked claims: V006; V007
 Evos,economic_value_capture_mechanism,operational-outcome,P,V006,Linked claims: V006
-Jasper,ai_position,workflow,V,J013,Linked claims: J013
+Jasper,ai_position,workflow,P,J013,Linked claims: J013
 Jasper,business_model,ai-enabled-service,P,J004; J005,Linked claims: J004; J005
 Jasper,human_relationship,human-supervised,H,,无声明支撑，标签属推断
 Jasper,pricing,NA,NA,,该维度无标签
@@ -49,27 +49,27 @@ Jasper,customer_type,enterprise,P,J012,Linked claims: J012
 Jasper,deliverable,completed-work,P,J012,Linked claims: J012
 Jasper,economic_value_capture_mechanism,workflow-automation,H,J014,J014 is Hypothesis; no claim states the value-capture logic
 Coconote,ai_position,front-office,P,C003,Linked claims: C003
-Coconote,business_model,subscription,V,C011,Linked claims: C011
+Coconote,business_model,subscription,P,C011,Linked claims: C011
 Coconote,human_relationship,human-led,H,,无声明支撑，标签属推断
-Coconote,pricing,subscription,V,C011,Linked claims: C011
+Coconote,pricing,subscription,P,C011,Linked claims: C011
 Coconote,customer_type,individual,P,C014,Linked claims: C014
 Coconote,deliverable,completed-work,H,C015,C015 is Hypothesis; no claim states the deliverable form
 Coconote,economic_value_capture_mechanism,workflow-completion,H,C015,C015 is Hypothesis; no claim states the value-capture logic
 Bindwell,ai_position,back-office,P,BD007; BD008,Linked claims: BD007; BD008
-Bindwell,business_model,ai-tooling,V,BD006,Linked claims: BD006
+Bindwell,business_model,ai-tooling,P,BD006,Linked claims: BD006
 Bindwell,human_relationship,human-supervised,H,,无声明支撑，标签属推断
 Bindwell,pricing,NA,NA,,该维度无标签
 Bindwell,customer_type,enterprise,H,,无声明支撑，标签属推断
 Bindwell,deliverable,data,P,BD007; BD008,Linked claims: BD007; BD008
-Bindwell,economic_value_capture_mechanism,ip-licensing,V,BD006,Linked claims: BD006
+Bindwell,economic_value_capture_mechanism,ip-licensing,P,BD006,Linked claims: BD006
 Light Anchor,ai_position,execution-layer,P,LA010; LA011,Linked claims: LA010; LA011
-Light Anchor,business_model,ai-native-service,V,LA009,Linked claims: LA009
-Light Anchor,human_relationship,human-supervised,V,LA012,Linked claims: LA012
+Light Anchor,business_model,ai-native-service,P,LA009,Linked claims: LA009
+Light Anchor,human_relationship,human-supervised,P,LA012,Linked claims: LA012
 Light Anchor,pricing,NA,NA,,该维度无标签
 Light Anchor,customer_type,smb,P,LA005,Linked claims: LA005
 Light Anchor,deliverable,completed-work,P,LA013,Linked claims: LA013
 Light Anchor,economic_value_capture_mechanism,shared-operating-platform,P,LA010,Linked claims: LA010
-Unbabel,ai_position,workflow,V,UB009,Linked claims: UB009
+Unbabel,ai_position,workflow,P,UB009,Linked claims: UB009
 Unbabel,business_model,ai-enabled-service,P,UB007; UB008,Linked claims: UB007; UB008
 Unbabel,human_relationship,human-supervised,P,UB008; UB011,Linked claims: UB008; UB011
 Unbabel,pricing,NA,NA,,该维度无标签
@@ -84,11 +84,11 @@ Eidonai,customer_type,research-lab,P,EI014; EI015,Linked claims: EI014; EI015
 Eidonai,deliverable,data,V,EI006; EI007,Linked claims: EI006; EI007
 Eidonai,economic_value_capture_mechanism,knowledge-data-infrastructure,H,EI021; EI022,EI021 and EI022 are Hypothesis; no claim states the value-capture logic
 Fish Audio,ai_position,application-delivery,P,FA005; FA006,Linked claims: FA005; FA006
-Fish Audio,business_model,usage-based-platform,V,FA010; FA011,Linked claims: FA010; FA011
+Fish Audio,business_model,usage-based-platform,P,FA010; FA011,Linked claims: FA010; FA011
 Fish Audio,human_relationship,human-supervised,H,,无声明支撑，标签属推断
-Fish Audio,pricing,usage-based,V,FA010; FA011,Linked claims: FA010; FA011
+Fish Audio,pricing,usage-based,P,FA010; FA011,Linked claims: FA010; FA011
 Fish Audio,customer_type,individual,P,FA005,Linked claims: FA005
-Fish Audio,deliverable,software,V,FA009; FA012,Linked claims: FA009; FA012
+Fish Audio,deliverable,software,P,FA009; FA012,Linked claims: FA009; FA012
 Fish Audio,economic_value_capture_mechanism,application-delivery,P,FA014,Linked claims: FA014
 Copperlane,ai_position,workflow,P,CP003; CP009,Linked claims: CP003; CP009
 Copperlane,business_model,ai-native-service,P,CP003; CP010,Linked claims: CP003; CP010
@@ -105,9 +105,9 @@ Corgi,customer_type,smb,P,CG007,Linked claims: CG007
 Corgi,deliverable,outcome,P,CG004; CG011,Linked claims: CG004; CG011
 Corgi,economic_value_capture_mechanism,operational-outcome,P,CG004,Linked claims: CG004
 Doola,ai_position,connection-layer,P,DL004; DL009,Linked claims: DL004; DL009
-Doola,business_model,subscription,V,DL005,Linked claims: DL005
+Doola,business_model,subscription,P,DL005,Linked claims: DL005
 Doola,human_relationship,human-supervised,H,,无声明支撑，标签属推断
-Doola,pricing,subscription,V,DL005,Linked claims: DL005
+Doola,pricing,subscription,P,DL005,Linked claims: DL005
 Doola,customer_type,smb,P,DL007; DL008,Linked claims: DL007; DL008
 Doola,deliverable,completed-work,P,DL004,Linked claims: DL004
 Doola,economic_value_capture_mechanism,workflow-completion,P,DL013,Linked claims: DL013
@@ -160,11 +160,11 @@ mianbi-pineapi,pricing,transaction-based,P,MP001,Linked claims: MP001
 mianbi-pineapi,customer_type,individual,P,MP006,Linked claims: MP006
 mianbi-pineapi,deliverable,physical-device,V,MP012; MP015,Linked claims: MP012; MP015
 mianbi-pineapi,economic_value_capture_mechanism,application-delivery,P,MP017; MP018,Linked claims: MP017; MP018
-fathom-ai,ai_position,workflow,V,FH005; FH007,Linked claims: FH005; FH007
+fathom-ai,ai_position,workflow,P,FH005; FH007,Linked claims: FH005; FH007
 fathom-ai,business_model,subscription,P,FH011; FH013,Linked claims: FH011; FH013
 fathom-ai,human_relationship,human-supervised,P,FH009; FH015,Linked claims: FH009; FH015
 fathom-ai,pricing,subscription,P,FH012; FH013,Linked claims: FH012; FH013
-fathom-ai,customer_type,smb,V,FH008; FH017,Linked claims: FH008; FH017
+fathom-ai,customer_type,smb,P,FH008; FH017,Linked claims: FH008; FH017
 fathom-ai,deliverable,completed-work,P,FH005,Linked claims: FH005
 fathom-ai,economic_value_capture_mechanism,workflow-completion,H,FH016; FH019,FH016 and FH019 are Hypothesis; no claim states the value-capture logic
 naive,ai_position,connection-layer,P,NV011; NV014,Linked claims: NV011; NV014

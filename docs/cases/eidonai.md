@@ -174,7 +174,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
 | EI001 | Shutdown announced 2026-09-23 by co-founder Sam Padilla on X | Verified | Supported | Verified (primary) | S01 | 2026-09-23 |
-| EI002 | $3.5m seed round, 2024-11, led by Framework Ventures | Verified | Supported |  | S02 | 2024-11 |
+| EI002 | $3.5m seed round, 2024-11, led by Framework Ventures | Verified as reported | Supported |  | S02 | 2024-11 |
 | EI003 | Timeline: gamified data app (early 2024) → seed (2024-11) → robotics-data pivot (early 2025) | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
 | EI004 | Eidon Tracker: IMU wearable, 7-DoF arm tracking plus egocentric video; Eidon Glove 16-DoF | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
 | EI005 | More than 50 collectors across multiple countries | Verified as reported | Unconfirmed |  | S01 / S02 | 2026-09-23 |
@@ -184,7 +184,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | EI009 | Collector pay about 10% of sale price | Company claim | Supported | Company claim (founder accounting) | S01 | 2026-09-23 |
 | EI010 | Cost stack of hardware, breakage, tariffs, assembly, QA and re-recording, all before sale | Company claim | Supported | Company claim (founder accounting) | S01 | 2026-09-23 |
 | EI011 | Generic egocentric video at $2–5/hour against $5–20/hour production cost | Company claim | Supported | Verified (competitor founder) | S03 | 2026-07-07 |
-| EI012 | Hardware fixed data format; unstored sensor readings unrecoverable; Tracker cannot capture finger joints | Verified | Supported | Verified (founder admission) | S01 | 2026-09-23 |
+| EI012 | Hardware fixed data format; unstored sensor readings unrecoverable; Tracker cannot capture finger joints | Company claim | Supported | Verified (founder admission) | S01 | 2026-09-23 |
 | EI013 | "If we had bet on finger-tracking gloves, Eidon might still be here" | Company claim | Supported | Founder statement (counterfactual) | S01 | 2026-09-23 |
 | EI014 | 20–50 global decision makers able to approve million-dollar data purchases | Company claim | Supported | Company claim (founder estimate) | S05 | 2026-10 |
 | EI015 | Figure AI Index: 44,000 weekly active contributors, 16m clips, over $1bn in data and compute over 12 months | Verified as reported | Unconfirmed | Verified as reported (company announcement via press) | S04 | 2026-10-26 |

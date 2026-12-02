@@ -175,10 +175,10 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | UB003 | Founder age not disclosed | Unconfirmed claim | Evidence gap; Unconfirmed | Disclosure gap | S07 | 2026-10-18 |
 | UB004 | About $91m cumulative funding, incl. $23m Series B (2018) and $60m Series C (2019, Point72-led) | Verified as reported | Unconfirmed |  | S05 | 2026-10-16 |
 | UB005 | Alternative funding figure "over $100m" | Unconfirmed claim | Conflict; Unconfirmed | Unconfirmed — conflicting | S02 | 2026-07 |
-| UB006 | COMET open-source quality metric adopted as an industry standard | Verified | Supported | Verified as published | S05 | 2026-10-16 |
+| UB006 | COMET open-source quality metric adopted as an industry standard | Verified as reported | Supported | Verified as published | S05 | 2026-10-16 |
 | UB007 | TowerLLM claimed to outperform GPT-4o | Company claim | Supported |  | S05 | 2026-10-16 |
 | UB008 | 55,000 freelance translators at peak | Company claim | Supported |  | S05 | 2026-10-16 |
-| UB009 | Product is a plugin embedded in Zendesk / Salesforce / Intercom with per-segment MT Score routing | Verified | Supported | Verified as published | S07 | 2026-10-18 |
+| UB009 | Product is a plugin embedded in Zendesk / Salesforce / Intercom with per-segment MT Score routing | Verified as reported | Supported | Verified as published | S07 | 2026-10-18 |
 | UB010 | Customers Booking.com, Microsoft, easyJet; one account adds Facebook / Oculus | Verified as reported | Unconfirmed |  | S05 | 2026-10-16 |
 | UB011 | 2023 prediction: human involvement in translation to fall from 95% to zero in three years | Verified as reported | Unconfirmed | Verified as reported statement | S06 | 2023 |
 | UB012 | Revenue about €15.7m (2024-06) to €8.541m (2025-06), −45.6% | Verified as reported | Unconfirmed | Verified as reported (court files via press) | S01 | 2026-01-08 |

@@ -158,24 +158,24 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| FH001 | Founders Sam Brown (48), Ben Hooten (39), Dan Crump (56); no programmer among them | Verified | Supported |  | S01 | 2026-04 |
+| FH001 | Founders Sam Brown (48), Ben Hooten (39), Dan Crump (56); no programmer among them | Verified as reported | Supported |  | S01 | 2026-04 |
 | FH002 | Brown laid off in July 2025 after 25 years in technology | Verified | Supported |  | S01, S02 | 2026-04 |
-| FH003 | Brown's "blessing / head start" quote | Verified | Supported |  | S01 | 2026-04 |
-| FH004 | Origin: Gunhus complaint at an industry gathering and Hooten's weekend response | Verified | Supported |  | S01 | 2026-04 |
+| FH003 | Brown's "blessing / head start" quote | Verified as reported | Supported |  | S01 | 2026-04 |
+| FH004 | Origin: Gunhus complaint at an industry gathering and Hooten's weekend response | Verified as reported | Supported |  | S01 | 2026-04 |
 | FH005 | Product built from off-the-shelf AI tools and named Fathom Prospector. Launch year 2025 is a Dealroom listing (S03); the Fortune timeline (S01) is compatible with it but does not confirm a founding date | Verified as reported | Conflict | Verified as reported conflict | S01, S03 | 2026-04 / n.d. |
 | FH006 | $300 start-up capital and no external funding | Verified | Supported |  | S01, S03 | 2026-04 |
-| FH007 | Twelve AI agents with four functions named | Verified | Supported |  | S01 | 2026-04 |
-| FH008 | Six pilot customers, each paying with personal funds | Verified | Supported |  | S01 | 2026-04 |
+| FH007 | Twelve AI agents with four functions named | Verified as reported | Supported |  | S01 | 2026-04 |
+| FH008 | Six pilot customers, each paying with personal funds | Verified as reported | Supported |  | S01 | 2026-04 |
 | FH009 | Hooten closed $440K on his first day using the product | Company claim | Supported |  | S01 | 2026-04 |
 | FH010 | Tiger Aesthetics: zero new customers in 2024 and 225 in one quarter | Company claim | Supported |  | S01 | 2026-04 |
 | FH011 | $300K ARR at 12 weeks, founder-reported | Company claim | Supported |  | S01 | 2026-04 |
 | FH012 | $5M ARR year-end target | Company claim | Supported |  | S01 | 2026-04 |
 | FH013 | Partnership with monthly profit distribution and positive cash flow | Verified as reported | Unconfirmed |  | S01 | 2026-04 |
-| FH014 | Venture terms rejected because they required engineering and customer-success teams | Verified | Supported |  | S01 | 2026-04 |
+| FH014 | Venture terms rejected because they required engineering and customer-success teams | Verified as reported | Supported |  | S01 | 2026-04 |
 | FH015 | Territory map, ZIP-code ranking, Google-data talk tracks and role-play training | Company claim | Supported |  | S03, S04 | 2026-04 |
 | FH016 | Gross margin 70-90%+ or 90%+ and operating cost under 10% of revenue | Hypothesis | Supported | Company claim / author analysis | S01 | 2026-04 |
-| FH017 | Customers are field reps at device makers, injectable companies and distributors | Verified | Supported |  | S03, S04 | 2026-04 |
-| FH018 | Separate meeting-notes Fathom owned by Richard White reports $30M ARR | Verified | Supported |  | S05, S06 | 2026-11-30 |
+| FH017 | Customers are field reps at device makers, injectable companies and distributors | Company claim | Supported |  | S03, S04 | 2026-04 |
+| FH018 | Separate meeting-notes Fathom owned by Richard White reports $30M ARR | Verified as reported | Supported |  | S05, S06 | 2026-11-30 |
 | FH019 | Domain data and customer proof as the moat | Hypothesis | Supported |  | Derived | 2026-09-30 |
 | FH020 | Narrow vertical as both cost advantage and growth ceiling | Hypothesis | Supported |  | Derived | 2026-09-30 |
 

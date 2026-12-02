@@ -165,7 +165,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | CP003 | ~4 hours of document review compressed to minutes; 25× efficiency claimed | Company claim | Supported |  | S01, S04 | 2026 |
 | CP004 | Founders Athan Zhang (Princeton CS, ex-Five Rings) and Brianna Lin (Penn M&T, ex-trader) | Verified as reported | Unconfirmed |  | S03, S07 | 2026 |
 | CP005 | YC W26; first company from an in-batch YC merger, as reported | Verified as reported | Unconfirmed |  | S02, S03, S07 | 2026 |
-| CP006 | Team of two at the YC page snapshot | Verified | Supported |  | S02 | 2026 |
+| CP006 | Team of two at the YC page snapshot | Verified as reported | Supported |  | S02 | 2026 |
 | CP007 | Headquarters: San Francisco vs Mountain View | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict | S02, S08 | 2026 |
 | CP008 | Seed participant lists differ across company blog, FinSMEs/VC Tavern and Dealroom | Verified as reported | Conflict; Unconfirmed | Verified as reported conflict | S04, S05, S06 | 2026 |
 | CP009 | Penny workflow: read bank statements/tax returns/credit reports, verify, chase, draft explanation letter, hand off clean file | Company claim | Supported |  | S01, S03 | 2026 |

@@ -160,9 +160,9 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| E001 | YC Spring 2026 (P26), team of 2, San Francisco, partner Nicolas Dessaigne | Verified | Supported |  | S01 / S03 | 2026-11-30 |
+| E001 | YC Spring 2026 (P26), team of 2, San Francisco, partner Nicolas Dessaigne | Company claim | Supported |  | S01 / S03 | 2026-11-30 |
 | E002 | Founding year: 2025 (YC) vs 2026 (directories) | Verified | Conflict | Verified conflict | S01 / S05 | 2026-11-30 |
-| E003 | "Earned Intelligence" / "Intelligence is earned" positioning | Verified | Supported | Verified as published | S01 / S02 | 2026-11-30 |
+| E003 | "Earned Intelligence" / "Intelligence is earned" positioning | Company claim | Supported | Verified as published | S01 / S02 | 2026-11-30 |
 | E004 | Work with 13 AI and robotics labs | Company claim | Supported |  | S01 / S02 | 2026-11-30 |
 | E005 | Named integration targets and their functionality | Company claim | Supported |  | S02 / S03 | 2026-11-30 |
 | E006 | 130+ life-science companies served | Company claim | Supported |  | S03 | 2026-10-17 |

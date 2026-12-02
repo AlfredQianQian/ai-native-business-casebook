@@ -187,14 +187,14 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | FA007 | Shijia Liao, chief scientist, former NVIDIA researcher; Fish Speech trained on one consumer RTX 4090 | Verified as reported | Unconfirmed |  | S01 / S08 | 2024-07 |
 | FA008 | Rissa Cao, CEO, formerly Amazon Alexa and Meta; PixAI co-founder | Company claim | Supported | Company statement | S01 / S08 | 2026-07-28 |
 | FA009 | Fish Speech GitHub stars in the 31k–33.3k range across sources | Company claim | Conflict | Conflicting | S04 / S08 | 2026-10-21 |
-| FA010 | Subscription tiers: free, Plus $11, Pro $75, Max $749, Enterprise custom | Verified | Supported | Verified as published | S02 | 2026-10-21 |
-| FA011 | API rates: TTS $15/million bytes, ASR $0.36/hour, Voice Design $0.01/call | Verified | Supported | Verified as published | S03 | 2026-10-21 |
-| FA012 | Community licence; flagship weights under research licence; commercial use via paid API | Verified | Supported | Verified as published | S04 | 2026-10-21 |
+| FA010 | Subscription tiers: free, Plus $11, Pro $75, Max $749, Enterprise custom | Company claim | Supported | Verified as published | S02 | 2026-10-21 |
+| FA011 | API rates: TTS $15/million bytes, ASR $0.36/hour, Voice Design $0.01/call | Company claim | Supported | Verified as published | S03 | 2026-10-21 |
+| FA012 | Community licence; flagship weights under research licence; commercial use via paid API | Company claim | Supported | Verified as published | S04 | 2026-10-21 |
 | FA013 | TTS-Arena first for seven months; 66% blind-listener preference for S2.1 Pro | Company claim | Supported |  | S01 / S08 | 2026-07-28 |
 | FA014 | Enterprises and developers contribute about two-thirds of revenue | Company claim | Supported | Company claim via press | S06 | 2026-10 |
-| FA015 | Partner logos including HeyGen, LiveKit, Retell, Sanas and OpenArt | Verified | Supported | Verified as published | S05 | 2026-10-21 |
-| FA016 | Language coverage: 83 in platform description versus "more than 30" in public hook | Verified | Conflict | Conflicting | S05 / S07 | 2026-10-21 |
-| FA017 | Voice-sample length estimates range from about five to fifteen seconds | Verified | Conflict | Conflicting | S08 | 2026-10 |
+| FA015 | Partner logos including HeyGen, LiveKit, Retell, Sanas and OpenArt | Company claim | Supported | Verified as published | S05 | 2026-10-21 |
+| FA016 | Language coverage: 83 in platform description versus "more than 30" in public hook | Verified as reported | Conflict | Conflicting | S05 / S07 | 2026-10-21 |
+| FA017 | Voice-sample length estimates range from about five to fifteen seconds | Verified as reported | Conflict | Conflicting | S08 | 2026-10 |
 | FA018 | User-uploaded voices raise an unauthorized-cloning dispute; company states automated takedown with handling as fast as three minutes | Company claim | Supported | Company claim — not independently verified | S07 | 2026-11-30 |
 | FA019 | Earlier Chinese notes flagged a CTO-name conflict; current record names Shijia Liao and Rissa Cao | Unconfirmed claim | Unconfirmed | Unresolved provenance item | S09 | 2026-10-21 |
 | FA020 | Finished studio voice-over reported around $300 per hour | Third-party estimate | Unconfirmed | Industry estimate, not single source | S08 | 2026-10 |
