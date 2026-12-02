@@ -5,8 +5,8 @@
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
   "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
-  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v2.1.1",
-  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v2.1.1/DATASET.json",
+  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v2.4.3",
+  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v2.4.3/DATASET.json",
   "case_content_pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
   "license": "CC-BY-NC-4.0",
   "author": "Alfred QIAN QIAN",
@@ -33,7 +33,7 @@
       "Evidence gap",
       "Unconfirmed"
     ],
-    "boundary": "Verified requires two independent public sources or a regulatory filing / company-results disclosure. \"Verified as reported\" only verifies that a source said something; it is excluded from Verified-only sensitivity coding. Original free-text labels are retained in Evidence Note."
+    "boundary": "Verified requires two independent public sources, a regulatory filing / company-results disclosure, or a product fact (price, tier, feature, product form) published on the company's own page. A company page verifies that a fact was published on a given date; it does not verify that an advertised capability works as claimed in production. \"Verified as reported\" only verifies that a source said something; it is excluded from Verified-only recoding. \"Verified as published\" verifies the publication event, not the underlying capability."
   },
   "verification_status_values": [
     "Current",
