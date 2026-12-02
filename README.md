@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v2.0.0 — controlled evidence vocabulary and analysis-unit clarification.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v2.1.0 — source audit and provenance corrections.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them. v2.1.0 records a source-level audit: A-level URLs added for four cases, Chatbase provenance and evidence type corrected, and Higgsfield financing reported as one 2026-08 round.
 
 ### Relationship to separate theoretical research
 

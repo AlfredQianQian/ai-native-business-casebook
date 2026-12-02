@@ -5,7 +5,7 @@ description: "Project positioning, evidence standard, case list, and how this pr
 
 # AI-Native Business Casebook
 
-> **Status: v2.0.0 — controlled evidence vocabulary and analysis-unit clarification.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them.
+> **Status: v2.1.0 — source audit and provenance corrections.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them. v2.1.0 records a source-level audit: A-level URLs added for four cases, Chatbase provenance and evidence type corrected, and Higgsfield financing reported as one 2026-08 round.
 
 ### Relationship to separate theoretical research
 
@@ -132,6 +132,8 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 | [`llms.txt`](llms.txt) | Low-cost machine-reading entry point; not a guarantee of AI indexing |
 | [`CROSS_CASE_ANALYSIS.md`](CROSS_CASE_ANALYSIS.md) | Descriptive comparison of the current cases, with explicit limits on what the sample supports |
 | [`CASE_TEMPLATE.md`](CASE_TEMPLATE.md) | Standard case structure for new additions |
+| [`docs/methodology/CONSTRUCT_AUDIT.md`](docs/methodology/CONSTRUCT_AUDIT.md) | Stage 1 construct audit of the seven dimensions: overlap findings, priorities and recorded decisions. Descriptive working document; does not change the schema. |
+| [`docs/methodology/CODING_PROTOCOL.md`](docs/methodology/CODING_PROTOCOL.md) | Stage 2 re-coding rules per dimension, multi-label and conflict handling, and the test design that gates any schema change. Descriptive working document. |
 | [`VERSIONING.md`](VERSIONING.md) | Immutable tag URLs and citation format for reproducible references |
 | [`scripts/validate_casebook.py`](scripts/validate_casebook.py) | Offline structural checks: JSON, taxonomy vocabulary, dimension completeness, primary/secondary shape, entity classification consistency, links, claim IDs, evidence/source mapping, controlled evidence types and status, no `not-disclosed` in `pricing` |
 | [`scripts/migrate_v2.py`](scripts/migrate_v2.py) | One-time, versioned v1.3.1→v2.0.0 migration of Evidence Register labels and pricing gaps; retained for provenance |
@@ -158,6 +160,8 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 ## Citation
 
 The permanent Zenodo archive of the current release (v2.0.0) is **[10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128)**. GitHub generates APA and BibTeX formats from [`CITATION.cff`](CITATION.cff) via the **Cite this repository** button. The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24716128.svg)](https://doi.org/10.5281/zenodo.24716128)
 
 ```
 # Excerpt from CITATION.cff (CFF 1.2.0)

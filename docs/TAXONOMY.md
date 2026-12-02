@@ -93,7 +93,7 @@ Three boundaries apply when using these values:
 
 1. Ten candidate logics are not ten verified stable types. Four are each observed in a single entity and must be described as candidates only.
 2. A single case matching a logic does not establish that logic's prevalence or generality.
-3. The value `application-delivery` is currently identical to a value in `ai_position` for six entities. Until that construct overlap is resolved, its frequency must not be interpreted as an established cross-case finding. See `CONSTRUCT_AUDIT.md` (kept alongside the casebook, not in this repository).
+3. The value `application-delivery` is currently identical to a value in `ai_position` for six entities. Until that construct overlap is resolved, its frequency must not be interpreted as an established cross-case finding. See the [Construct Audit](docs/methodology/CONSTRUCT_AUDIT.md) and [Coding Protocol](docs/methodology/CODING_PROTOCOL.md). These are descriptive working documents: they record proposed revisions and re-coding rules, and do not change the published schema.
 
 | Value | Meaning |
 |---|---|

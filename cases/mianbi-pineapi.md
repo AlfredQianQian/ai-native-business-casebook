@@ -179,7 +179,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | MP010 | Li Dahai career: Peking University mathematics, Google China founding employee, Wandoujia, Zhihu CTO from 2018, Mianbi CEO 2023, full-time 2024-06 | Third-party estimate | Unconfirmed | Media reported | S01 | 2026-10-25 |
 | MP011 | Density law: parameters for a given intelligence level halve about every 3.5 months | Company claim | Supported | Company judgment | S01 | 2026-10-25 |
 | MP012 | Pinea Pi announced 2026-02-04 alongside MiniCPM-o 4.5 as an edge intelligent development board for makers and universities, mid-year launch planned | Verified | Supported | Verified, multi-source | S02 | 2026-02-04 |
-| MP013 | Positioning drift from development board in February to personal desktop AI node in October | Verified | Supported | Verified, two-period comparison | S01, S02 | 2026-10-25 |
+| MP013 | Positioning drift from development board in February to personal desktop AI node in October | Verified | Supported | Verified, two-period comparison; S09 confirms the later current-state positioning only | S01, S02, S09 | 2026-12-02 |
 | MP014 | Early reports saying the device is based on Jetson AGX Orin refer to the Pro; Lite uses Intel Core Ultra X7 358H | Verified | Supported | Verified, two-source reconciliation | S01, S02 | 2026-10-25 |
 | MP015 | Kickstarter run from late September to end of October 2026 with a $30 deposit preorder, versus no crowdfunding platform found on 2026-10-25 | Verified | Conflict | Source conflict, both retained | S06, S01 | 2026-10-25 |
 | MP016 | No Pinea Pi unit sales or final crowdfunding figure found; author declines to estimate | Verified as reported | Evidence gap; Unconfirmed | Verified as reported disclosure gap | S01 | 2026-10-25 |
@@ -204,6 +204,8 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 - **S05** — 首席智能官, WeChat publication — 2026-02-05 — media characterisation of Pinea Pi's market-education role — supports MP017
 - **S06** — PRNewswire item cited in the author's series notes — 2026-08-26 — company press distribution cited for pricing, preorder deposit and planned Kickstarter window — supports MP015
 - **S07** — Author's internal Chinese research notes, including the four-part strategic framing and the model-company-hardware series file (2026-10-26 and 2026-10-27; not publicly distributed; retained for provenance) — provenance only — supports MP007, MP023, MP024, MP025, MP026, MP027
+- **S08** — ModelBest (面壁智能) official site, corporate and MiniCPM facts — https://www.modelbest.cn/ — checked 2026-12-02 — primary-source company site; use for company-level background only, not for Pinea Pi hardware claims — supports MP001–MP011 (company-level background)
+- **S09** — Xinhuanet report on the 2026-07-19 WAIC forum, MiniCPM5-2B launch, 38 million downloads as of 2026-06-30 and a named Li Dahai quote — http://www.xinhuanet.com/auto/20260719/bcf02346528a4cf0873587c164e8fa7e/c.html — 2026-07-19 — state-media reporting; post-dates most declaration dates, use for current-state evidence only — supports MP013
 
 ---
 

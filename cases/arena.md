@@ -183,7 +183,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 - **S01** — Arena, Series B announcement and company overview — 2026-10-08 — primary company announcement — supports AR003, AR005, AR006, AR007, AR008, AR009, AR012, AR013, AR015, AR017, AR019
 - **S02** — TechCrunch, Series B coverage with founder interview — 2026-10-08 — third-party reporting with direct quotes — supports AR001, AR002, AR003, AR004, AR006, AR007, AR009, AR010, AR017, AR019
 - **S03** — Arena, Alignment Index research post — 2026-10-08 — primary company research claim — supports AR014
-- **S04** — "The Leaderboard Illusion", 68-page paper by Cohere Labs, AI2, Princeton, Stanford, Waterloo and University of Washington researchers — 2025-04 — third-party academic allegation — supports AR016
+- **S04** — "The Leaderboard Illusion" (arXiv:2504.20879; NeurIPS 2025 Datasets and Benchmarks track), by Cohere Labs, AI2, Princeton, Stanford, Waterloo and University of Washington researchers — https://arxiv.org/abs/2504.20879 — 2025-04 — third-party academic allegation — supports AR016
 - **S05** — PitchBook-derived secondary coverage of team size — early 2026 — third-party database via secondary reporting — supports AR011
 - **S06** — GetLatka profile, cited for a 41-person team, a 100-customer count and a $50k–$500k price band — accessed 2026-11-30 — third-party estimate; the latter two figures are excluded — supports AR011, AR018
 - **S07** — Author's internal Chinese research notes (2026-10-16 and 2026-10-17, converted 2026-11-30), including the source-by-source data reconciliation, rejected figures and the four-part strategic framing (not publicly distributed; retained for provenance) — provenance only — supports AR011, AR012, AR017, AR018

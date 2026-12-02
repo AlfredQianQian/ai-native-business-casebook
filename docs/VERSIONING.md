@@ -11,6 +11,7 @@ description: "Immutable release tags and citation guidance."
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v2.1.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.1.0 | Source audit: A-level URLs added for Arena S04, Explorium S05, Unbabel S04 and Mianbi S08/S09; Chatbase S01-S04 downgraded to `provenance only`, CB003 changed from Verified to Unconfirmed and CB006 corroboration note withdrawn; Higgsfield S05/S06 documented as one financing event; validator now accepts 7 or 8 Evidence Register columns |
 | v2.0.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.0.0 | Evidence Register moved to a controlled vocabulary (six evidence types + status); `not-disclosed` removed from `pricing` and recorded in `evidence_gaps`; analysis unit clarified as AI product/business; Zenodo DOI 10.5281/zenodo.24716128 |
 | v1.3.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.1 | Verification pass on the two hardware cases; research scope widened to cover product lines and partner arrangements; cross-case case count corrected |
 | v1.3.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.0 | Two hardware cases added — Mobvoi and EssilorLuxottica × Meta; 26 cases total |

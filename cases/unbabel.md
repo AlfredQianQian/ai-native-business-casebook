@@ -204,7 +204,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 - **S01** — ECO News (econews.pt), report on Unbabel's financials — published 2026-01-08 — third-party reporting citing court files — supports UB012, UB014, UB021
 - **S02** — devs.com.pt, report on the bankruptcy and liquidation — published 2026-07 — third-party reporting — supports UB005, UB013, UB017, UB020, UB021
 - **S03** — Lusa / AMAN, report on the creditors' liquidation vote — published 2026-07-02 — third-party reporting citing court documents — supports UB018, UB019, UB024–UB028
-- **S04** — TransPerfect acquisition announcement — published 2025-08-22 — primary-source company statement — supports UB015
+- **S04** — TransPerfect announcement of the acquisition of key Unbabel assets, consideration undisclosed — https://www.transperfect.com/press/unbabel-acquisition/ — published 2025-08-22 — primary-source company statement — supports UB015
 - **S05** — getmacha.com company profile and a LinkedIn long-form account by Arthur Wetzel — checked 2026-10-16 — third-party aggregator and secondary account — supports UB001, UB002, UB004, UB006, UB007, UB008, UB010
 - **S06** — Slator and industry media coverage of the 2023 founder prediction — 2023 — third-party reporting — supports UB011
 - **S07** — Author's internal Chinese research notes: cloud draft (2026-10-16) and local final draft v2.1 (2026-10-18), including the data-caliber tables, the 31-versus-36 creditor conflict and the rejected figures (not publicly distributed; retained for provenance) — provenance only — supports UB003, UB009, UB016, UB019

@@ -319,6 +319,13 @@ def check_case(path, vocab):
             if not cells:
                 continue
             if cells[0] == "ID":
+                # Column count is 7 for a single-entity case and 8 for a paired
+                # case with an extra "Entity" column. Both are valid. Never
+                # hard-code 7: that would reject explorium-base44, whose 11
+                # rows are correctly formed. Fields are located by header name.
+                if len(cells) not in (7, 8):
+                    err(f"{name}: Evidence Register has {len(cells)} columns; "
+                        "expected 7 (single-entity) or 8 (paired case with Entity)")
                 if "Source" in cells:
                     source_idx = cells.index("Source")
                 else:

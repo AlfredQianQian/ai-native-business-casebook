@@ -6,7 +6,7 @@
 |---|---|
 | Category | Website customer-service agents · Bootstrapped PLG SaaS · Founder-reported metrics |
 | Company Status | Active |
-| Verification Status | Needs Re-verification |
+| Verification Status | Needs Re-verification (v2.1.0: no usable Verified claim; S01-S04 share brand or distribution channel) |
 | Case Created | 2026-09-30 |
 | Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
@@ -165,10 +165,10 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 |---|---|---|---|---|
 | CB001 | Demo tweet on 2023-02-04 from a 16-follower account; 1,500+ likes | Verified as reported | Unconfirmed |  | S01, S02 | 2023-02-04 |
 | CB002 | First paying customer at $10/month reported 30 minutes after the tweet | Verified as reported | Conflict; Unconfirmed | Verified as reported; conflict retained | S01, S02 | 2023-02-04 |
-| CB003 | Alternative timing "within 2 hours" retained as a rejected caliber | Verified | Rejected | Rejected caliber | S02 | not recorded |
+| CB003 | Alternative timing "within 2 hours" retained as a rejected caliber | Unconfirmed claim | Rejected | Rejected caliber; source S02 founderorigin could not be located or independently verified | S02 | not recorded |
 | CB004 | MVP built in two weeks; six-week and two-month calibers retained | Company claim | Conflict | Company claim; conflict retained | S03, S01 | not recorded |
 | CB005 | Meta issued no return offer; offer-rescinded and "chose not to stay" calibers retained | Verified as reported | Conflict; Unconfirmed | Verified as reported; conflict retained | S04, S03 | not recorded |
-| CB006 | $0 outside capital and no sales team through a claimed $8M ARR | Company claim | Supported | Company claim, multi-source corroborated | S03, S01, S04 | not recorded |
+| CB006 | $0 outside capital and no sales team through a claimed $8M ARR | Company claim | Supported | Company claim; prior multi-source corroboration note withdrawn because S01-S04 share a brand and distribution channel | S03, S01, S04 | not recorded |
 | CB007 | Two failed courses while building the product | Verified as reported | Unconfirmed |  | S03, S01 | not recorded |
 | CB008 | O-1 visa granted 2026-04; later resident in San Francisco | Verified as reported | Unconfirmed |  | S03 | 2026-04 |
 | CB009 | $1M offer for the source code declined in month 3 | Company claim | Supported |  | S01, S03 | 2023 (month 3) |
@@ -187,10 +187,12 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 Outlet names are reproduced from the internal notes; where no link was recorded in those notes, none is invented.
 
-- **S01** — remarkablemag, founder profile and launch account — link not recorded in the source notes — third-party reporting — supports CB001, CB002, CB004, CB006, CB007, CB017
-- **S02** — founderorigin, launch-story account — link not recorded in the source notes — third-party reporting — supports CB001, CB002, CB003
-- **S03** — yespress, founder profile — link not recorded in the source notes — third-party reporting — supports CB004, CB005, CB006, CB007, CB008, CB009
-- **S04** — webtribunal, founder profile — link not recorded in the source notes — third-party reporting — supports CB005, CB006
+**Source independence warning (v2.1.0):** S01-S04 share a brand or distribution channel and cannot be counted as independent corroboration. The earlier "multi-source corroborated" note on CB006 is withdrawn. This case has no usable `Verified` claim.
+
+- **S01** — remarkablemag, founder profile and launch account — provenance only — URL not retrievable; shares the "Remarkable" brand with S03 (yespress.io) and is not counted as an independent outlet — supports CB001, CB002, CB004, CB006, CB007, CB017
+- **S02** — founderorigin, launch-story account — provenance only — URL not retrievable; sole source of CB003, which is now Unconfirmed and Rejected — supports CB001, CB002, CB003
+- **S03** — yespress.io, founder profile — provenance only — URL not retrievable; yespress.io is a press-release distribution service ("YesPress runs your company's newsroom"), not independent editorial reporting — supports CB004, CB005, CB006, CB007, CB008, CB009
+- **S04** — webtribunal, founder profile — provenance only — URL not retrievable; independence not established — supports CB005, CB006
 - **S05** — TrustMRR, Stripe read-only revenue snapshot — 2026-07-31 — third-party data snapshot, API key expired after that date — supports CB011, CB012
 - **S06** — Founder's public X posts (growth retrospective; 2024 target and miss; timing note) — 2024-12 and earlier — primary-source company statement — supports CB010, CB013, CB015, CB016
 - **S07** — Author's internal Chinese research notes (2026-09-30), including the caliber-comparison table, the pricing list and the multi-source cross-check (not publicly distributed; retained for provenance) — provenance only — supports CB010, CB014, CB017, CB019

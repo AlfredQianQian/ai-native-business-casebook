@@ -186,7 +186,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 - **S02** — Explorium AgentSource discontinuation notice — https://www.explorium.ai/blog/news-and-updates/important-notice-agentsource-will-be-discontinued-on-december-2-2026/ — 2026-11 — primary source — context only
 - **S03** — Calcalist / CTech, "Explorium shuts down after raising more than $127 million" — 2026-11-04 — third-party reporting — supports XB001, XB002
 - **S04** — Wix Q3 2026 results filed with the SEC — https://www.sec.gov/Archives/edgar/data/1576789/000162828026072477/thirdquarter2026results.htm — 2026-11-10 — regulator filing — supports XB006, XB007, XB008, XB010
-- **S05** — Wix acquisition announcement, Wix Press Room / GlobeNewswire — 2025-06-18 — primary source — supports XB004, XB009
+- **S05** — Wix acquisition announcement, Wix Press Room — https://www.wix.com/press-room/home/post/wix-further-expands-into-vibe-coding-with-acquisition-of-base44-a-hyper-growth-startup-that-simplif — 2025-06-18 — primary source — supports XB004, XB009
 - **S06** — TechCrunch, Base44 acquisition and team size — https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/ — 2025-06-18 — third-party reporting — supports XB004, XB005
 - **S07** — Inc., founder interview on early Base44 operations — https://www.inc.com/ben-sherry/vibe-coding-base44-wix-avishai-abrahami-maor-shlomo/91267959 — original interview — context only
 - **S08** — Explorium pricing.md (dated 2026-08-26) and Base44 pricing guide (checked 2026-11-09) — accessed 2026-11-24 — primary source — pricing context

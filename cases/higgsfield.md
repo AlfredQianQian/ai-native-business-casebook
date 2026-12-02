@@ -10,7 +10,7 @@
 | Case Created | 2026-10-06 |
 | Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
-| Sources Last Checked | 2026-11-30 (ARR, valuation, retention and efficiency figures are founder-reported or media-cited and unaudited; no external outlets are individually named in the retained notes) |
+| Sources Last Checked | 2026-12-02 (ARR, retention and efficiency figures remain founder-reported and unaudited; the 2026-08 $400M round is independently reported by FT and TechCrunch as one event) |
 | Research Question | Why does a generative-video company with no foundation model of its own report faster revenue growth than the model owners it depends on? |
 | Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes (2026-10-06), held in two near-identical copies. Non-public notes are labelled below and are not treated as independent corroboration. |
@@ -24,7 +24,7 @@
 - **Economic Value Capture Mechanism:** `application-delivery` — value is captured in the generated video delivered to the customer, not in owning the base model (see TAXONOMY §7)
 - **Key Finding:** The company rents commodity model capability and sells orchestration — camera control, character consistency and templates — into enterprise workflows. The same suppliers are also potential competitors; gross margin only turned positive after the model-sourcing decision changed.
 - **Evidence Limitation:** The ARR sequence (~$200M late 2025 → $500M 2026-06 → $700M 2026-08 → >$1B 2026-09), the $5.4B valuation, 300% NRR, 97% cost reduction and ~80% gross margin are founder-reported or media-cited and unaudited. No cost line, baseline or cohort definition is disclosed.
-- **Last Source Check:** 2026-11-30
+- **Last Source Check:** 2026-12-02
 - **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/higgsfield.md
 
 ## 1. Company Profile
@@ -188,9 +188,11 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 - **S02** — Author's internal Chinese research notes, trimmed companion copy (2026-10-06; synced 2026-10-11), carrying the same underlying figures (not publicly distributed; retained for provenance; not independent corroboration) — provenance only — supports HG002, HG003, HG004, HG008, HG012, HG014, HG018
 - **S03** — Author's internal Chinese research notes, data-caliber and positioning summary (2026-10-06), recording which figures are founder-reported or media-cited and unaudited (not publicly distributed; retained for provenance) — provenance only — supports HG018 and the evidence-status labels throughout
 - **S04** — Higgsfield official blog, "Higgsfield Crosses $1B Annualized Revenue Run Rate Milestone" — https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate — published 2026-09 — primary-source company statement — supports HG001, HG004, HG005, HG006, HG009, HG012, HG013
-- **S05** — Financial Times (FT Chinese), "Higgsfield valued at $5.4bn as Goldman and Intel back AI video start-up" — 2026-08 — third-party reporting — supports HG002, HG004, HG012
-- **S06** — TechCrunch / Venture Capital Tracker coverage of the $400M Series B — published 2026-08-17 — third-party reporting — supports HG004, HG012
+- **S05** — Financial Times (FT Chinese), "Higgsfield valued at $5.4bn as Goldman and Intel back AI video start-up" — 2026-08 — third-party reporting on the $400M Series B at a reported $5.4B post-money valuation; same round as S06, not a second financing — supports HG002, HG004, HG012
+- **S06** — TechCrunch coverage of the $400M Series B — published 2026-08-17 — third-party reporting on the same round as S05; do not count as a separate financing event — supports HG004, HG012
 - **S07** — 腾讯新闻 / 财联社, "AI视频赛道升温 Higgsfield成立不到两年估值即达54亿美元" — https://new.qq.com/rain/a/20260818A029U900 — published 2026-08-18 — third-party reporting with founder interview — supports HG002, HG004, HG012
+
+A 2026-10 extension round involving Nvidia and TCV post-dates the declaration window. It may be used for a current-state row only and must not be back-filled into the 2026-08 claims.
 
 ---
 
