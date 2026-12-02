@@ -5,7 +5,7 @@ description: "Project positioning, evidence standard, case list, and how this pr
 
 # AI-Native Business Casebook
 
-> **Status: v2.4.1 — residual fixes from review.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them. v2.4.1 records a source-level audit: A-level URLs added for four cases, Chatbase provenance and evidence type corrected, and Higgsfield financing reported as one 2026-08 round.
+> **Status: v2.4.2 — product-fact rule consistency.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them. v2.4.2 records a source-level audit: A-level URLs added for four cases, Chatbase provenance and evidence type corrected, and Higgsfield financing reported as one 2026-08 round.
 
 ### Relationship to separate theoretical research
 
@@ -19,7 +19,7 @@ Cite the specific case, the repository version, and its `sources_last_checked` d
 
 Each release tag and GitHub Release carries a public timestamp, so the availability date of a version can be checked independently of any later paper.
 
-The archived v2.4.1 release has a Zenodo DOI: [10.5281/zenodo.24741880](https://doi.org/10.5281/zenodo.24741880). The previous archive (v2.0.0) is [10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128). An earlier archive (v1.3.1) is [10.5281/zenodo.24715070](https://doi.org/10.5281/zenodo.24715070). Earlier archives: [v1.3.0](https://doi.org/10.5281/zenodo.24713305) and [10.5281/zenodo.24703957](https://doi.org/10.5281/zenodo.24703957). The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956). Cite the version DOI when reproducibility matters; use the concept DOI when referring to the project as a whole.
+The archived v2.4.2 release has a Zenodo DOI: [10.5281/zenodo.24742418](https://doi.org/10.5281/zenodo.24742418). The previous archive (v2.0.0) is [10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128). An earlier archive (v1.3.1) is [10.5281/zenodo.24715070](https://doi.org/10.5281/zenodo.24715070). Earlier archives: [v1.3.0](https://doi.org/10.5281/zenodo.24713305) and [10.5281/zenodo.24703957](https://doi.org/10.5281/zenodo.24703957). The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956). Cite the version DOI when reproducibility matters; use the concept DOI when referring to the project as a whole.
 
 
 ### Evidence-led research on AI products and businesses
@@ -159,15 +159,15 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 
 ## Citation
 
-The permanent Zenodo archive of the current release (v2.4.1) is **[10.5281/zenodo.24741880](https://doi.org/10.5281/zenodo.24741880)**. GitHub generates APA and BibTeX formats from [`CITATION.cff`](CITATION.cff) via the **Cite this repository** button. The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956).
+The permanent Zenodo archive of the current release (v2.4.2) is **[10.5281/zenodo.24742418](https://doi.org/10.5281/zenodo.24742418)**. GitHub generates APA and BibTeX formats from [`CITATION.cff`](CITATION.cff) via the **Cite this repository** button. The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24741880.svg)](https://doi.org/10.5281/zenodo.24741880)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24742418.svg)](https://doi.org/10.5281/zenodo.24742418)
 
 ```
 # Excerpt from CITATION.cff (CFF 1.2.0)
 title: AI-Native Business Casebook
 version: "2.1.0"
-doi: 10.5281/zenodo.24741880
+doi: 10.5281/zenodo.24742418
 date-released: "2026-12-01"
 ```
 
