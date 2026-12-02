@@ -156,6 +156,8 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 
 The permanent Zenodo archive of the current release (v2.0.0) is **[10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128)**. GitHub generates APA and BibTeX formats from [`CITATION.cff`](CITATION.cff) via the **Cite this repository** button. The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24716128.svg)](https://doi.org/10.5281/zenodo.24716128)
+
 ```
 # Excerpt from CITATION.cff (CFF 1.2.0)
 title: AI-Native Business Casebook
