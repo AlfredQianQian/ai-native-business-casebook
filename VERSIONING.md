@@ -6,6 +6,7 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v2.1.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.1.1 | Zenodo DOI 10.5281/zenodo.24739753; frozen release used for the working paper, with table-generation script. Evidence distribution: Verified 148, Verified as reported 108, Company claim 171, Hypothesis 66, Third-party estimate 42, Unconfirmed claim 17 (552 total) |
 | v2.1.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.1.0 | Zenodo DOI 10.5281/zenodo.24736979; source audit: A-level URLs added for Arena S04, Explorium S05, Unbabel S04 and Mianbi S08/S09; Chatbase S01-S04 downgraded to `provenance only`, CB003 changed from Verified to Unconfirmed and CB006 corroboration note withdrawn; Higgsfield S05/S06 documented as one financing event; validator now accepts 7 or 8 Evidence Register columns |
 | v2.0.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.0.0 | Evidence Register moved to a controlled vocabulary (six evidence types + status); `not-disclosed` removed from `pricing` and recorded in `evidence_gaps`; analysis unit clarified as AI product/business; Zenodo DOI 10.5281/zenodo.24716128 |
 | v1.3.1 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v1.3.1 | Verification pass on the two hardware cases; research scope widened to cover product lines and partner arrangements; cross-case case count corrected |
@@ -82,7 +83,8 @@ A new release creates a new immutable tag. Older tags are not rewritten. If an e
 
 ## Zenodo archive
 
-- Version DOI (v2.1.0 — current): https://doi.org/10.5281/zenodo.24736979
+- Version DOI (v2.1.1 — current): https://doi.org/10.5281/zenodo.24739753
+- Version DOI (v2.1.0): https://doi.org/10.5281/zenodo.24736979
 - Version DOI (v2.0.0): https://doi.org/10.5281/zenodo.24716128
 - Version DOI (v1.3.1): https://doi.org/10.5281/zenodo.24715070
 - Previous version DOI (v1.3.0): https://doi.org/10.5281/zenodo.24713305
