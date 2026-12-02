@@ -30,6 +30,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 errors = []
 
+# v2.0.0 migration provenance: the pre-migration free-text Evidence Type labels
+# are preserved in Evidence Note. Their distinct count is reported in the paper
+# as 152 across the 552 claims; CI checks that this stays reproducible.
+ORIGINAL_LABELS = set()
+TOTAL_CLAIMS = 0
+EXPECTED_ORIGINAL_LABELS = 152
+EXPECTED_TOTAL_CLAIMS = 552
+
 SOURCE_ID = r"S\d{2,}"          # S01, S10, S100 ...
 CLAIM_ID = r"[A-Z]{1,2}\d{3}"   # G001, B012, XB011 ...
 
@@ -298,8 +306,8 @@ def check_case(path, vocab):
 
     claim_ids = []
     in_register = False
-    register_rows = []   # (cells, source_column_index, type_index, status_index)
-    source_idx = type_idx = status_idx = None
+    register_rows = []   # (cells, source_idx, type_idx, status_idx, note_idx)
+    source_idx = type_idx = status_idx = note_idx = None
     for line in text.splitlines():
         if line.startswith("### Evidence Register"):
             in_register = True
@@ -323,12 +331,16 @@ def check_case(path, vocab):
                     status_idx = cells.index("Evidence Status")
                 else:
                     err(f"{name}: Evidence Register has no Evidence Status column")
+                if "Evidence Note" in cells:
+                    note_idx = cells.index("Evidence Note")
+                else:
+                    err(f"{name}: Evidence Register has no Evidence Note column")
                 continue
             if set("".join(cells)) <= set("-: "):
                 continue
             if re.fullmatch(CLAIM_ID, cells[0]):
                 claim_ids.append(cells[0])
-                register_rows.append((cells, source_idx, type_idx, status_idx))
+                register_rows.append((cells, source_idx, type_idx, status_idx, note_idx))
 
     if not claim_ids:
         err(f"{name}: Evidence Register has no claim IDs")
@@ -342,15 +354,21 @@ def check_case(path, vocab):
 
     # Only inspect the Source column: claim text may contain tokens such as
     # "YC S26" that look like a source ID but are not.
-    for cells, idx, tidx, sidx in register_rows:
+    global TOTAL_CLAIMS
+    for cells, idx, tidx, sidx, nidx in register_rows:
         cid = cells[0]
+        TOTAL_CLAIMS += 1
+        # Reconstruct the pre-migration label: Note holds the original wording,
+        # or is empty when the original label already equalled the controlled type.
+        note = cells[nidx] if nidx is not None and nidx < len(cells) else ""
+        etype = cells[tidx] if tidx is not None and tidx < len(cells) else ""
+        ORIGINAL_LABELS.add(note if note else etype)
         source_cell = cells[idx] if idx is not None and idx < len(cells) else ""
         for ref in set(re.findall(r"\b" + SOURCE_ID + r"\b", source_cell)):
             if ref not in source_defs:
                 err(f"{name}: register references undefined source {ref}")
 
         # Evidence Type must be a controlled value; free text is a migration error.
-        etype = cells[tidx] if tidx is not None and tidx < len(cells) else ""
         if etype not in EVIDENCE_TYPES:
             err(f"{name} {cid}: Evidence Type '{etype}' is not in the controlled vocabulary "
                 f"{sorted(EVIDENCE_TYPES)}")
@@ -494,6 +512,15 @@ def main():
     doi_match = re.search(r"^doi:\s*(10\.\d{4,9}/\S+)\s*$", cff, re.M)
     if not doi_match:
         err("CITATION.cff: missing or invalid DOI (expected a 10.x DOI value)")
+
+    # Migration provenance: original free-text labels are recoverable from
+    # Evidence Note. The paper reports 152 distinct labels across 552 claims.
+    if TOTAL_CLAIMS != EXPECTED_TOTAL_CLAIMS:
+        err(f"Evidence Register has {TOTAL_CLAIMS} claims, expected "
+            f"{EXPECTED_TOTAL_CLAIMS}")
+    if len(ORIGINAL_LABELS) != EXPECTED_ORIGINAL_LABELS:
+        err(f"Evidence Note reconstructs {len(ORIGINAL_LABELS)} distinct original "
+            f"labels, expected {EXPECTED_ORIGINAL_LABELS}")
 
     finish()
 
