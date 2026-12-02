@@ -8,8 +8,8 @@ message: >-
 authors:
   - family-names: QIAN
     given-names: QIAN
-version: "2.2.0"
-doi: 10.5281/zenodo.24741194
+version: "2.3.0"
+doi: 10.5281/zenodo.24741590
 date-released: "2026-12-02"
 preferred-citation:
   type: data
@@ -18,7 +18,7 @@ preferred-citation:
     - family-names: QIAN
       given-names: QIAN
   year: 2026
-  version: "2.2.0"
+  version: "2.3.0"
   url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.0.0
 license: CC-BY-NC-4.0
 repository-code: https://github.com/AlfredQianQian/ai-native-business-casebook
