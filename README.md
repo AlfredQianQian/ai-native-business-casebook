@@ -1,6 +1,6 @@
 # AI-Native Business Casebook
 
-> **Status: v2.4.5 — publication readiness refinements.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them. v2.4.5 records a source-level audit: A-level URLs added for four cases, Chatbase provenance and evidence type corrected, and Higgsfield financing reported as one 2026-08 round.
+> **Status: v2.4.5 — publication readiness refinements.** Repository release v2.4.5; structured dataset snapshot archived at Zenodo DOI 10.5281/zenodo.24746922. Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records; a ten-value economic value capture dimension within a seven-dimension controlled taxonomy; claim-level evidence registers with six controlled evidence types and CI-enforced validation; `pricing` evidence gaps recorded separately rather than as a value. `scripts/validate_casebook.py` runs on every push and pull request. Cross-case conclusions beyond description are deliberately deferred until the sample supports them. v2.4.5 records a source-level audit: A-level URLs added for four cases, Chatbase provenance and evidence type corrected, and Higgsfield financing reported as one 2026-08 round.
 
 ### Relationship to separate theoretical research
 
@@ -161,7 +161,7 @@ The permanent Zenodo archive of the current release (v2.4.5) is **[10.5281/zenod
 ```
 # Excerpt from CITATION.cff (CFF 1.2.0)
 title: AI-Native Business Casebook
-version: "2.4.3"
+version: "2.4.5"
 doi: 10.5281/zenodo.24746922
 date-released: "2026-12-02"
 ```

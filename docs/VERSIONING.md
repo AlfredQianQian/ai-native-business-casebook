@@ -109,3 +109,7 @@ A Zenodo DOI establishes when a public version of the Casebook existed. It does 
 ---
 
 *Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qqian/). Licensed under [CC BY-NC 4.0](LICENSE).*
+
+## Erratum
+
+- The v2.4.5 tag contains README and CITATION.cff references to DOI 10.5281/zenodo.24746606, which is the v2.4.4 record. The correct DOI for v2.4.5 is 10.5281/zenodo.24746922. The tag itself is not modified; this note serves as the correction.
