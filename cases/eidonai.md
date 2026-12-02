@@ -22,7 +22,7 @@
 - **Business Model:** `usage-based-platform` — batches of video and motion data metered by the hour (see TAXONOMY §2)
 - **AI Position:** `data-infrastructure` — its output was an input to other companies' model training (see TAXONOMY §1)
 - **Economic Value Capture Mechanism:** `knowledge-data-infrastructure` — the recorded human demonstration data was the asset, and the buyer was a robotics lab (see TAXONOMY §7)
-- **Key Finding:** The data bottleneck was real; the business was not. Costs were incurred before the sale, the buyer pool was tiny, and generic egocentric video was commoditised into an unprofitable price band.
+- **Key Finding:** The case illustrates the operational and commercial challenges of building a hardware-enabled robotics data collection business under uncertain demand, high upfront costs, and reported price compression.
 - **Evidence Limitation:** The shutdown narrative and cost stack come from one first-person founder post. Pricing and the $2–5/hour price collapse are reported by a competitor founder. No audited accounts were located.
 - **Last Source Check:** 2026-11-30
 - **Canonical Source:** https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/cases/eidonai.md

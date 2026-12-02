@@ -15,7 +15,7 @@ description: "What actually separates a shutdown from a near-$250m ARR outcome w
 | Case Created | 2026-11-24 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-24 |
-| Research Question | What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both? |
+| Research Question | How did two businesses founded by the same entrepreneur develop different product positions, operating structures, and reported commercial outcomes? |
 | Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's original Chinese research notes and a cross-check built on SEC filings, company pages and original interviews; non-public notes are labelled below. |
 

@@ -1,4 +1,4 @@
-# Unbabel — When the Quality Gap You Sell Into Closes: An Acquisition Case
+# Unbabel — Asset Sale, Bankruptcy and Liquidation
 
 ## Case Metadata
 
@@ -133,17 +133,17 @@ No rival took the customer list. Customers left because a model API did the work
 
 | Area | At peak | Current public record | Evidence |
 |---|---|---|---|
-| Ownership | Independent, about €300m valuation | Acquired by TransPerfect, 2025-08-22; technology and team into GlobalLink | TransPerfect announcement |
+| Ownership | Independent, about €300m valuation | Assets acquired by TransPerfect, 2025-08-22; technology and team into GlobalLink | TransPerfect announcement |
 | Revenue | About €15.7m annualised (2024-06) | €8.541m (2025-06), −45.6% | ECO News, 2026-01-08 |
 | Customers | Enterprise accounts including Booking.com, Microsoft, easyJet | "Nearly halved" year over year; no current count disclosed | devs.com.pt, 2026-07 |
 | Legal status | Operating | Bankrupt 2026-03-10; liquidation approved 2026-07; debt €15.5m | devs.com.pt / Lusa |
-| Legal exposure | None disclosed | €12.75m *pauliana* claim pending at reporting | Author's research notes |
+| Legal exposure | None disclosed | €12.75m *pauliana* claim pending at reporting | S07 |
 
 ## What Would Change My Assessment?
 
 - **A disclosed sale price with audited accounts** would allow the "relatively low price" description to be tested rather than repeated.
 - **A primary court document resolving 36 versus 31 creditors** would remove the most concrete open conflict in the record.
-- **The outcome of the *pauliana* claim** would establish whether the acquisition was a distressed technology purchase or a voidable transaction.
+- **The outcome of the *pauliana* claim** is pending; if a ruling becomes available, it will be recorded here.
 - **Evidence that COMET or TowerLLM produced licensing revenue** would weaken the "free asset, paid layer" thesis.
 - **A reliable source resolving $91m versus over $100m in funding** would change the scale of the financing-amplification claim.
 

@@ -8,18 +8,18 @@ message: >-
 authors:
   - family-names: QIAN
     given-names: QIAN
-version: "2.4.4"
+version: "2.4.5"
 doi: 10.5281/zenodo.24746606
 date-released: "2026-12-02"
 preferred-citation:
   type: data
-  title: AI-Native Business Casebook (v2.0.0)
+  title: AI-Native Business Casebook (v2.4.5)
   authors:
     - family-names: QIAN
       given-names: QIAN
   year: 2026
-  version: "2.4.4"
-  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.0.0
+  version: "2.4.5"
+  url: https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.5
 license: CC-BY-NC-4.0
 repository-code: https://github.com/AlfredQianQian/ai-native-business-casebook
 url: https://github.com/AlfredQianQian/ai-native-business-casebook
