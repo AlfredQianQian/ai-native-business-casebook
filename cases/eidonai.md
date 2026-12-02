@@ -1,4 +1,4 @@
-# EidonAI — Selling Water to Gold Miners, and Dying of Thirst
+# EidonAI — Selling Water to Gold Miners: A Shutdown Case
 
 ## Case Metadata
 

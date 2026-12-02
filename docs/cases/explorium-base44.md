@@ -3,7 +3,7 @@ title: "Explorium × Base44 — Same Founder, Two Opposite Outcomes"
 description: "What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both?"
 ---
 
-# Explorium × Base44 — Same Founder, Two Opposite Outcomes
+# Explorium × Base44 — Same Founder, Two Divergent Outcomes
 
 ## Case Metadata
 

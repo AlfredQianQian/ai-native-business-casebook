@@ -1,4 +1,4 @@
-# Explorium × Base44 — Same Founder, Two Opposite Outcomes
+# Explorium × Base44 — Same Founder, Two Divergent Outcomes
 
 ## Case Metadata
 

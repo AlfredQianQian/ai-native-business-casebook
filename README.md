@@ -93,7 +93,7 @@ Keeping content-editing dates separate from source-checking dates avoids treatin
 | [Coconote](cases/coconote.md) | Consumer study subscription | How does a commodity capability become a paid workflow, and what does an acquirer buy? | Acquired by Quizlet | Needs Re-verification | 2026-11-30 |
 | [Bindwell](cases/bindwell.md) | AI molecule discovery / IP licensing | Why sell the molecule instead of the tool that finds it? | Active | Needs Re-verification | 2026-11-30 |
 | [Light Anchor](cases/light-anchor.md) | AI-native multi-brand operator | Can two people run ten brands on one shared operating memory? | Active | Needs Re-verification | 2026-11-30 |
-| [Unbabel](cases/unbabel.md) | AI language operations | What remains when the capability you monetise becomes free elsewhere? | Entity wound up | Needs Re-verification |2026-11-30 |
+| [Unbabel](cases/unbabel.md) | AI language operations | What remains when the capability you monetise becomes free elsewhere? | Acquired and wound down | Needs Re-verification |2026-11-30 |
 | [EidonAI](cases/eidonai.md) | Robotics training data | Why did a data vendor close while its buyers kept raising? | Shut Down | Needs Re-verification |2026-11-30 |
 | [Fish Audio](cases/fish-audio.md) | AI voice infrastructure | How does an open-source community become a paid API business? | Active | Needs Re-verification |2026-11-30 |
 | [Copperlane](cases/copperlane.md) | Mortgage origination AI | What happens when two YC batches merge to remove the same review step? | Active | Needs Re-verification |2026-11-30 |
@@ -161,9 +161,9 @@ The permanent Zenodo archive of the current release (v2.4.3) is **[10.5281/zenod
 ```
 # Excerpt from CITATION.cff (CFF 1.2.0)
 title: AI-Native Business Casebook
-version: "2.1.0"
+version: "2.4.3"
 doi: 10.5281/zenodo.24742618
-date-released: "2026-12-01"
+date-released: "2026-12-02"
 ```
 
 If you reference a case in a paper or report, cite the specific case file together with its `sources_last_checked` date and, where useful, the relevant Evidence Register ID (for example `G005` for Gradient's reconciled transaction volume). For reproducible references, use the immutable tag URLs and format in [`VERSIONING.md`](VERSIONING.md); `main` is a living branch.

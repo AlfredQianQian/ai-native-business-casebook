@@ -216,7 +216,7 @@ This case contains **two separate company entities** with different outcomes. In
 - Human Role: `human-led`
 - Pricing: `transaction-based`
 - Deliverable: `physical-device`
-- Core Question: What happens to a model company hardware business when the device margin collapses to clear old stock?
+- Core Question: What happens to a model company hardware business when the device margin narrows to clear old stock?
 - Evidence Level: Mixed — HKEX interim results are primary; peer figures are company-reported and unaudited; no TicNote unit sales or subscription line disclosed
 - Sources Last Checked: 2026-12-01
 - Keywords: AI hardware, recording device, HKEX listed, margin, white-label floor

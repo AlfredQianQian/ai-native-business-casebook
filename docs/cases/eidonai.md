@@ -3,7 +3,7 @@ title: "EidonAI — Selling data to robot labs, then running out of cash"
 description: "Why did a robotics-data vendor close while the robot labs kept raising?"
 ---
 
-# EidonAI — Selling Water to Gold Miners, and Dying of Thirst
+# EidonAI — Selling Water to Gold Miners: A Shutdown Case
 
 ## Case Metadata
 

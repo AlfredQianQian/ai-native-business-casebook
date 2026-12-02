@@ -1,17 +1,17 @@
-# Unbabel — When the Quality Gap You Sell Into Closes
+# Unbabel — When the Quality Gap You Sell Into Closes: An Acquisition Case
 
 ## Case Metadata
 
 | Field | Value |
 |---|---|
-| Category | Enterprise machine translation (LangOps) · Human-in-the-loop MT · Failure and liquidation case |
+| Category | Enterprise machine translation (LangOps) · Human-in-the-loop MT · Acquisition and wind-down case |
 | Company Status | Defunct — declared bankrupt 2026-03-10, liquidated 2026-07 |
 | Verification Status | Needs Re-verification (creditor count and funding total conflict across media-transcribed sources; no audited accounts located) |
 | Case Created | 2026-10-16 |
 | Case Created (Casebook entry) | 2026-11-30 |
 | Case Updated | 2026-11-30 |
 | Sources Last Checked | 2026-11-30 (court dates and acquisition corroborated across press; all financial figures are media transcriptions of court files or aggregator estimates) |
-| Research Question | Why did a company whose product sat inside the AI-to-human quality gap collapse when that gap closed? |
+| Research Question | What happened when a company whose product sat inside the AI-to-human quality gap faced closure of that gap? |
 | Method | Structured case research with a claim-level Evidence Register and controlled evidence vocabulary (see README). |
 | Provenance | Converted from the author's Chinese research notes: a cloud draft (2026-10-16) and a local final draft v2.1 (2026-10-18). Non-public notes are labelled below. |
 
@@ -58,7 +58,7 @@ The company's bet rested on a prediction the founder made in public. In 2023 he 
 | What was not monetised | COMET, an open-source quality metric available to everyone; TowerLLM, a model whose lead over general models was described as temporary |
 | Stated peak scale | A network of 55,000 freelance translators (company claim); about €300m valuation (2025) |
 
-What Unbabel sold was neither software nor model access. It sold a labour buffer between a model's output and a customer's tolerance for error. The margin came from that buffer, and so did the collapse.
+What Unbabel sold was neither software nor model access. It sold a labour buffer between a model's output and a customer's tolerance for error. The margin came from that buffer, and so did the vulnerability when the buffer narrowed.
 
 ## 4. AI Architecture (Division of Labor)
 
