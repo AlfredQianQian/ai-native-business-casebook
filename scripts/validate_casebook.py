@@ -25,6 +25,7 @@ import json
 import os
 import re
 import sys
+import glob
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -528,6 +529,40 @@ def main():
     if len(ORIGINAL_LABELS) != EXPECTED_ORIGINAL_LABELS:
         err(f"Evidence Note reconstructs {len(ORIGINAL_LABELS)} distinct original "
             f"labels, expected {EXPECTED_ORIGINAL_LABELS}")
+
+    # Audit consistency: V/P/H must match the evidence types of linked claims.
+    audit_file = ROOT / "audit" / "coverage_audit.csv"
+    if audit_file.exists():
+        import csv as _csv
+        with audit_file.open(encoding="utf-8-sig") as f:
+            audit_rows = list(_csv.DictReader(f))
+        # Build claim type map from all case registers
+        claim_types = {}
+        for f in sorted(glob.glob(str(ROOT / "cases" / "*.md"))):
+            t = Path(f).read_text(encoding="utf-8").split("### Evidence Register")[1].split("\n### ")[0]
+            hdr = [l for l in t.splitlines() if l.startswith("| ID")][0]
+            cols = [c.strip() for c in hdr.strip().strip("|").split("|")]
+            ti = cols.index("Evidence Type")
+            for line in t.splitlines():
+                cells = [x.strip() for x in line.strip().strip("|").split("|")]
+                if re.fullmatch(r"[A-Z]{1,2}\d{3}", cells[0]):
+                    claim_types[cells[0]] = cells[ti]
+        for r in audit_rows:
+            linked = [x.strip() for x in r["Linked claim IDs"].split(";") if x.strip()]
+            vph = r["V/P/H"].strip()
+            if not linked:
+                expected = "H"
+            else:
+                types = [claim_types.get(cid, "Unknown") for cid in linked]
+                if "Verified" in types:
+                    expected = "V"
+                elif any(t in ("Company claim", "Verified as reported", "Third-party estimate", "Unconfirmed claim") for t in types):
+                    expected = "P"
+                else:
+                    expected = "H"
+            if vph != expected and vph != "NA":
+                err(f"audit: {r['Entity']} {r['Dimension']} has {vph} but linked claims imply {expected} "
+                    f"(linked: {', '.join(linked)})")
 
     finish()
 

@@ -129,7 +129,48 @@ Apply this protocol to a copy of the dataset, independently of the current label
 
 ---
 
-## 5. Change control
+## 5. Evidence-coverage audit rules
+
+These rules govern the V/P/H assignment used in the working paper's Table 3.
+
+### 5.1 Assignment unit
+
+One primary tag per dimension per entity: 189 units (27 entities × 7 dimensions). Secondary tags are recorded but not coded as separate units.
+
+### 5.2 Judgement object
+
+The coder judges only whether a single claim, read on its own, states the attribute the primary tag asserts. The coder does not judge where a tag came from.
+
+### 5.3 Derivation
+
+- **V**: at least one linked claim is typed Verified.
+- **P**: linked claims exist but none is Verified (Company claim, Verified as reported, Third-party estimate, Unconfirmed claim).
+- **H**: no linked claim, or the only linked claim is Hypothesis.
+- **NA**: the dimension has no tag for this entity.
+
+### 5.4 Ordering rules
+
+1. Single claim rule: a claim must state the attribute by itself; do not combine two claims.
+2. Literal rule: each tag has a fixed set of allowed phrasings.
+3. When in doubt, do not link: an empty link produces H, biasing coverage downward.
+4. A tag is matched to what it says, not to what it might imply.
+5. Match the tag's defining attribute, not an associated fact.
+6. A published price matches `pricing`, not `business_model`.
+7. A company statement relayed by media stays P.
+8. Author inference stays H.
+9. When two rules conflict, apply the narrower one.
+
+### 5.5 Verified definition
+
+Verified covers two independent public sources, a regulatory filing, or company-results disclosure. Product facts (price, tier, feature, product form) published on the company's own page are also Verified, because the company page is the first-hand source for those facts. Company-reported operating metrics (revenue, customer count, growth) require a filing or two independent sources; otherwise they are Company claim.
+
+### 5.6 Data file
+
+The audit table is `audit/coverage_audit.csv` (189 rows). `scripts/generate_paper_tables.py` derives Table 3 from it. `scripts/validate_casebook.py` checks that V/P/H matches the evidence types of linked claims.
+
+---
+
+## 6. Change control
 
 - This protocol is documentation only. It does not alter `DATASET.json`, `TAXONOMY.md` or case files in v2.0.0.
 - Version tags are immutable. Any schema change requires a new tag and a new DOI.

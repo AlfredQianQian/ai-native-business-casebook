@@ -1,190 +1,190 @@
 ﻿Entity,Dimension,Primary tag,V/P/H,Linked claim IDs,Notes
-Gradient,ai_position,back-office,V,G004; G005,有 Verified 声明直接支撑该标签
-Gradient,business_model,ai-native-service,P,G005; G009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Gradient,human_relationship,human-led,H,G012,无声明支撑，标签属推断
-Gradient,pricing,subscription,V,G003,有 Verified 声明直接支撑该标签
+Gradient,ai_position,back-office,V,G004; G005,Linked claims: G004; G005
+Gradient,business_model,ai-native-service,P,G005; G009,Linked claims: G005; G009
+Gradient,human_relationship,human-led,H,G012,G012 is Hypothesis (fixed-fee economics depend on CPA hours); no claim states who performs or owns judgement
+Gradient,pricing,subscription,V,G003,Linked claims: G003
 Gradient,customer_type,smb,H,,无声明支撑，标签属推断
-Gradient,deliverable,completed-work,V,G004; G005,有 Verified 声明直接支撑该标签
-Gradient,economic_value_capture_mechanism,professional-augmentation,H,G012,无声明支撑，标签属推断
-Billow,ai_position,workflow,P,B004; B005; B006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Billow,business_model,ai-tooling,V,B008,有 Verified 声明直接支撑该标签
-Billow,human_relationship,human-supervised,P,B010,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Billow,pricing,subscription,V,B008,有 Verified 声明直接支撑该标签
+Gradient,deliverable,completed-work,V,G004; G005,Linked claims: G004; G005
+Gradient,economic_value_capture_mechanism,professional-augmentation,H,G012,G012 is Hypothesis; no claim states the value-capture logic
+Billow,ai_position,workflow,P,B004; B005; B006,Linked claims: B004; B005; B006
+Billow,business_model,ai-tooling,V,B008,Linked claims: B008
+Billow,human_relationship,human-supervised,P,B010,Linked claims: B010
+Billow,pricing,subscription,V,B008,Linked claims: B008
 Billow,customer_type,professional-firm,H,,无声明支撑，标签属推断
-Billow,deliverable,completed-work,V,B009,有 Verified 声明直接支撑该标签
-Billow,economic_value_capture_mechanism,workflow-automation,P,B005,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Enjamb Labs,ai_position,data-infrastructure,P,E005; E006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Enjamb Labs,business_model,ai-tooling,P,E005; E009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Billow,deliverable,completed-work,V,B009,Linked claims: B009
+Billow,economic_value_capture_mechanism,workflow-automation,P,B005,Linked claims: B005
+Enjamb Labs,ai_position,data-infrastructure,P,E005; E006,Linked claims: E005; E006
+Enjamb Labs,business_model,ai-tooling,P,E005; E009,Linked claims: E005; E009
 Enjamb Labs,human_relationship,human-supervised,H,,无声明支撑，标签属推断
 Enjamb Labs,pricing,NA,NA,,该维度无标签
-Enjamb Labs,customer_type,research-lab,P,E004; E006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Enjamb Labs,deliverable,data,P,E005; E006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Enjamb Labs,economic_value_capture_mechanism,knowledge-data-infrastructure,H,E011,无声明支撑，标签属推断
-Explorium,ai_position,data-infrastructure,P,XB003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Explorium,business_model,usage-based-platform,V,XB007; XB008,有 Verified 声明直接支撑该标签
+Enjamb Labs,customer_type,research-lab,P,E004; E006,Linked claims: E004; E006
+Enjamb Labs,deliverable,data,P,E005; E006,Linked claims: E005; E006
+Enjamb Labs,economic_value_capture_mechanism,knowledge-data-infrastructure,H,E011,E011 is Hypothesis; no claim states the value-capture logic
+Explorium,ai_position,data-infrastructure,P,XB003,Linked claims: XB003
+Explorium,business_model,usage-based-platform,V,XB007; XB008,Linked claims: XB007; XB008
 Explorium,human_relationship,human-supervised,H,,无声明支撑，标签属推断
-Explorium,pricing,usage-based,V,XB008,有 Verified 声明直接支撑该标签
-Explorium,customer_type,enterprise,P,XB003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Explorium,deliverable,data,P,XB003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Explorium,economic_value_capture_mechanism,decision-input,H,XB011,无声明支撑，标签属推断
-Base44,ai_position,application-delivery,P,XB003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Base44,business_model,subscription,V,XB008,有 Verified 声明直接支撑该标签
+Explorium,pricing,usage-based,V,XB008,Linked claims: XB008
+Explorium,customer_type,enterprise,P,XB003,Linked claims: XB003
+Explorium,deliverable,data,P,XB003,Linked claims: XB003
+Explorium,economic_value_capture_mechanism,decision-input,H,XB011,XB011 is Hypothesis; no claim states the value-capture logic
+Base44,ai_position,application-delivery,P,XB003,Linked claims: XB003
+Base44,business_model,subscription,V,XB008,Linked claims: XB008
 Base44,human_relationship,human-led,H,,无声明支撑，标签属推断
-Base44,pricing,subscription,V,XB008,有 Verified 声明直接支撑该标签
-Base44,customer_type,smb,P,XB003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Base44,deliverable,software,P,XB003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Base44,economic_value_capture_mechanism,application-delivery,P,XB003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Evos,ai_position,execution-layer,P,V006; V007,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Evos,business_model,outcome-based-service,V,V004,有 Verified 声明直接支撑该标签
-Evos,human_relationship,graded-autonomy,P,V007; V009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Evos,pricing,outcome-based,V,V004,有 Verified 声明直接支撑该标签
-Evos,customer_type,smb,P,V002,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Evos,deliverable,outcome,P,V006; V007,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Evos,economic_value_capture_mechanism,operational-outcome,P,V006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Jasper,ai_position,workflow,V,J013,有 Verified 声明直接支撑该标签
-Jasper,business_model,ai-enabled-service,P,J004; J005,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Base44,pricing,subscription,V,XB008,Linked claims: XB008
+Base44,customer_type,smb,P,XB003,Linked claims: XB003
+Base44,deliverable,software,P,XB003,Linked claims: XB003
+Base44,economic_value_capture_mechanism,application-delivery,P,XB003,Linked claims: XB003
+Evos,ai_position,execution-layer,P,V006; V007,Linked claims: V006; V007
+Evos,business_model,outcome-based-service,V,V004,Linked claims: V004
+Evos,human_relationship,graded-autonomy,P,V007; V009,Linked claims: V007; V009
+Evos,pricing,outcome-based,V,V004,Linked claims: V004
+Evos,customer_type,smb,P,V002,Linked claims: V002
+Evos,deliverable,outcome,P,V006; V007,Linked claims: V006; V007
+Evos,economic_value_capture_mechanism,operational-outcome,P,V006,Linked claims: V006
+Jasper,ai_position,workflow,V,J013,Linked claims: J013
+Jasper,business_model,ai-enabled-service,P,J004; J005,Linked claims: J004; J005
 Jasper,human_relationship,human-supervised,H,,无声明支撑，标签属推断
 Jasper,pricing,NA,NA,,该维度无标签
-Jasper,customer_type,enterprise,P,J012,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Jasper,deliverable,completed-work,P,J012,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Jasper,economic_value_capture_mechanism,workflow-automation,H,J014,无声明支撑，标签属推断
-Coconote,ai_position,front-office,P,C003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Coconote,business_model,subscription,V,C011,有 Verified 声明直接支撑该标签
+Jasper,customer_type,enterprise,P,J012,Linked claims: J012
+Jasper,deliverable,completed-work,P,J012,Linked claims: J012
+Jasper,economic_value_capture_mechanism,workflow-automation,H,J014,J014 is Hypothesis; no claim states the value-capture logic
+Coconote,ai_position,front-office,P,C003,Linked claims: C003
+Coconote,business_model,subscription,V,C011,Linked claims: C011
 Coconote,human_relationship,human-led,H,,无声明支撑，标签属推断
-Coconote,pricing,subscription,V,C011,有 Verified 声明直接支撑该标签
-Coconote,customer_type,individual,P,C014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Coconote,deliverable,completed-work,H,C015,无声明支撑，标签属推断
-Coconote,economic_value_capture_mechanism,workflow-completion,H,C015,无声明支撑，标签属推断
-Bindwell,ai_position,back-office,P,BD007; BD008,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Bindwell,business_model,ai-tooling,V,BD006,有 Verified 声明直接支撑该标签
+Coconote,pricing,subscription,V,C011,Linked claims: C011
+Coconote,customer_type,individual,P,C014,Linked claims: C014
+Coconote,deliverable,completed-work,H,C015,C015 is Hypothesis; no claim states the deliverable form
+Coconote,economic_value_capture_mechanism,workflow-completion,H,C015,C015 is Hypothesis; no claim states the value-capture logic
+Bindwell,ai_position,back-office,P,BD007; BD008,Linked claims: BD007; BD008
+Bindwell,business_model,ai-tooling,V,BD006,Linked claims: BD006
 Bindwell,human_relationship,human-supervised,H,,无声明支撑，标签属推断
 Bindwell,pricing,NA,NA,,该维度无标签
 Bindwell,customer_type,enterprise,H,,无声明支撑，标签属推断
-Bindwell,deliverable,data,P,BD007; BD008,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Bindwell,economic_value_capture_mechanism,ip-licensing,V,BD006,有 Verified 声明直接支撑该标签
-Light Anchor,ai_position,execution-layer,P,LA010; LA011,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Light Anchor,business_model,ai-native-service,V,LA009,有 Verified 声明直接支撑该标签
-Light Anchor,human_relationship,human-supervised,V,LA012,有 Verified 声明直接支撑该标签
+Bindwell,deliverable,data,P,BD007; BD008,Linked claims: BD007; BD008
+Bindwell,economic_value_capture_mechanism,ip-licensing,V,BD006,Linked claims: BD006
+Light Anchor,ai_position,execution-layer,P,LA010; LA011,Linked claims: LA010; LA011
+Light Anchor,business_model,ai-native-service,V,LA009,Linked claims: LA009
+Light Anchor,human_relationship,human-supervised,V,LA012,Linked claims: LA012
 Light Anchor,pricing,NA,NA,,该维度无标签
-Light Anchor,customer_type,smb,P,LA005,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Light Anchor,deliverable,completed-work,P,LA013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Light Anchor,economic_value_capture_mechanism,shared-operating-platform,P,LA010,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Unbabel,ai_position,workflow,V,UB009,有 Verified 声明直接支撑该标签
-Unbabel,business_model,ai-enabled-service,P,UB007; UB008,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Unbabel,human_relationship,human-supervised,P,UB008; UB011,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Light Anchor,customer_type,smb,P,LA005,Linked claims: LA005
+Light Anchor,deliverable,completed-work,P,LA013,Linked claims: LA013
+Light Anchor,economic_value_capture_mechanism,shared-operating-platform,P,LA010,Linked claims: LA010
+Unbabel,ai_position,workflow,V,UB009,Linked claims: UB009
+Unbabel,business_model,ai-enabled-service,P,UB007; UB008,Linked claims: UB007; UB008
+Unbabel,human_relationship,human-supervised,P,UB008; UB011,Linked claims: UB008; UB011
 Unbabel,pricing,NA,NA,,该维度无标签
-Unbabel,customer_type,enterprise,P,UB010,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Unbabel,deliverable,completed-work,P,UB008,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Unbabel,economic_value_capture_mechanism,borrowed-capability-arbitrage,H,UB022; UB023,无声明支撑，标签属推断
-Eidonai,ai_position,data-infrastructure,V,EI006; EI007,有 Verified 声明直接支撑该标签
-Eidonai,business_model,usage-based-platform,V,EI008; EI011,有 Verified 声明直接支撑该标签
-Eidonai,human_relationship,human-supervised,P,EI009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Eidonai,pricing,usage-based,V,EI008; EI011,有 Verified 声明直接支撑该标签
-Eidonai,customer_type,research-lab,P,EI014; EI015,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Eidonai,deliverable,data,V,EI006; EI007,有 Verified 声明直接支撑该标签
-Eidonai,economic_value_capture_mechanism,knowledge-data-infrastructure,H,EI021; EI022,无声明支撑，标签属推断
-Fish Audio,ai_position,application-delivery,P,FA005; FA006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Fish Audio,business_model,usage-based-platform,V,FA010; FA011,有 Verified 声明直接支撑该标签
+Unbabel,customer_type,enterprise,P,UB010,Linked claims: UB010
+Unbabel,deliverable,completed-work,P,UB008,Linked claims: UB008
+Unbabel,economic_value_capture_mechanism,borrowed-capability-arbitrage,H,UB022; UB023,UB022 and UB023 are Hypothesis; no claim states the value-capture logic
+Eidonai,ai_position,data-infrastructure,V,EI006; EI007,Linked claims: EI006; EI007
+Eidonai,business_model,usage-based-platform,P,EI008; EI011,Linked claims: EI008; EI011
+Eidonai,human_relationship,human-supervised,P,EI009,Linked claims: EI009
+Eidonai,pricing,usage-based,P,EI008; EI011,Linked claims: EI008; EI011
+Eidonai,customer_type,research-lab,P,EI014; EI015,Linked claims: EI014; EI015
+Eidonai,deliverable,data,V,EI006; EI007,Linked claims: EI006; EI007
+Eidonai,economic_value_capture_mechanism,knowledge-data-infrastructure,H,EI021; EI022,EI021 and EI022 are Hypothesis; no claim states the value-capture logic
+Fish Audio,ai_position,application-delivery,P,FA005; FA006,Linked claims: FA005; FA006
+Fish Audio,business_model,usage-based-platform,V,FA010; FA011,Linked claims: FA010; FA011
 Fish Audio,human_relationship,human-supervised,H,,无声明支撑，标签属推断
-Fish Audio,pricing,usage-based,V,FA010; FA011,有 Verified 声明直接支撑该标签
-Fish Audio,customer_type,individual,P,FA005,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Fish Audio,deliverable,software,V,FA009; FA012,有 Verified 声明直接支撑该标签
-Fish Audio,economic_value_capture_mechanism,application-delivery,P,FA014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Copperlane,ai_position,workflow,P,CP003; CP009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Copperlane,business_model,ai-native-service,P,CP003; CP010,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Copperlane,human_relationship,human-supervised,P,CP013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Fish Audio,pricing,usage-based,V,FA010; FA011,Linked claims: FA010; FA011
+Fish Audio,customer_type,individual,P,FA005,Linked claims: FA005
+Fish Audio,deliverable,software,V,FA009; FA012,Linked claims: FA009; FA012
+Fish Audio,economic_value_capture_mechanism,application-delivery,P,FA014,Linked claims: FA014
+Copperlane,ai_position,workflow,P,CP003; CP009,Linked claims: CP003; CP009
+Copperlane,business_model,ai-native-service,P,CP003; CP010,Linked claims: CP003; CP010
+Copperlane,human_relationship,human-supervised,P,CP013,Linked claims: CP013
 Copperlane,pricing,NA,NA,,该维度无标签
-Copperlane,customer_type,professional-firm,P,CP010; CP011,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Copperlane,deliverable,completed-work,P,CP009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Copperlane,economic_value_capture_mechanism,workflow-automation,P,CP003,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Corgi,ai_position,end-to-end,P,CG011; CG013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Corgi,business_model,ai-native-service,P,CG013; CG014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Copperlane,customer_type,professional-firm,P,CP010; CP011,Linked claims: CP010; CP011
+Copperlane,deliverable,completed-work,P,CP009,Linked claims: CP009
+Copperlane,economic_value_capture_mechanism,workflow-automation,P,CP003,Linked claims: CP003
+Corgi,ai_position,end-to-end,P,CG011; CG013,Linked claims: CG011; CG013
+Corgi,business_model,ai-native-service,P,CG013; CG014,Linked claims: CG013; CG014
 Corgi,human_relationship,human-supervised,H,,无声明支撑，标签属推断
 Corgi,pricing,NA,NA,,该维度无标签
-Corgi,customer_type,smb,P,CG007,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Corgi,deliverable,outcome,P,CG004; CG011,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Corgi,economic_value_capture_mechanism,operational-outcome,P,CG004,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Doola,ai_position,connection-layer,P,DL004; DL009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Doola,business_model,subscription,V,DL005,有 Verified 声明直接支撑该标签
+Corgi,customer_type,smb,P,CG007,Linked claims: CG007
+Corgi,deliverable,outcome,P,CG004; CG011,Linked claims: CG004; CG011
+Corgi,economic_value_capture_mechanism,operational-outcome,P,CG004,Linked claims: CG004
+Doola,ai_position,connection-layer,P,DL004; DL009,Linked claims: DL004; DL009
+Doola,business_model,subscription,V,DL005,Linked claims: DL005
 Doola,human_relationship,human-supervised,H,,无声明支撑，标签属推断
-Doola,pricing,subscription,V,DL005,有 Verified 声明直接支撑该标签
-Doola,customer_type,smb,P,DL007; DL008,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Doola,deliverable,completed-work,P,DL004,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Doola,economic_value_capture_mechanism,workflow-completion,P,DL013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-June,ai_position,front-office,P,JU006; JU007,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Doola,pricing,subscription,V,DL005,Linked claims: DL005
+Doola,customer_type,smb,P,DL007; DL008,Linked claims: DL007; DL008
+Doola,deliverable,completed-work,P,DL004,Linked claims: DL004
+Doola,economic_value_capture_mechanism,workflow-completion,P,DL013,Linked claims: DL013
+June,ai_position,front-office,P,JU006; JU007,Linked claims: JU006; JU007
 June,business_model,subscription,H,,无声明支撑，标签属推断
-June,human_relationship,human-led,P,JU002,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+June,human_relationship,human-led,P,JU002,Linked claims: JU002
 June,pricing,subscription,H,,无声明支撑，标签属推断
-June,customer_type,smb,P,JU012,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-June,deliverable,decision,P,JU006; JU007,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-June,economic_value_capture_mechanism,decision-input,P,JU006; JU017,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Arena,ai_position,data-infrastructure,P,AR012; AR013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Arena,business_model,usage-based-platform,P,AR008; AR009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+June,customer_type,smb,P,JU012,Linked claims: JU012
+June,deliverable,decision,P,JU006; JU007,Linked claims: JU006; JU007
+June,economic_value_capture_mechanism,decision-input,P,JU006; JU017,Linked claims: JU006; JU017
+Arena,ai_position,data-infrastructure,P,AR012; AR013,Linked claims: AR012; AR013
+Arena,business_model,usage-based-platform,P,AR008; AR009,Linked claims: AR008; AR009
 Arena,human_relationship,human-led,H,,无声明支撑，标签属推断
-Arena,pricing,usage-based,P,AR009; AR010,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Arena,customer_type,enterprise,P,AR018,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Arena,deliverable,decision,P,AR013; AR014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Arena,economic_value_capture_mechanism,decision-input,H,AR020,无声明支撑，标签属推断
-Bizmark,ai_position,execution-layer,P,BZ008; BZ009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Bizmark,business_model,ai-native-service,P,BZ008; BZ010,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Arena,pricing,usage-based,P,AR009; AR010,Linked claims: AR009; AR010
+Arena,customer_type,enterprise,P,AR018,Linked claims: AR018
+Arena,deliverable,decision,P,AR013; AR014,Linked claims: AR013; AR014
+Arena,economic_value_capture_mechanism,decision-input,H,AR020,AR020 is Hypothesis; no claim states the value-capture logic
+Bizmark,ai_position,execution-layer,P,BZ008; BZ009,Linked claims: BZ008; BZ009
+Bizmark,business_model,ai-native-service,P,BZ008; BZ010,Linked claims: BZ008; BZ010
 Bizmark,human_relationship,human-supervised,H,,无声明支撑，标签属推断
 Bizmark,pricing,NA,NA,,该维度无标签
-Bizmark,customer_type,smb,P,BZ016; BZ018,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Bizmark,deliverable,completed-work,P,BZ008; BZ011,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Bizmark,economic_value_capture_mechanism,workflow-automation,P,BZ011,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Chatbase,ai_position,front-office,P,CB001; CB017,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Chatbase,business_model,subscription,P,CB010; CB014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Bizmark,customer_type,smb,P,BZ016; BZ018,Linked claims: BZ016; BZ018
+Bizmark,deliverable,completed-work,P,BZ008; BZ011,Linked claims: BZ008; BZ011
+Bizmark,economic_value_capture_mechanism,workflow-automation,P,BZ011,Linked claims: BZ011
+Chatbase,ai_position,front-office,P,CB001; CB017,Linked claims: CB001; CB017
+Chatbase,business_model,subscription,P,CB010; CB014,Linked claims: CB010; CB014
 Chatbase,human_relationship,human-supervised,H,,无声明支撑，标签属推断
-Chatbase,pricing,subscription,P,CB002; CB014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Chatbase,customer_type,smb,P,CB013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Chatbase,deliverable,software,P,CB009; CB017,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Chatbase,economic_value_capture_mechanism,application-delivery,H,CB018,无声明支撑，标签属推断
-Higgsfield,ai_position,application-delivery,P,HG006; HG014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Higgsfield,business_model,subscription,P,HG006; HG009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Chatbase,pricing,subscription,P,CB002; CB014,Linked claims: CB002; CB014
+Chatbase,customer_type,smb,P,CB013,Linked claims: CB013
+Chatbase,deliverable,software,P,CB009; CB017,Linked claims: CB009; CB017
+Chatbase,economic_value_capture_mechanism,application-delivery,H,CB018,CB018 is Hypothesis; no claim states the value-capture logic
+Higgsfield,ai_position,application-delivery,P,HG006; HG014,Linked claims: HG006; HG014
+Higgsfield,business_model,subscription,P,HG006; HG009,Linked claims: HG006; HG009
 Higgsfield,human_relationship,human-led,H,,无声明支撑，标签属推断
-Higgsfield,pricing,subscription,P,HG006; HG009,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Higgsfield,customer_type,individual,P,HG006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Higgsfield,deliverable,software,P,HG006; HG014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Higgsfield,economic_value_capture_mechanism,application-delivery,H,HG016; HG017,无声明支撑，标签属推断
-Polsia,ai_position,end-to-end,P,PS004; PS005,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Polsia,business_model,subscription,P,PS007; PS017,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Polsia,human_relationship,human-supervised,P,PS003; PS018,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Polsia,pricing,subscription,P,PS017,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Polsia,customer_type,individual,P,PS009; PS010,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Polsia,deliverable,completed-work,P,PS005; PS007,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-Polsia,economic_value_capture_mechanism,workflow-completion,H,PS019; PS020,无声明支撑，标签属推断
-mianbi-pineapi,ai_position,application-delivery,V,MP012; MP013,有 Verified 声明直接支撑该标签
-mianbi-pineapi,business_model,ai-tooling,P,MP001; MP004,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-mianbi-pineapi,human_relationship,human-led,P,MP005,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-mianbi-pineapi,pricing,transaction-based,P,MP001,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-mianbi-pineapi,customer_type,individual,P,MP006,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-mianbi-pineapi,deliverable,physical-device,V,MP012; MP015,有 Verified 声明直接支撑该标签
-mianbi-pineapi,economic_value_capture_mechanism,application-delivery,P,MP017; MP018,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-fathom-ai,ai_position,workflow,V,FH005; FH007,有 Verified 声明直接支撑该标签
-fathom-ai,business_model,subscription,P,FH011; FH013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-fathom-ai,human_relationship,human-supervised,P,FH009; FH015,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-fathom-ai,pricing,subscription,P,FH012; FH013,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-fathom-ai,customer_type,smb,V,FH008; FH017,有 Verified 声明直接支撑该标签
-fathom-ai,deliverable,completed-work,V,FH005,有 Verified 声明直接支撑该标签
-fathom-ai,economic_value_capture_mechanism,workflow-completion,H,FH016; FH019,无声明支撑，标签属推断
-naive,ai_position,connection-layer,P,NV011; NV014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-naive,business_model,usage-based-platform,P,NV013; NV015,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-naive,human_relationship,human-supervised,P,NV012; NV014,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-naive,pricing,usage-based,P,NV013; NV019,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-naive,customer_type,individual,P,NV004,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-naive,deliverable,software,P,NV011; NV015,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-naive,economic_value_capture_mechanism,application-delivery,H,NV018; NV019,无声明支撑，标签属推断
-mobvoi,ai_position,application-delivery,P,MV046; MV048; MV049,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-mobvoi,business_model,ai-enabled-service,P,MV046; MV048,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+Higgsfield,pricing,subscription,P,HG006; HG009,Linked claims: HG006; HG009
+Higgsfield,customer_type,individual,P,HG006,Linked claims: HG006
+Higgsfield,deliverable,software,P,HG006; HG014,Linked claims: HG006; HG014
+Higgsfield,economic_value_capture_mechanism,application-delivery,H,HG016; HG017,HG016 and HG017 are Hypothesis; no claim states the value-capture logic
+Polsia,ai_position,end-to-end,P,PS004; PS005,Linked claims: PS004; PS005
+Polsia,business_model,subscription,P,PS007; PS017,Linked claims: PS007; PS017
+Polsia,human_relationship,human-supervised,P,PS003; PS018,Linked claims: PS003; PS018
+Polsia,pricing,subscription,P,PS017,Linked claims: PS017
+Polsia,customer_type,individual,P,PS009; PS010,Linked claims: PS009; PS010
+Polsia,deliverable,completed-work,P,PS005; PS007,Linked claims: PS005; PS007
+Polsia,economic_value_capture_mechanism,workflow-completion,H,PS019; PS020,PS019 and PS020 are Hypothesis; no claim states the value-capture logic
+mianbi-pineapi,ai_position,application-delivery,V,MP012; MP013,Linked claims: MP012; MP013
+mianbi-pineapi,business_model,ai-tooling,P,MP001; MP004,Linked claims: MP001; MP004
+mianbi-pineapi,human_relationship,human-led,P,MP005,Linked claims: MP005
+mianbi-pineapi,pricing,transaction-based,P,MP001,Linked claims: MP001
+mianbi-pineapi,customer_type,individual,P,MP006,Linked claims: MP006
+mianbi-pineapi,deliverable,physical-device,V,MP012; MP015,Linked claims: MP012; MP015
+mianbi-pineapi,economic_value_capture_mechanism,application-delivery,P,MP017; MP018,Linked claims: MP017; MP018
+fathom-ai,ai_position,workflow,V,FH005; FH007,Linked claims: FH005; FH007
+fathom-ai,business_model,subscription,P,FH011; FH013,Linked claims: FH011; FH013
+fathom-ai,human_relationship,human-supervised,P,FH009; FH015,Linked claims: FH009; FH015
+fathom-ai,pricing,subscription,P,FH012; FH013,Linked claims: FH012; FH013
+fathom-ai,customer_type,smb,V,FH008; FH017,Linked claims: FH008; FH017
+fathom-ai,deliverable,completed-work,P,FH005,Linked claims: FH005
+fathom-ai,economic_value_capture_mechanism,workflow-completion,H,FH016; FH019,FH016 and FH019 are Hypothesis; no claim states the value-capture logic
+naive,ai_position,connection-layer,P,NV011; NV014,Linked claims: NV011; NV014
+naive,business_model,usage-based-platform,P,NV013; NV015,Linked claims: NV013; NV015
+naive,human_relationship,human-supervised,P,NV012; NV014,Linked claims: NV012; NV014
+naive,pricing,usage-based,P,NV013; NV019,Linked claims: NV013; NV019
+naive,customer_type,individual,P,NV004,Linked claims: NV004
+naive,deliverable,software,P,NV011; NV015,Linked claims: NV011; NV015
+naive,economic_value_capture_mechanism,application-delivery,H,NV018; NV019,NV018 and NV019 are Hypothesis; no claim states the value-capture logic
+mobvoi,ai_position,application-delivery,V,MV046; MV048; MV049,Linked claims: MV046; MV048; MV049
+mobvoi,business_model,ai-enabled-service,V,MV046; MV048,Linked claims: MV046; MV048
 mobvoi,human_relationship,human-led,H,,无声明支撑，标签属推断
-mobvoi,pricing,transaction-based,V,MV054; MV055,有 Verified 声明直接支撑该标签
-mobvoi,customer_type,individual,P,MV055,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-mobvoi,deliverable,physical-device,V,MV048; MV054,有 Verified 声明直接支撑该标签
-mobvoi,economic_value_capture_mechanism,application-delivery,P,MV004; MV065,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-essilorluxottica-meta,ai_position,application-delivery,V,EL004; EL020,有 Verified 声明直接支撑该标签
-essilorluxottica-meta,business_model,ai-enabled-service,P,EL016; EL018,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
+mobvoi,pricing,transaction-based,V,MV054; MV055,Linked claims: MV054; MV055
+mobvoi,customer_type,individual,P,MV055,Linked claims: MV055
+mobvoi,deliverable,physical-device,V,MV048; MV054,Linked claims: MV048; MV054
+mobvoi,economic_value_capture_mechanism,application-delivery,V,MV004; MV065,Linked claims: MV004; MV065
+essilorluxottica-meta,ai_position,application-delivery,V,EL004; EL020,Linked claims: EL004; EL020
+essilorluxottica-meta,business_model,ai-enabled-service,P,EL016; EL018,Linked claims: EL016; EL018
 essilorluxottica-meta,human_relationship,human-led,H,,无声明支撑，标签属推断
-essilorluxottica-meta,pricing,transaction-based,V,EL020; EL021,有 Verified 声明直接支撑该标签
-essilorluxottica-meta,customer_type,individual,P,EL019; EL020,仅有非 Verified 声明（公司自述/据报核实/第三方估算）支撑
-essilorluxottica-meta,deliverable,physical-device,V,EL020; EL021,有 Verified 声明直接支撑该标签
-essilorluxottica-meta,economic_value_capture_mechanism,application-delivery,H,EL057; EL058,无声明支撑，标签属推断
+essilorluxottica-meta,pricing,transaction-based,V,EL020; EL021,Linked claims: EL020; EL021
+essilorluxottica-meta,customer_type,individual,V,EL019; EL020,Linked claims: EL019; EL020
+essilorluxottica-meta,deliverable,physical-device,V,EL020; EL021,Linked claims: EL020; EL021
+essilorluxottica-meta,economic_value_capture_mechanism,application-delivery,H,EL057; EL058,EL057 and EL058 are Hypothesis; no claim states the value-capture logic
