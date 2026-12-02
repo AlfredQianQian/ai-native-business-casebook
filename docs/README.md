@@ -19,7 +19,7 @@ Cite the specific case, the repository version, and its `sources_last_checked` d
 
 Each release tag and GitHub Release carries a public timestamp, so the availability date of a version can be checked independently of any later paper.
 
-The archived v2.4.5 release has a Zenodo DOI: [10.5281/zenodo.24746606](https://doi.org/10.5281/zenodo.24746606). The previous archive (v2.0.0) is [10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128). An earlier archive (v1.3.1) is [10.5281/zenodo.24715070](https://doi.org/10.5281/zenodo.24715070). Earlier archives: [v1.3.0](https://doi.org/10.5281/zenodo.24713305) and [10.5281/zenodo.24703957](https://doi.org/10.5281/zenodo.24703957). The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956). Cite the version DOI when reproducibility matters; use the concept DOI when referring to the project as a whole.
+The archived v2.4.5 release has a Zenodo DOI: [10.5281/zenodo.24746922](https://doi.org/10.5281/zenodo.24746922). The previous archive (v2.0.0) is [10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128). An earlier archive (v1.3.1) is [10.5281/zenodo.24715070](https://doi.org/10.5281/zenodo.24715070). Earlier archives: [v1.3.0](https://doi.org/10.5281/zenodo.24713305) and [10.5281/zenodo.24703957](https://doi.org/10.5281/zenodo.24703957). The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956). Cite the version DOI when reproducibility matters; use the concept DOI when referring to the project as a whole.
 
 
 ### Evidence-led research on AI products and businesses
@@ -159,15 +159,15 @@ A note on provenance: the Billow case was reconstructed from the author's dated 
 
 ## Citation
 
-The permanent Zenodo archive of the current release (v2.4.5) is **[10.5281/zenodo.24746606](https://doi.org/10.5281/zenodo.24746606)**. GitHub generates APA and BibTeX formats from [`CITATION.cff`](CITATION.cff) via the **Cite this repository** button. The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956).
+The permanent Zenodo archive of the current release (v2.4.5) is **[10.5281/zenodo.24746922](https://doi.org/10.5281/zenodo.24746922)**. GitHub generates APA and BibTeX formats from [`CITATION.cff`](CITATION.cff) via the **Cite this repository** button. The concept DOI, which resolves to the latest archived version, is [10.5281/zenodo.24703956](https://doi.org/10.5281/zenodo.24703956).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746606.svg)](https://doi.org/10.5281/zenodo.24746606)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746922.svg)](https://doi.org/10.5281/zenodo.24746922)
 
 ```
 # Excerpt from CITATION.cff (CFF 1.2.0)
 title: AI-Native Business Casebook
 version: "2.4.3"
-doi: 10.5281/zenodo.24746606
+doi: 10.5281/zenodo.24746922
 date-released: "2026-12-02"
 ```
 
