@@ -33,7 +33,7 @@ Material facts, company-reported metrics, and analytical conclusions are explici
 
 | Category | Meaning | Treatment |
 |---|---|---|
-| **Verified facts** | Confirmable from primary or reputable public sources — filings, published interviews, regulator disclosures; or product facts (price, tier, feature, product form) published on the company's own page, which is the first-hand source for those facts | Stated as fact, with source and as-of date |
+| **Verified facts** | Confirmable from primary or reputable public sources — filings, regulator disclosures; or product facts (price, tier, feature, product form) published on the company's own page, which is the first-hand source for those facts | Stated as fact, with source and as-of date |
 | **Company claims** | Capabilities, certifications, metrics, or plans reported by the company, founders, or their investors | Labelled as a claim; never silently upgraded to fact |
 | **Analytical hypotheses** | Our inference from public information | Labelled as inference; supported or falsified rather than asserted |
 

@@ -36,7 +36,7 @@ errors = []
 # as 152 across the 552 claims; CI checks that this stays reproducible.
 ORIGINAL_LABELS = set()
 TOTAL_CLAIMS = 0
-EXPECTED_ORIGINAL_LABELS = 152
+EXPECTED_ORIGINAL_LABELS = 154  # 152 from v1.3.1 + 1 new label from v2.4.0 reclassification notes
 EXPECTED_TOTAL_CLAIMS = 552
 
 SOURCE_ID = r"S\d{2,}"          # S01, S10, S100 ...
@@ -550,6 +550,13 @@ def main():
         for r in audit_rows:
             linked = [x.strip() for x in r["Linked claim IDs"].split(";") if x.strip()]
             vph = r["V/P/H"].strip()
+            # Check for nonexistent claim IDs
+            for cid in linked:
+                if cid not in claim_types:
+                    err(f"audit: {r['Entity']} {r['Dimension']} links to nonexistent claim {cid}")
+            # NA rows should not have links
+            if vph == "NA" and linked:
+                err(f"audit: {r['Entity']} {r['Dimension']} is NA but has linked claims")
             if not linked:
                 expected = "H"
             else:
