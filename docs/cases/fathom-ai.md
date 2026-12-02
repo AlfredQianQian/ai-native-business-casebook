@@ -22,7 +22,7 @@ description: "How do agents take over prospecting work, and how is this Fathom d
 
 ## Quick Reference
 
-- **Company:** Fathom AI (product: Fathom Prospector), Austin. Dealroom lists a 2025 launch; the Fortune timeline has Brown joining after a July 2025 layoff and the product in paid pilot by April 2026, which does not pin down whether the company existed before mid-2025. Both readings are retained (see §10, source conflicts).
+- **Company:** Fathom AI (product: Fathom Prospector), Austin. Launch date is disputed: Fortune (2026-04-18, founder interviews) states the product "launched in early 2026"; Dealroom lists 2025. Both readings are retained (see §10, source conflicts).
 - **Industry:** AI sales prospecting for aesthetic medical devices and injectables
 - **Business Model:** SaaS subscription — `subscription`; ARR self-reported by the founders
 - **AI Position:** `workflow` — agents embedded in field-sales operations
@@ -36,7 +36,7 @@ description: "How do agents take over prospecting work, and how is this Fathom d
 
 | Item | Detail | Status |
 |---|---|---|
-| Company | Fathom AI; product Fathom Prospector; Austin; 2-10 employees. Launch date: Dealroom lists 2025; the Fortune timeline (Brown joined after a July 2025 layoff; six paying pilots reported in April 2026) does not confirm a date and is compatible with a launch anywhere from mid-2025 onward | Verified for location and headcount (Dealroom, company website); launch date is a single-source claim with a divergent timeline in Fortune |
+| Company | Fathom AI; product Fathom Prospector; Austin; 2-10 employees. Launch date: Fortune (S01) reports "launched in early 2026"; Dealroom (S03) lists 2025 | Verified for location and headcount (Dealroom, company website); launch date is a two-source conflict, with Fortune the stronger source because it interviewed the founders and reviewed records |
 | Founders | Sam Brown, 48; Ben Hooten, 39; Dan Crump, 56. No programmer among them | Verified (Fortune, 2026-04) |
 | Origin | Hooten built a tool from off-the-shelf AI after a medical-aesthetics veteran complained about sales tools; Brown joined after a July 2025 layoff; Crump joined for enterprise sales | Verified (Fortune) |
 | Funding | $300 of founder money; no outside capital | Verified (Fortune, Dealroom) |
@@ -184,13 +184,13 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | FH019 | Domain data and customer proof as the moat | Hypothesis | Supported |  | Derived | 2026-09-30 |
 | FH020 | Narrow vertical as both cost advantage and growth ceiling | Hypothesis | Supported |  | Derived | 2026-09-30 |
 
-**Source conflicts (retained, not reconciled):** The launch year is a single-database claim. Dealroom (S03) lists "launched 2025"; the Fortune account (S01) places Brown's arrival after a July 2025 layoff and describes six paying pilot customers by April 2026. The Fortune timeline is consistent with a 2025 launch but does not establish it, and a founding before mid-2025 cannot be excluded on the published record. The case keeps the Dealroom date as what one source states rather than as a settled fact.
+**Source conflicts (retained, not reconciled):** Fortune (S01), which interviewed the founders and reviewed company records, states that Fathom AI "launched in early 2026" and that Brown was laid off "nine months ago" before the April 2026 article, placing the layoff around July 2025. Dealroom (S03) lists a 2025 launch. The two dates cannot both describe the same product launch. Fortune is the stronger source on this point, but the Dealroom entry is retained rather than overwritten, because the case does not establish whether Dealroom's "launched" field refers to the company's formation or the product. Separately, the $440K first-day figure attributed to Hooten (FH009) does not appear in the retrievable Fortune text; it is kept as a company claim pending a check against the full article.
 
 ### Sources
 
-- **S01** — Fortune, April 2026 report on Fathom AI and Sam Brown (URL not in notes; checked via source summary in internal notes) — third-party reporting with founder interviews — supports FH001-FH014, FH016
+- **S01** — Fortune, "Meet the AI founders using agents to build instantly profitable 3-person companies", 2026-04-18, https://fortune.com/2026/04/18/ai-layoff-became-founder-team-of-3-instant-profit (syndicated at Yahoo Finance) — third-party reporting with founder interviews and a review of company records — states "launched in early 2026" — supports FH001-FH014, FH016
 - **S02** — get.tech, confirmation of the July 2025 layoff and 25-year technology career (URL not in notes; checked via source summary in internal notes) — third-party reporting — supports FH002
-- **S03** — Dealroom company profile: Austin, launched 2025, 2-10 employees, no external funding, service description (URL not in notes; checked via source summary in internal notes) — company database — supports FH005, FH006, FH015, FH017
+- **S03** — Dealroom company profile: Austin, launched 2025, 2-10 employees, no external funding, service description (profile URL not in notes; Dealroom's news feed at https://app.dealroom.co/news/feed/ai-layoff-victim-builds-300k-arr-company-in-12-weeks-with-2-partners-and-12-agents syndicates the Fortune account and does not itself give a launch date) — company database — supports FH005, FH006, FH015, FH017
 - **S04** — Company website fathom-ai.net and Benjamin Hooten's LinkedIn post describing "med-device sales call" and "aesthetic medical device companies" — primary company source — supports FH015, FH017
 - **S05** — Bing check, 2026-11-30: fathom.ai product page describes Zoom, Google Meet, Teams and Slack transcription and summarization with a free personal tier — third-party check — supports FH018
 - **S06** — Author's internal research note "Xiaohongshu note 13, Fathom AI" (2026-09-30), including the data-accounting section and the name-collision warning (not publicly distributed; retained for provenance) — provenance only
