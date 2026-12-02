@@ -73,5 +73,30 @@ def main():
         print(f'  {form}: cases {ncase[form]}, claims {byform[form]}, share {byform[form]/tot*100:.1f}%')
     print('  total claims:', tot)
 
+    print()
+    print('## Table 3: evidence coverage by dimension (V/P/H/NA)')
+    audit_file = ROOT / 'audit' / 'coverage_audit.csv'
+    if audit_file.exists():
+        import csv as _csv
+        with audit_file.open(encoding='utf-8-sig') as f:
+            rows = list(_csv.DictReader(f))
+        dims = ['ai_position','business_model','human_relationship','pricing','customer_type','deliverable','economic_value_capture_mechanism']
+        cnt = {dim: {'V':0,'P':0,'H':0,'NA':0} for dim in dims}
+        for r in rows:
+            dim = r['Dimension']
+            v = r['V/P/H'].strip()
+            if dim in cnt and v in cnt[dim]:
+                cnt[dim][v] += 1
+        print('| Dimension | V | P | H | NA | Total |')
+        print('|---|---:|---:|---:|---:|---:|')
+        tv=tp=th=tn=0
+        for dim in dims:
+            c = cnt[dim]; tot = sum(c.values())
+            tv+=c['V']; tp+=c['P']; th+=c['H']; tn+=c['NA']
+            print(f'| {dim} | {c["V"]} | {c["P"]} | {c["H"]} | {c["NA"]} | {tot} |')
+        print(f'| **Total** | **{tv}** | **{tp}** | **{th}** | **{tn}** | **{sum(cnt[d]["V"]+cnt[d]["P"]+cnt[d]["H"]+cnt[d]["NA"] for d in dims)}** |')
+    else:
+        print('  audit/coverage_audit.csv not found; run the audit first')
+
 if __name__ == '__main__':
     main()
