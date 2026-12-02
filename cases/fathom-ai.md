@@ -17,7 +17,7 @@
 
 ## Quick Reference
 
-- **Company:** Fathom AI (product: Fathom Prospector), Austin, launched 2025
+- **Company:** Fathom AI (product: Fathom Prospector), Austin. Dealroom lists a 2025 launch; the Fortune timeline has Brown joining after a July 2025 layoff and the product in paid pilot by April 2026, which does not pin down whether the company existed before mid-2025. Both readings are retained (see §10, source conflicts).
 - **Industry:** AI sales prospecting for aesthetic medical devices and injectables
 - **Business Model:** SaaS subscription — `subscription`; ARR self-reported by the founders
 - **AI Position:** `workflow` — agents embedded in field-sales operations
@@ -31,7 +31,7 @@
 
 | Item | Detail | Status |
 |---|---|---|
-| Company | Fathom AI; product Fathom Prospector; Austin, launched 2025, 2-10 employees | Verified (Dealroom, company website) |
+| Company | Fathom AI; product Fathom Prospector; Austin; 2-10 employees. Launch date: Dealroom lists 2025; the Fortune timeline (Brown joined after a July 2025 layoff; six paying pilots reported in April 2026) does not confirm a date and is compatible with a launch anywhere from mid-2025 onward | Verified for location and headcount (Dealroom, company website); launch date is a single-source claim with a divergent timeline in Fortune |
 | Founders | Sam Brown, 48; Ben Hooten, 39; Dan Crump, 56. No programmer among them | Verified (Fortune, 2026-04) |
 | Origin | Hooten built a tool from off-the-shelf AI after a medical-aesthetics veteran complained about sales tools; Brown joined after a July 2025 layoff; Crump joined for enterprise sales | Verified (Fortune) |
 | Funding | $300 of founder money; no outside capital | Verified (Fortune, Dealroom) |
@@ -162,7 +162,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | FH002 | Brown laid off in July 2025 after 25 years in technology | Verified | Supported |  | S01, S02 | 2026-04 |
 | FH003 | Brown's "blessing / head start" quote | Verified | Supported |  | S01 | 2026-04 |
 | FH004 | Origin: Gunhus complaint at an industry gathering and Hooten's weekend response | Verified | Supported |  | S01 | 2026-04 |
-| FH005 | Product built from off-the-shelf AI tools and named Fathom Prospector | Verified | Supported |  | S01, S03 | 2026-04 |
+| FH005 | Product built from off-the-shelf AI tools and named Fathom Prospector. Launch year 2025 is a Dealroom listing (S03); the Fortune timeline (S01) is compatible with it but does not confirm a founding date | Verified as reported | Conflict | Verified as reported conflict | S01, S03 | 2026-04 / n.d. |
 | FH006 | $300 start-up capital and no external funding | Verified | Supported |  | S01, S03 | 2026-04 |
 | FH007 | Twelve AI agents with four functions named | Verified | Supported |  | S01 | 2026-04 |
 | FH008 | Six pilot customers, each paying with personal funds | Verified | Supported |  | S01 | 2026-04 |
@@ -178,6 +178,8 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | FH018 | Separate meeting-notes Fathom owned by Richard White reports $30M ARR | Verified | Supported |  | S05, S06 | 2026-11-30 |
 | FH019 | Domain data and customer proof as the moat | Hypothesis | Supported |  | Derived | 2026-09-30 |
 | FH020 | Narrow vertical as both cost advantage and growth ceiling | Hypothesis | Supported |  | Derived | 2026-09-30 |
+
+**Source conflicts (retained, not reconciled):** The launch year is a single-database claim. Dealroom (S03) lists "launched 2025"; the Fortune account (S01) places Brown's arrival after a July 2025 layoff and describes six paying pilot customers by April 2026. The Fortune timeline is consistent with a 2025 launch but does not establish it, and a founding before mid-2025 cannot be excluded on the published record. The case keeps the Dealroom date as what one source states rather than as a settled fact.
 
 ### Sources
 
