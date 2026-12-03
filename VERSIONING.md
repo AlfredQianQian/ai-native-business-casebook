@@ -6,6 +6,8 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v2.4.6 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.6 | Zenodo DOI pending; documentation site synced to v2.4.5 metadata; `build_pages.py` reads version and DOI from `CITATION.cff` instead of hardcoding; CI now fails if `docs/` is stale; `VERSIONING.md` default-citation line corrected |
+| v2.4.5 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.5 | Zenodo DOI 10.5281/zenodo.24746922; publication readiness refinements: Unbabel asset-sale wording, EidonAI key finding, Explorium research question, CITATION preferred-citation |
 | v2.4.4 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.4 | Zenodo DOI 10.5281/zenodo.24746606; publication readiness: risk wording corrections |
 | v2.1.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.1.0 | Zenodo DOI 10.5281/zenodo.24736979; source audit: A-level URLs added for Arena S04, Explorium S05, Unbabel S04 and Mianbi S08/S09; Chatbase S01-S04 downgraded to `provenance only`, CB003 changed from Verified to Unconfirmed and CB006 corroboration note withdrawn; Higgsfield S05/S06 documented as one financing event; validator now accepts 7 or 8 Evidence Register columns |
 | v2.0.0 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.0.0 | Evidence Register moved to a controlled vocabulary (six evidence types + status); `not-disclosed` removed from `pricing` and recorded in `evidence_gaps`; analysis unit clarified as AI product/business; Zenodo DOI 10.5281/zenodo.24716128 |
@@ -33,7 +35,7 @@ There are two citation targets, and they intentionally use different tags:
 - **Cases added in v1.1.0** (twelve cases, including `unbabel.md`, `eidonai.md`, `fish-audio.md`, `copperlane.md`, `corgi.md`, `doola.md`, `june.md`, `arena.md`, `bizmark.md`, `chatbase.md`, `higgsfield.md`, `polsia.md`) — cite `v1.1.0`.
 - **Cases added in v1.3.0** (`mobvoi.md`, `essilorluxottica-meta.md`) — first published in `v1.3.0`; the current corrected text is in `v1.3.1` and later.
 - **Cases added in v1.2.0** (`mianbi-pineapi.md`, `fathom-ai.md`, `naive.md`) — cite `v1.2.0`.
-- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite `v2.0.0` (DOI 10.5281/zenodo.24716128), the current default citation with the controlled evidence vocabulary. Earlier tags do not carry the clarified research-boundary statement or the Zenodo v2.0.0 DOI.
+- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite the current release, `v2.4.6` (Zenodo DOI pending; the v2.4.5 archive is 10.5281/zenodo.24746922), which carries the controlled evidence vocabulary and the completed evidence-coverage audit. Earlier tags do not carry the clarified research-boundary statement or the Zenodo v2.0.0 DOI.
 
 Each case's `pinned_url` in `DATASET.json` points to the tag in which it first appeared.
 
@@ -83,7 +85,8 @@ A new release creates a new immutable tag. Older tags are not rewritten. If an e
 
 ## Zenodo archive
 
-- Version DOI (v2.4.5 — current): https://doi.org/10.5281/zenodo.24746922
+- Version DOI (v2.4.6 — current): pending, will be recorded once Zenodo issues it
+- Version DOI (v2.4.5): https://doi.org/10.5281/zenodo.24746922
 - Version DOI (v2.4.4): https://doi.org/10.5281/zenodo.24746606
 - Version DOI (v2.1.0): https://doi.org/10.5281/zenodo.24736979
 - Version DOI (v2.0.0): https://doi.org/10.5281/zenodo.24716128

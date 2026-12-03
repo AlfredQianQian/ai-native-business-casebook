@@ -19,3 +19,11 @@ jobs:
 
       - name: Validate casebook structure and evidence registers
         run: python scripts/validate_casebook.py
+
+      - name: Check docs/ is regenerated from sources
+        # build_pages.py is idempotent. If re-running it changes anything
+        # under docs/, the published site has drifted from the repository.
+        run: |
+          python scripts/build_pages.py
+          git diff --exit-code --stat -- docs/ \
+            || { echo "::error::docs/ is stale; run 'python scripts/build_pages.py' and commit the result"; exit 1; }

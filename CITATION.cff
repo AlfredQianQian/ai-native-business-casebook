@@ -8,12 +8,12 @@ message: >-
 authors:
   - family-names: QIAN
     given-names: QIAN
-version: "2.4.5"
+version: "2.4.6"
 doi: 10.5281/zenodo.24746922
-date-released: "2026-12-02"
+date-released: "2026-12-03"
 preferred-citation:
   type: data
-  title: AI-Native Business Casebook (v2.4.5)
+  title: AI-Native Business Casebook (v2.4.6)
   authors:
     - family-names: QIAN
       given-names: QIAN

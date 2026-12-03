@@ -5,7 +5,7 @@ description: "Evidence-led research on AI products and businesses. 26 cases, 27 
 
 # AI-Native Business Casebook
 
-> **Status: v2.0.0.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records, a seven-dimension controlled taxonomy, claim-level evidence registers with six controlled evidence types, and CI-enforced validation.
+> **Status: v2.4.6.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records, a seven-dimension controlled taxonomy, claim-level evidence registers with six controlled evidence types, and CI-enforced validation.
 
 An evidence-led research collection on AI products and businesses — the carrier that delivers AI capability to a paying customer, whether a venture, a unit inside a listed company, or a cross-company arrangement — from concept validation and early commercialisation through scaling, repositioning, acquisition, and failure. Organisational form and AI-native/AI-enabled status are coding variables, not inclusion criteria.
 
@@ -74,7 +74,7 @@ Every claim carries one of six controlled evidence types (Verified, Company clai
 
 ## Citation
 
-Cite the casebook as a whole at v2.0.0, Zenodo DOI [10.5281/zenodo.24716128](https://doi.org/10.5281/zenodo.24716128). Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
+Cite the casebook as a whole at v2.4.5, Zenodo DOI [10.5281/zenodo.24746922](https://doi.org/10.5281/zenodo.24746922); the v2.4.6 archive is pending and will replace this line once its DOI is issued. Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
 
 ---
 
