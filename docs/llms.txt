@@ -53,4 +53,4 @@
 - For present-day classification, read an entity's flat `classification` and `classification_as_of`; for historical comparison, read `classification_history`. Do not use the case-level union as a company classification.
 - Company-reported capability claims such as "300+ integrations" or "98% first-pass" are labelled Company claims, not verified facts.
 - ARR, transaction volume, processed invoice value and revenue are distinct measures. Do not convert between them.
-- Author: Alfred QIAN QIAN — https://www.linkedin.com/in/qqian/
+- Author: Alfred QIAN QIAN — https://www.linkedin.com/in/qian-qian-alfred/

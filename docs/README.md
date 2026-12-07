@@ -175,6 +175,6 @@ If you reference a case in a paper or report, cite the specific case file togeth
 
 ## Author
 
-QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qqian/)
+QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/)
 
 Released under [CC BY-NC 4.0](LICENSE). Attribution required; commercial use reserved by the author.
