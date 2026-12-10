@@ -183,7 +183,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | MP009 | Samsung Galaxy Z Fold8, Fold8 Ultra and Flip8 ranges equipped with MiniCPM in 2026-07 | Company claim | Supported | Company claim, media relayed | S01 | 2026-10-25 |
 | MP010 | Li Dahai career: Peking University mathematics, Google China founding employee, Wandoujia, Zhihu CTO from 2018, Mianbi CEO 2023, full-time 2024-06 | Third-party estimate | Unconfirmed | Media reported | S01 | 2026-10-25 |
 | MP011 | Density law: parameters for a given intelligence level halve about every 3.5 months | Company claim | Supported | Company judgment | S01 | 2026-10-25 |
-| MP012 | Pinea Pi announced 2026-02-04 alongside MiniCPM-o 4.5 as an edge intelligent development board for makers and universities, mid-year launch planned | Verified | Supported | Verified, multi-source | S02 | 2026-02-04 |
+| MP012 | Pinea Pi announced 2026-02-04 alongside MiniCPM-o 4.5 as an edge intelligent development board for makers and universities, mid-year launch planned | Verified | Supported | Verified, syndicated event reporting (S02 aggregates independent outlets on one announcement) | S02 | 2026-02-04 |
 | MP013 | Positioning drift from development board in February to personal desktop AI node in October | Verified | Supported | Verified, two-period comparison; S09 confirms the later current-state positioning only | S01, S02, S09 | 2026-12-02 |
 | MP014 | Early reports saying the device is based on Jetson AGX Orin refer to the Pro; Lite uses Intel Core Ultra X7 358H | Verified | Supported | Verified, two-source reconciliation | S01, S02 | 2026-10-25 |
 | MP015 | Kickstarter run from late September to end of October 2026 with a $30 deposit preorder, versus no crowdfunding platform found on 2026-10-25 | Unconfirmed claim | Conflict | Source conflict, both retained (reclassified v2.4.0) | S06, S01 | 2026-10-25 |
@@ -196,7 +196,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | MP022 | Violoop campaign: 2026-09-16 Kickstarter launch, $1m in 20 hours, $1,143,837 from 1,971 backers in two days, above RMB 15.92m by mid-October, angel and Pre-A including Lenovo Capital | Third-party estimate | Unconfirmed | Media reported | S04 | 2026-10-15 |
 | MP023 | Violoop is an external desktop Agent with a different customer, use and price band, so it cannot prove Pinea Pi demand | Hypothesis | Supported | Analytical, author's stated limit | Derived | 2026-10-26 |
 | MP024 | Three routes in desktop local AI: boards, finished personal AI computers, model-company integrated node | Third-party estimate | Unconfirmed | Media reported synthesis | S01, S07 | 2026-10-25 |
-| MP025 | Autonomous-driving comparison: Baidu Jiyue joint venture now defunct, Huawei tied to carmakers, Waymo self-operated Robotaxi | Verified | Supported | Verified industry fact with analytical framing | S07 | 2026-10-26 |
+| MP025 | Autonomous-driving comparison: Baidu Jiyue joint venture now defunct, Huawei tied to carmakers, Waymo self-operated Robotaxi | Hypothesis | Supported | Analytical comparison, internal notes only; no public source (reclassified v2.4.8) | S07 | 2026-10-26 |
 | MP026 | Box as a showroom whose value lies in the B2B model business, with revenue expected from phones and cars | Hypothesis | Supported |  | Derived | 2026-11-30 |
 | MP027 | Model-hardware tuning plus open-source distribution is a first-mover advantage; moat status depends on developer projects and terminal-maker mass production | Hypothesis | Supported |  | Derived | 2026-11-30 |
 

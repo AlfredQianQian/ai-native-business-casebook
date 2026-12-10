@@ -20,12 +20,12 @@ Enjamb Labs,pricing,NA,NA,,该维度无标签
 Enjamb Labs,customer_type,research-lab,P,E004; E006,
 Enjamb Labs,deliverable,data,P,E005; E006,
 Enjamb Labs,economic_value_capture_mechanism,knowledge-data-infrastructure,H,E011,E011 is Hypothesis; no claim states the value-capture logic
-Explorium,ai_position,data-infrastructure,P,XB003,PENDING ADJUDICATION: XB003 states registered users, not data-infrastructure; status retained unchanged pending review
+Explorium,ai_position,data-infrastructure,H,,Link removed (adjudicated v2.4.8): XB003 states registered users, not data-infrastructure; no Explorium claim states the AI position
 Explorium,business_model,usage-based-platform,H,,Cross-entity link removed: XB007/XB008 are Base44 claims from the Wix SEC filing; no Explorium claim states the business model
 Explorium,human_relationship,human-supervised,H,,No claim states the attribute; tag is author inference
 Explorium,pricing,usage-based,H,,Cross-entity link removed: XB008 is a Base44 claim from the Wix SEC filing; no Explorium claim states a pricing mechanism
-Explorium,customer_type,enterprise,P,XB003,PENDING ADJUDICATION: XB003 states registered users, not an enterprise customer type; status retained unchanged pending review
-Explorium,deliverable,data,P,XB003,PENDING ADJUDICATION: XB003 states registered users, not a data deliverable; status retained unchanged pending review
+Explorium,customer_type,enterprise,H,,Link removed (adjudicated v2.4.8): XB003 states registered users, not an enterprise customer type; no Explorium claim states the customer type
+Explorium,deliverable,data,H,,Link removed (adjudicated v2.4.8): XB003 states registered users, not a data deliverable; no Explorium claim states the deliverable
 Explorium,economic_value_capture_mechanism,decision-input,H,XB011,XB011 is Hypothesis; no claim states the value-capture logic
 Base44,ai_position,application-delivery,H,,Cross-entity link removed: XB003 is an Explorium claim (registered users); no Base44 claim states the AI position
 Base44,business_model,subscription,V,XB008,

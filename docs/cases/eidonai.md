@@ -173,7 +173,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 | ID | Claim | Evidence Type | Evidence Status | Evidence Note | Source | Source Date |
 |---|---|---|---|---|
-| EI001 | Shutdown announced 2026-09-23 by co-founder Sam Padilla on X | Verified | Supported | Verified (primary) | S01 | 2026-09-23 |
+| EI001 | Shutdown announced 2026-09-23 by co-founder Sam Padilla on X | Company claim | Supported | Company claim (founder X post; no independent corroboration; reclassified v2.4.8) | S01 | 2026-09-23 |
 | EI002 | $3.5m seed round, 2024-11, led by Framework Ventures | Verified as reported | Supported |  | S02 | 2024-11 |
 | EI003 | Timeline: gamified data app (early 2024) → seed (2024-11) → robotics-data pivot (early 2025) | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
 | EI004 | Eidon Tracker: IMU wearable, 7-DoF arm tracking plus egocentric video; Eidon Glove 16-DoF | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
@@ -191,7 +191,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | EI016 | 67.5% of open-sourced paired data is laundry folding | Verified as reported | Unconfirmed |  | S02 | 2026-10-26 |
 | EI017 | One-to-three-year window for independent data-collection companies | Company claim | Supported | Company claim (founder judgement) | S01 / S02 | 2026-09-23 |
 | EI018 | Scale paradox: customer wanted 3,000 hours/month; five months produced about 3,000 hours | Company claim | Supported | Company claim (founder accounting) | S01 | 2026-09-23 |
-| EI019 | Anna Karenina principle used by founder to describe device failures | Verified | Supported | Verified (primary X post) | S01 | 2026-09-23 |
+| EI019 | Anna Karenina principle used by founder to describe device failures | Company claim | Supported | Founder statement (analogy); verifies the utterance only (reclassified v2.4.8) | S01 | 2026-09-23 |
 | EI020 | 15 Chinese data-service firms raised about ¥4.47bn in one year; JD.com mobilised up to 600,000 crowdworkers | Verified as reported | Unconfirmed | Verified as reported sector context | S06 | 2026-10-26 |
 | EI021 | Pre-financed costs plus a falling asset price make additional volume destructive | Hypothesis | Supported |  | Derived | 2026-11-30 |
 | EI022 | Recorded data is a moat only when the collection scenario is exclusive | Hypothesis | Supported |  | Derived | 2026-11-30 |

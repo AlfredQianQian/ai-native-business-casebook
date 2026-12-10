@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""Claim-level split of the 98 Verified claims (final adjudication rule).
+"""Claim-level split of the 94 Verified claims (v2.4.8 adjudication).
 
-Class A = independently corroborated / disclosure-backed:
-  a regulatory filing or company-results disclosure, an independent market-data
-  record, an explicitly multi-source-verified claim, >=2 independent public
-  sources, or a single independent press/research/database source corroborating
-  an event/metric (not a company-published product fact).
-Class B = primary-source-only / not independently corroborated:
-  company-published product facts (price/tier/feature/form/commitment, including
-  company launch pricing relayed by media), company-only announcements, founder
-  primary posts, and researcher-internal records without independent public support.
+Class A = externally accountable support: a regulatory filing or company-results
+  disclosure; syndicated event reporting (several outlets carrying one company
+  announcement); an independent market-data record; an explicitly multi-source-
+  verified claim; >=2 independent public sources; or a single independent
+  press/research/database source corroborating an event/dated fact (not a
+  company-published product fact).
+Class B = primary-source-only: company-published product facts (price/tier/
+  feature/form/commitment) and company-controlled publications without
+  independent public support. Internal-only records were downgraded out of
+  Verified in v2.4.8.
 
 Paths are resolved relative to this script's parent repository. Reads cases/*.md
 and audit/coverage_audit.csv; writes verified_claim_split.csv in this directory
@@ -113,10 +114,13 @@ def adjudicate(claim, sources):
     has_disc = any(v == "disclosure" for v in classes.values()) or any(k in note for k in DISC_NOTE)
     has_market = any(k in note for k in MARKET_NOTE) or any("market data" in sources.get(s, "").lower() for s in sids)
     note_multi = any(k in note for k in MULTI_NOTE)
+    note_syndicated = "syndicated" in note
     product_fact = any(k in note for k in PRODUCT_NOTE)
-    if has_disc or has_market or note_multi or n_ind >= 2:
+    if has_disc or has_market or note_multi or note_syndicated or n_ind >= 2:
         cls, basis = "A", ("disclosure" if has_disc else "market-data" if has_market else
-                           "multi-source" if note_multi else ">=2 independent")
+                           "multi-source" if note_multi else
+                           "syndicated event reporting (single announcement)" if note_syndicated
+                           else ">=2 independent")
     elif n_ind >= 1 and not product_fact:
         cls, basis = "A", "independent press/research/database"
     else:
@@ -142,8 +146,14 @@ def main():
                          "sources": c["src"], "source_classes": json.dumps(classes, ensure_ascii=False),
                          "class": cls, "basis": basis, "note": c["note"]})
     cnt = collections.Counter(r["class"] for r in rows)
-    print("Verified total:", len(rows), "| A (independent/disclosure):", cnt["A"],
-          "| B (primary/internal):", cnt["B"])
+    print("Verified total:", len(rows), "| A (externally accountable):", cnt["A"],
+          "| B (primary-only):", cnt["B"])
+    print("A basis distribution:", dict(collections.Counter(r["basis"] for r in rows if r["class"] == "A")))
+    print("B basis distribution:", dict(collections.Counter(r["basis"] for r in rows if r["class"] == "B")))
+    percase = collections.Counter(r["case"] for r in rows)
+    allcases = sorted(Path(p).stem for p in glob.glob(str(ROOT / "cases" / "*.md")))
+    few = [c for c in allcases if percase[c] < 3]
+    print("cases:", len(allcases), "| fewer than 3 Verified:", len(few), "|", ", ".join(f"{c}({percase[c]})" for c in few))
 
     amap = {r["claim_id"]: r["class"] for r in rows}
     with (ROOT / "audit" / "coverage_audit.csv").open(encoding="utf-8-sig") as fh:

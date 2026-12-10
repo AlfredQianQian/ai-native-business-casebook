@@ -1,12 +1,12 @@
 {
-  "dataset_version": "2.4.7",
+  "dataset_version": "2.4.8",
   "schema_version": "2.0.0",
   "snapshot_date": "2026-12-01",
   "title": "AI-Native Business Casebook",
   "repository": "https://github.com/AlfredQianQian/ai-native-business-casebook",
   "canonical_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/",
-  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v2.4.7",
-  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v2.4.7/DATASET.json",
+  "dataset_release_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/releases/tag/v2.4.8",
+  "dataset_pinned_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v2.4.8/DATASET.json",
   "case_content_pinned_base_url": "https://github.com/AlfredQianQian/ai-native-business-casebook/blob/v0.2.0/",
   "license": "CC-BY-NC-4.0",
   "author": "Alfred QIAN QIAN",
@@ -2706,5 +2706,5 @@
     "entity_period": "30 dated classification records; not independent companies.",
     "sampling_history": "The collection was accumulated iteratively; scope was widened in v1.3.1 after two boundary-spanning cases were added."
   },
-  "dataset_doi": "10.5281/zenodo.25042276"
+  "dataset_doi": "10.5281/zenodo.24703956"
 }

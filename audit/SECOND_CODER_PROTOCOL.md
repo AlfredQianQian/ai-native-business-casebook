@@ -2,7 +2,9 @@
 
 ## Purpose
 
-To establish inter-coder reliability for the evidence-type adjudications and claim-to-tag links in the AI-Native Business Casebook (v2.4.7), addressing the limitation stated in §3.4 of the manuscript that "two low-cost validation checks had been designed but were not executed."
+To establish inter-coder reliability for the evidence-type adjudications and claim-to-tag links in the AI-Native Business Casebook (v2.4.8), addressing the limitation stated in §3.4 of the manuscript that "two low-cost validation checks had been designed but were not executed."
+
+**Frozen-sample note (v2.4.8).** The sampling materials were drawn before the link-integrity corrections and are kept frozen. Two sampled Task-1 pairs reference links that were later removed: Explorium × business_model (XB008, corrected in v2.4.7) and Explorium × ai_position (XB003, adjudicated to H in v2.4.8). Both units now carry H with no linked claim. Before execution, score these two pairs against the corrected `coverage_audit.csv` and record the substitution in the results log; do not silently re-draw the sample. The four claims downgraded in v2.4.8 (EI001, EI019, MP025, NV020) are not in the Task-2 claim sample.
 
 ## Materials
 

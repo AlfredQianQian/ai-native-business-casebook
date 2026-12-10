@@ -5,9 +5,7 @@ billow,B009,"""Hire your AI accountant"" headline and $1 bookkeeping promotion",
 bizmark,BZ017,Paperless Parts identified as a same-category competitor via a third-party list,S04,"{""S04"": ""independent""}",A,independent press/research/database,Verified as third-party listing
 coconote,C001,Quizlet announced acquisition of Coconote,S01 / S02,"{""S01"": ""independent"", ""S02"": ""independent""}",A,>=2 independent,
 coconote,C011,Current web price $59/year,S04,"{""S04"": ""company""}",B,company-published product fact,Verified as published
-doola,DL005,"Published pricing: $297/year entry tier and $1,999/year compliance tier",S01,"{""S01"": ""company""}",B,"company-controlled publication, no independent public support",
-eidonai,EI001,Shutdown announced 2026-09-23 by co-founder Sam Padilla on X,S01,"{""S01"": ""company""}",B,company-published product fact,Verified (primary)
-eidonai,EI019,Anna Karenina principle used by founder to describe device failures,S01,"{""S01"": ""company""}",B,company-published product fact,Verified (primary X post)
+doola,DL005,"Published pricing: $297/year entry tier and $1,999/year compliance tier",S01,"{""S01"": ""company""}",B,company-published product fact,Verified as published
 enjamb-labs,E002,Founding year: 2025 (YC) vs 2026 (directories),S01 / S05,"{""S01"": ""company"", ""S05"": ""independent""}",A,independent press/research/database,Verified conflict
 essilorluxottica-meta,EL001,"EssilorLuxottica Q3 2026 group revenue €7.486bn, +7.2% at constant currency and +9.0% at current rates",S01,"{""S01"": ""disclosure""}",A,disclosure,Verified (company release)
 essilorluxottica-meta,EL002,"EssilorLuxottica 9M 2026 group revenue €22.304bn against €20.891bn, +8.9% at constant currency",S01,"{""S01"": ""disclosure""}",A,disclosure,Verified (company release)
@@ -44,7 +42,7 @@ fish-audio,FA001,"$52m seed round, 2026-07, co-led by Coreline Ventures and Capi
 fish-audio,FA010,"Subscription tiers: free, Plus $11, Pro $75, Max $749, Enterprise custom",S02,"{""S02"": ""company""}",B,company-published product fact,Verified as published
 fish-audio,FA011,"API rates: TTS $15/million bytes, ASR $0.36/hour, Voice Design $0.01/call",S03,"{""S03"": ""company""}",B,company-published product fact,Verified as published
 fish-audio,FA012,Community licence; flagship weights under research licence; commercial use via paid API,S04,"{""S04"": ""company""}",B,company-published product fact,Verified as published
-gradient,G003,"Starting price $500/month; no setup fee, no hourly billing",S01,"{""S01"": ""company""}",B,"company-controlled publication, no independent public support",
+gradient,G003,"Starting price $500/month; no setup fee, no hourly billing",S01,"{""S01"": ""company""}",B,company-published product fact,Verified as published
 gradient,G004,Five-business-day close commitment,S01,"{""S01"": ""company""}",B,company-published product fact,Verified (published text)
 gradient,G008,Team of 7 at reporting date,S02 / S03,"{""S02"": ""independent"", ""S03"": ""independent""}",A,>=2 independent,
 jasper,J008,ChatGPT released 43 days after the funding round,S01 / S02,"{""S01"": ""independent"", ""S02"": ""independent""}",A,>=2 independent,
@@ -52,10 +50,9 @@ jasper,J010,Timothy Young appointed CEO 2023-09-27,S02 / S03,"{""S02"": ""indepe
 jasper,J013,"2026-08 product line: Product IQ, Claude connector, GEO Agent",S04,"{""S04"": ""company""}",B,company-published product fact,Verified as published
 june,JU010,"Shutdown announced 2025-07-08, service ceased 2025-08-08, team joined Amplitude","S01, S02","{""S01"": ""company"", ""S02"": ""disclosure""}",A,disclosure,
 light-anchor,LA009,"Three modes: agency, market operator, in-house brands",S01,"{""S01"": ""company""}",B,company-published product fact,Verified as published
-mianbi-pineapi,MP012,"Pinea Pi announced 2026-02-04 alongside MiniCPM-o 4.5 as an edge intelligent development board for makers and universities, mid-year launch planned",S02,"{""S02"": ""independent""}",A,multi-source,"Verified, multi-source"
+mianbi-pineapi,MP012,"Pinea Pi announced 2026-02-04 alongside MiniCPM-o 4.5 as an edge intelligent development board for makers and universities, mid-year launch planned",S02,"{""S02"": ""independent""}",A,syndicated event reporting (single announcement),"Verified, syndicated event reporting (S02 aggregates independent outlets on one announcement)"
 mianbi-pineapi,MP013,Positioning drift from development board in February to personal desktop AI node in October,"S01, S02, S09","{""S01"": ""independent"", ""S02"": ""independent"", ""S09"": ""independent""}",A,multi-source,"Verified, two-period comparison; S09 confirms the later current-state positioning only"
 mianbi-pineapi,MP014,Early reports saying the device is based on Jetson AGX Orin refer to the Pro; Lite uses Intel Core Ultra X7 358H,"S01, S02","{""S01"": ""independent"", ""S02"": ""independent""}",A,multi-source,"Verified, two-source reconciliation"
-mianbi-pineapi,MP025,"Autonomous-driving comparison: Baidu Jiyue joint venture now defunct, Huawei tied to carmakers, Waymo self-operated Robotaxi",S07,"{""S07"": ""internal""}",B,"internal-only, no retained public source",Verified industry fact with analytical framing
 mobvoi,MV001,"H1 2026 revenue RMB 78,654k against RMB 178,914k, a 56.0% fall",S01,"{""S01"": ""disclosure""}",A,disclosure,Verified (filing)
 mobvoi,MV002,"AI software solutions revenue RMB 42,483k against RMB 80,640k, -47.3%",S01,"{""S01"": ""disclosure""}",A,disclosure,Verified (filing)
 mobvoi,MV003,"AI hardware revenue RMB 36,171k against RMB 98,274k, -63.2%",S01,"{""S01"": ""disclosure""}",A,disclosure,Verified (filing)
@@ -95,5 +92,4 @@ mobvoi,MV050,Legacy AIGC tools for dubbing and digital human generation scaled b
 mobvoi,MV051,"New products still in market expansion and commercialisation, with some enterprise customers running longer procurement cycles",S01,"{""S01"": ""disclosure""}",A,disclosure,Verified (filing) as the company's stated reason
 mobvoi,MV054,WeCom co-branded TicNote launched 2026-07 at RMB 699 with more than 32 hours of continuous recording,"S01, S11","{""S01"": ""disclosure"", ""S11"": ""independent""}",A,disclosure,Verified (filing) for the launch; media reported for the price and specification
 mobvoi,MV073,"Share price HKD 0.227 on 2026-12-01, -0.44% on the day, turnover HKD 125,829 on 567,000 shares, 0.04% turnover rate, year to date -59.46% from the HKD 0.56 close of 2025-12-31",S15,"{""S15"": ""independent""}",A,market-data,Verified (market data)
-naive,NV020,No source URLs retained in the author's note,"S01, S02","{""S01"": ""internal"", ""S02"": ""internal""}",B,"internal-only, no retained public source",Verified (provenance)
 polsia,PS001,"Ben Broca = Ben Cera = Victor-Benjamin Broca, 40; one case, not two","S01, S11, S13","{""S01"": ""internal"", ""S11"": ""independent"", ""S13"": ""independent""}",A,>=2 independent,Verified (internal deduplication record)

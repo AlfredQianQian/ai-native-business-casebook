@@ -176,7 +176,7 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 | NV017 | Ceiling of inference cost, KYC labor and enterprise insourcing | Hypothesis | Supported |  | Derived | 2026-08-13 |
 | NV018 | Control layer between agents and business systems as the moat | Hypothesis | Supported |  | Derived | 2026-08-13 |
 | NV019 | Inference savings as a retention mechanism | Hypothesis | Supported |  | Derived | 2026-08-13 |
-| NV020 | No source URLs retained in the author's note | Verified | Supported | Verified (provenance) | S01, S02 | 2026-08-13 |
+| NV020 | No source URLs retained in the author's note | Unconfirmed claim | Supported | Provenance record, not a business fact (reclassified v2.4.8) | S01, S02 | 2026-08-13 |
 
 ### Sources
 
