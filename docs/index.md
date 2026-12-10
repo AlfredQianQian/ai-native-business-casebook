@@ -74,7 +74,7 @@ Every claim carries one of six controlled evidence types (Verified, Company clai
 
 ## Citation
 
-Cite the casebook as a whole at v2.4.6, Zenodo DOI [10.5281/zenodo.24771391](https://doi.org/10.5281/zenodo.24771391). Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
+Cite the casebook as a whole at v2.4.7, Zenodo DOI [10.5281/zenodo.25042276](https://doi.org/10.5281/zenodo.25042276). Cite a specific case by its file, its `sources_last_checked` date, and where useful the relevant Evidence Register ID. See [VERSIONING](VERSIONING.md) and [CITATION.cff](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/CITATION.cff).
 
 ---
 
