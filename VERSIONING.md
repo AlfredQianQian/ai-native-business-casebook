@@ -6,7 +6,7 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
-| v2.4.8 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.8 | Zenodo DOI pending (to be backfilled after the GitHub Release); completes the nine link-integrity corrections — the three Explorium units flagged pending in v2.4.7 (ai_position, customer_type, deliverable) are adjudicated to H; second adjudication pass downgrades EI001/EI019 to Company claim, MP025 to Hypothesis and NV020 to Unconfirmed claim (94 Verified remain); MP012 relabelled as syndicated event reporting; G003/DL005 evidence notes unified with other company-published product facts |
+| v2.4.8 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.8 | Zenodo DOI 10.5281/zenodo.25045312; completes the nine link-integrity corrections — the three Explorium units flagged pending in v2.4.7 (ai_position, customer_type, deliverable) are adjudicated to H; second adjudication pass downgrades EI001/EI019 to Company claim, MP025 to Hypothesis and NV020 to Unconfirmed claim (94 Verified remain); MP012 relabelled as syndicated event reporting; G003/DL005 evidence notes unified with other company-published product facts |
 | v2.4.7 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.7 | Zenodo DOI 10.5281/zenodo.25042276; wording corrections for neutrality: EssilorLuxottica × Meta "failure sample" → "contrast case"; Jasper "user ignorance" → "information gap between users and model providers"; Explorium × Base44 title de-attributed from founder; EidonAI category "Failure and shutdown case" → "Shutdown case"; six cross-entity audit links reclassified, three flagged pending adjudication; `analysis/` claim-level Verified split added |
 | v2.4.6 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.6 | Zenodo DOI 10.5281/zenodo.24771391; documentation site synced to v2.4.5 metadata; `build_pages.py` reads version and DOI from `CITATION.cff` instead of hardcoding; CI now fails if `docs/` is stale; `VERSIONING.md` default-citation line corrected |
 | v2.4.5 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.5 | Zenodo DOI 10.5281/zenodo.24746922; publication readiness refinements: Unbabel asset-sale wording, EidonAI key finding, Explorium research question, CITATION preferred-citation |
@@ -37,7 +37,7 @@ There are two citation targets, and they intentionally use different tags:
 - **Cases added in v1.1.0** (twelve cases, including `unbabel.md`, `eidonai.md`, `fish-audio.md`, `copperlane.md`, `corgi.md`, `doola.md`, `june.md`, `arena.md`, `bizmark.md`, `chatbase.md`, `higgsfield.md`, `polsia.md`) — cite `v1.1.0`.
 - **Cases added in v1.3.0** (`mobvoi.md`, `essilorluxottica-meta.md`) — first published in `v1.3.0`; the current corrected text is in `v1.3.1` and later.
 - **Cases added in v1.2.0** (`mianbi-pineapi.md`, `fathom-ai.md`, `naive.md`) — cite `v1.2.0`.
-- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite the current release, `v2.4.8` (Zenodo version DOI pending; the concept DOI 10.5281/zenodo.24703956 resolves to the latest archived version), which carries the controlled evidence vocabulary and the completed evidence-coverage audit. Earlier tags do not carry the clarified research-boundary statement or the Zenodo v2.0.0 DOI.
+- **The casebook as a whole, `DATASET.json`, and entity classifications** — cite the current release, `v2.4.8` (DOI 10.5281/zenodo.25045312), which carries the controlled evidence vocabulary and the completed evidence-coverage audit. Earlier tags do not carry the clarified research-boundary statement or the Zenodo v2.0.0 DOI.
 
 Each case's `pinned_url` in `DATASET.json` points to the tag in which it first appeared.
 
@@ -87,7 +87,7 @@ A new release creates a new immutable tag. Older tags are not rewritten. If an e
 
 ## Zenodo archive
 
-- Version DOI (v2.4.8 — current): pending — minted by Zenodo when the v2.4.8 GitHub Release is published, then backfilled here and in `CITATION.cff` / `DATASET.json`
+- Version DOI (v2.4.8 — current): https://doi.org/10.5281/zenodo.25045312
 - Version DOI (v2.4.7): https://doi.org/10.5281/zenodo.25042276
 - Version DOI (v2.4.6): https://doi.org/10.5281/zenodo.24771391
 - Version DOI (v2.4.5): https://doi.org/10.5281/zenodo.24746922
