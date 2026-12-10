@@ -29,6 +29,8 @@
 
 The tag points to a specific commit and does not move. `main` does.
 
+After the v2.4.8 tag, `analysis/leave_one_entity_out.py` was added to `main` (reproduces the leave-one-entity-out sensitivity check from `audit/coverage_audit.csv` and `analysis/verified_claim_split.csv`; no data change). It ships with the next release tag; the check is also reproducible by hand from the two v2.4.8 files.
+
 There are two citation targets, and they intentionally use different tags:
 
 - **The original five case texts** — cite `v0.2.0`. Those five files have not changed since that release, and their Evidence Register IDs are stable.
