@@ -5,7 +5,7 @@ description: "Evidence-led research on AI products and businesses. 26 cases, 27 
 
 # AI-Native Business Casebook
 
-> **Status: v2.4.6.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records, a seven-dimension controlled taxonomy, claim-level evidence registers with six controlled evidence types, and CI-enforced validation.
+> **Status: v2.4.7.** Twenty-six researched cases, 27 AI products/businesses, 30 entity-period records, a seven-dimension controlled taxonomy, claim-level evidence registers with six controlled evidence types, and CI-enforced validation.
 
 An evidence-led research collection on AI products and businesses — the carrier that delivers AI capability to a paying customer, whether a venture, a unit inside a listed company, or a cross-company arrangement — from concept validation and early commercialisation through scaling, repositioning, acquisition, and failure. Organisational form and AI-native/AI-enabled status are coding variables, not inclusion criteria.
 

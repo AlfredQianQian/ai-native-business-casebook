@@ -4,7 +4,7 @@
 
 | Field | Value |
 |---|---|
-| Category | Robotics training data · Crowdsourced wearable collection · Failure and shutdown case |
+| Category | Robotics training data · Crowdsourced wearable collection · Shutdown case |
 | Company Status | Defunct — shut down 2026-09 |
 | Verification Status | Needs Re-verification (founder primary account plus press; the full cost stack comes from a single first-person post) |
 | Case Created | 2026-10-26 |
@@ -203,4 +203,4 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 ---
 
-*Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](../LICENSE).*
+*Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qqian/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](../LICENSE).*

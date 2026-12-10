@@ -3,7 +3,7 @@ title: "Explorium × Base44 — Same Founder, Two Opposite Outcomes"
 description: "What actually separates a shutdown from a near-$250m ARR outcome when the same founder is behind both?"
 ---
 
-# Explorium × Base44 — Same Founder, Two Divergent Outcomes
+# Explorium × Base44 — Two Ventures, Two Outcomes
 
 ## Case Metadata
 
@@ -194,4 +194,4 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 ---
 
-*Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/LICENSE).*
+*Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qqian/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](https://github.com/AlfredQianQian/ai-native-business-casebook/blob/main/LICENSE).*

@@ -105,7 +105,7 @@ The case is useful because the competitive set changed without the company chang
 
 ## 9. Strategic Insights
 
-1. **A wrapper's margin is a rental income on user ignorance.** When the model owner distributes directly, the rental period ends. That is a structural property, not a management failure.
+1. **A wrapper's margin is a rental income on an information gap between users and model providers.** When the model owner distributes directly, the rental period ends. That is a structural property, not a management failure.
 2. **The pivot was from generation to governance.** Governance work — approval, traceability,口径 control — is work the model does not do and that enterprises will pay to have controlled.
 3. **Do not treat a rejected number as a smaller number.** "$120m → $55m" appears across aggregators but has no audit support. The correct treatment is to remove it and record why.
 4. **Three consecutive pivots in one industry** (agency → Proof → Jasper) suggest the team's durable capability is distribution and timing, not a specific technology asset.
@@ -133,7 +133,7 @@ The case is useful because the competitive set changed without the company chang
 |---|---|
 | **Verified facts** | $125m Series A at $1.5bn valuation, 2022-10-18 (TechCrunch, with published correction); CEO change 2023-09 (company blog); 2026-08 product line (company blog) |
 | **Company claims** | $80m ARR in 2022; 120,000 customers; 850+ enterprise customers; 4× enterprise revenue growth — all reported by the company or press citing the company |
-| **Analytical hypotheses** | Wrapper margin as a rent on user ignorance; governance as durable value layer — inference, not disclosed fact |
+| **Analytical hypotheses** | Wrapper margin as a rent on an information gap between users and model providers; governance as durable value layer — inference, not disclosed fact |
 
 **Source conflicts and rejected claims (retained, not reconciled):**
 
@@ -174,4 +174,4 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 ---
 
-*Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](../LICENSE).*
+*Prepared by QIAN QIAN (Alfred) — [LinkedIn](https://www.linkedin.com/in/qqian/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](../LICENSE).*

@@ -6,6 +6,7 @@
 
 | Version | Tag URL | Notes |
 |---|---|---|
+| v2.4.7 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.7 | Wording corrections for neutrality: EssilorLuxottica × Meta "failure sample" → "contrast case"; Jasper "user ignorance" → "information gap between users and model providers"; Explorium × Base44 title de-attributed from founder; EidonAI category "Failure and shutdown case" → "Shutdown case" |
 | v2.4.6 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.6 | Zenodo DOI 10.5281/zenodo.24771391; documentation site synced to v2.4.5 metadata; `build_pages.py` reads version and DOI from `CITATION.cff` instead of hardcoding; CI now fails if `docs/` is stale; `VERSIONING.md` default-citation line corrected |
 | v2.4.5 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.5 | Zenodo DOI 10.5281/zenodo.24746922; publication readiness refinements: Unbabel asset-sale wording, EidonAI key finding, Explorium research question, CITATION preferred-citation |
 | v2.4.4 | https://github.com/AlfredQianQian/ai-native-business-casebook/tree/v2.4.4 | Zenodo DOI 10.5281/zenodo.24746606; publication readiness: risk wording corrections |

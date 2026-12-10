@@ -33,7 +33,7 @@
 |---|---|---|
 | Companies | EssilorLuxottica SA (Euronext Paris) and Meta Platforms, Inc. (Nasdaq), jointly selling Ray-Ban Meta, Oakley Meta and Ray-Ban Meta Display | Verified (both issuers) |
 | Division of roles | EssilorLuxottica handles industrial design, manufacture in Italy and distribution through its own retail network; Meta supplies the assistant software, the models and the device-side stack. Equity terms, revenue split and margin sharing between the partners are not disclosed in the reviewed sources | Verified for the roles; disclosure gap on the commercial terms |
-| Category caution | Meta is a platform company with its own model families, and it does not own the manufacturing. The [Mobvoi](mobvoi.md) case in this series is the failure sample of the same theme, a listed AI company whose own segment note shows hardware gross margin at 1.3%; the [Mianbi Pinea Pi](mianbi-pineapi.md) case covers a model company that built its own device and published no sales figures. Here the factory and the shop counter sit with an industrial partner, and the segment revenue is published | Analytical framing |
+| Category caution | Meta is a platform company with its own model families, and it does not own the manufacturing. The [Mobvoi](mobvoi.md) case in this series is a contrast case on the same theme: a listed AI company whose segment note shows hardware gross margin at 1.3%; the [Mianbi Pinea Pi](mianbi-pineapi.md) case covers a model company that built its own device and published no sales figures. Here the factory and the shop counter sit with an industrial partner, and the segment revenue is published | Analytical framing |
 | EssilorLuxottica scale | Q3 2026 group revenue €7.486bn (+7.2% at constant currency); 9M 2026 €22.304bn (+8.9% at constant currency); 19,709 stores at 2026-09-30 including franchise | Verified |
 | Meta scale | Q3 2026 revenue $64.601bn (+26%), advertising $63.1bn; Reality Labs revenue $443m with a $4.129bn operating loss | Verified |
 | Wearables line | Q3 2026 revenue €486m, +20% at constant currency, about 6.5% of group revenue; presented separately as a category for the first time in this presentation | Verified |
@@ -302,4 +302,4 @@ Stable IDs for the material claims in this case. `Derived` means author inferenc
 
 ---
 
-*Prepared by QIAN QIAN (Alfred): [LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](../LICENSE).*
+*Prepared by QIAN QIAN (Alfred): [LinkedIn](https://www.linkedin.com/in/qqian/). For research and internal decision-making only; not investment advice. Licensed under [CC BY-NC 4.0](../LICENSE).*
