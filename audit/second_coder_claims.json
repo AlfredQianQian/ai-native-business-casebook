@@ -1,0 +1,362 @@
+[
+  [
+    "cases\\bizmark",
+    "BZ007",
+    "Agency for Aguilar's government AI work conflicts: US Air Force versus Department of War",
+    "Verified as reported"
+  ],
+  [
+    "cases\\fish-audio",
+    "FA012",
+    "Community licence; flagship weights under research licence; commercial use via paid API",
+    "Verified"
+  ],
+  [
+    "cases\\coconote",
+    "C008",
+    "~$20,000 combined founder capital",
+    "Company claim"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV031",
+    "Bank loans RMB 22,036k against RMB 50,978k, all RMB-denominated, unsecured, fixed rate, repayable within one year",
+    "Verified"
+  ],
+  [
+    "cases\\fish-audio",
+    "FA010",
+    "Subscription tiers: free, Plus $11, Pro $75, Max $749, Enterprise custom",
+    "Verified"
+  ],
+  [
+    "cases\\copperlane",
+    "CP014",
+    "Domain knowledge and system placement, not the model, are the stated barriers",
+    "Hypothesis"
+  ],
+  [
+    "cases\\bindwell",
+    "BD008",
+    "PLAPT reported to scan known synthesised compounds in under six hours",
+    "Company claim"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV002",
+    "AI software solutions revenue RMB 42,483k against RMB 80,640k, -47.3%",
+    "Verified"
+  ],
+  [
+    "cases\\june",
+    "JU013",
+    "Conflicting profitability statements: \"close to profitable\" and \"from zero to profitable\"",
+    "Company claim"
+  ],
+  [
+    "cases\\light-anchor",
+    "LA003",
+    "Launch post on 2026-11-24",
+    "Company claim"
+  ],
+  [
+    "cases\\eidonai",
+    "EI022",
+    "Recorded data is a moat only when the collection scenario is exclusive",
+    "Hypothesis"
+  ],
+  [
+    "cases\\doola",
+    "DL013",
+    "2021 seed-round statement that doola was \"growing profitably on unit economics\", never updated",
+    "Company claim"
+  ],
+  [
+    "cases\\june",
+    "JU018",
+    "Amplitude stated its Made Easy direction drew partly on June",
+    "Verified as reported"
+  ],
+  [
+    "cases\\june",
+    "JU014",
+    "Team size conflict: 2–10 on LinkedIn, 14 in Crustdata, about 8 in the shutdown letter",
+    "Verified as reported"
+  ],
+  [
+    "cases\\fathom-ai",
+    "FH008",
+    "Six pilot customers, each paying with personal funds",
+    "Verified as reported"
+  ],
+  [
+    "cases\\enjamb-labs",
+    "E004",
+    "Work with 13 AI and robotics labs",
+    "Company claim"
+  ],
+  [
+    "cases\\arena",
+    "AR002",
+    "Founders Anastasios Angelopoulos and Wei-Lin Chiang; Chiang authored FastChat and Vicuna",
+    "Verified as reported"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV061",
+    "Independent teardown reference for the card form: five omni-directional microphones, one bone-conduction microphone, an ",
+    "Third-party estimate"
+  ],
+  [
+    "cases\\mianbi-pineapi",
+    "MP027",
+    "Model-hardware tuning plus open-source distribution is a first-mover advantage; moat status depends on developer project",
+    "Hypothesis"
+  ],
+  [
+    "cases\\chatbase",
+    "CB007",
+    "Two failed courses while building the product",
+    "Verified as reported"
+  ],
+  [
+    "cases\\arena",
+    "AR007",
+    "Seed $100m at $600m and Series A $150m at $1.7b; approximately $450m cumulative",
+    "Verified as reported"
+  ],
+  [
+    "cases\\jasper",
+    "J010",
+    "Timothy Young appointed CEO 2023-09-27",
+    "Verified"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV074",
+    "Market capitalisation of about HKD 352m from 1,548,844,356 shares at HKD 0.227; price to book about 1.65 from the quote ",
+    "Hypothesis"
+  ],
+  [
+    "cases\\copperlane",
+    "CP008",
+    "Seed participant lists differ across company blog, FinSMEs/VC Tavern and Dealroom",
+    "Verified as reported"
+  ],
+  [
+    "cases\\bindwell",
+    "BD013",
+    "First product targets fall armyworm; regulatory filing planned 2026",
+    "Company claim"
+  ],
+  [
+    "cases\\coconote",
+    "C013",
+    "Onboarding/save-flow experiment results",
+    "Company claim"
+  ],
+  [
+    "cases\\eidonai",
+    "EI004",
+    "Eidon Tracker: IMU wearable, 7-DoF arm tracking plus egocentric video; Eidon Glove 16-DoF",
+    "Verified as reported"
+  ],
+  [
+    "cases\\doola",
+    "DL003",
+    "Predecessor Standups failed, ~$30k lost by founder's own account; not a YC loss",
+    "Company claim"
+  ],
+  [
+    "cases\\billow",
+    "B002",
+    "Founder names and prior roles; \"Joanathan\" spelling",
+    "Company claim"
+  ],
+  [
+    "cases\\higgsfield",
+    "HG002",
+    "Founder Alex Mashrabov; AI Factory acquired by Snap for $166M; top-three algorithm competition at 19",
+    "Verified as reported"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV054",
+    "WeCom co-branded TicNote launched 2026-07 at RMB 699 with more than 32 hours of continuous recording",
+    "Verified"
+  ],
+  [
+    "cases\\polsia",
+    "PS012",
+    "$30M round led by Sound Ventures at a reported $250M valuation, 2026-05",
+    "Verified as reported"
+  ],
+  [
+    "cases\\fish-audio",
+    "FA008",
+    "Rissa Cao, CEO, formerly Amazon Alexa and Meta; PixAI co-founder",
+    "Company claim"
+  ],
+  [
+    "cases\\polsia",
+    "PS004",
+    "Nine agents plus an \"AI CEO\" with nightly planning and a morning report",
+    "Company claim"
+  ],
+  [
+    "cases\\bindwell",
+    "BD006",
+    "Model changed from selling AI tools to licensing self-discovered molecules",
+    "Verified as reported"
+  ],
+  [
+    "cases\\higgsfield",
+    "HG016",
+    "Orchestration, not model ownership, is the durable value layer",
+    "Hypothesis"
+  ],
+  [
+    "cases\\light-anchor",
+    "LA006",
+    "70% average weekly growth",
+    "Company claim"
+  ],
+  [
+    "cases\\polsia",
+    "PS018",
+    "Founder: \"Compromise only yields mediocre results, so I don't hire\"; the financing data room was produced with Polsia",
+    "Company claim"
+  ],
+  [
+    "cases\\essilorluxottica-meta",
+    "EL038",
+    "RBC: smart-glasses gross margin is materially below EssilorLuxottica's overall product lines",
+    "Third-party estimate"
+  ],
+  [
+    "cases\\jasper",
+    "J009",
+    "Layoffs announced 2023-07; enterprise focus",
+    "Company claim"
+  ],
+  [
+    "cases\\arena",
+    "AR013",
+    "Methodology and 375,000 data points published",
+    "Company claim"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV021",
+    "Adjusted net loss (non-IFRS) RMB 44,727k against RMB 1,408k, defined as loss for the period adjusted for share-based pay",
+    "Verified"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV059",
+    "Anker and Feishu launched the AI recording bean on 2026-01-19 at RMB 899, Anker building the hardware and Feishu supplyi",
+    "Verified as reported"
+  ],
+  [
+    "cases\\unbabel",
+    "UB001",
+    "Founded 2013 in Lisbon; first Portuguese company in Y Combinator (W14)",
+    "Verified as reported"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV043",
+    "Mobvoi AGI Limited holds 24.27%; the concert arrangement among Li Zhifei, Li Yuanyuan and Lei Xin gives participants dee",
+    "Verified"
+  ],
+  [
+    "cases\\mianbi-pineapi",
+    "MP024",
+    "Three routes in desktop local AI: boards, finished personal AI computers, model-company integrated node",
+    "Third-party estimate"
+  ],
+  [
+    "cases\\bindwell",
+    "BD001",
+    "$6m seed round co-led by General Catalyst and A Capital",
+    "Verified as reported"
+  ],
+  [
+    "cases\\essilorluxottica-meta",
+    "EL012",
+    "Meta Q3 2026 total revenue $64.601bn, +26%, with advertising revenue of $63.1bn",
+    "Verified"
+  ],
+  [
+    "cases\\coconote",
+    "C003",
+    "1bn+ creator-content views over 18 months",
+    "Company claim"
+  ],
+  [
+    "cases\\unbabel",
+    "UB002",
+    "Five founders at formation; Vasco Pedro as CEO",
+    "Verified as reported"
+  ],
+  [
+    "cases\\fish-audio",
+    "FA005",
+    "8m+ users; 2m+ community voice models",
+    "Company claim"
+  ],
+  [
+    "cases\\essilorluxottica-meta",
+    "EL001",
+    "EssilorLuxottica Q3 2026 group revenue €7.486bn, +7.2% at constant currency and +9.0% at current rates",
+    "Verified"
+  ],
+  [
+    "cases\\june",
+    "JU015",
+    "Revenue undisclosed; LeadIQ estimate of $1m–$10m unconfirmed and not adopted",
+    "Verified as reported"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV014",
+    "Warranty provision fell from RMB 3,721k to RMB 1,511k, with a RMB 2,210k warranty decrease carried inside the pre-tax lo",
+    "Verified"
+  ],
+  [
+    "cases\\chatbase",
+    "CB012",
+    "Snapshot API key expired after 2026-07-31; figures not real-time",
+    "Verified as reported"
+  ],
+  [
+    "cases\\naive",
+    "NV011",
+    "API registers LLC, Stripe, email, phone, database, cloud and QuickBooks, callable from coding agents",
+    "Company claim"
+  ],
+  [
+    "cases\\mobvoi",
+    "MV010",
+    "Revenue recognition timing H1 2026: point-in-time RMB 42,642k (software 6,471k, hardware 36,171k), over time RMB 36,012k",
+    "Verified"
+  ],
+  [
+    "cases\\june",
+    "JU017",
+    "Narrow company-level unit of analysis and community distribution, not text-to-SQL, were the durable assets",
+    "Hypothesis"
+  ],
+  [
+    "cases\\arena",
+    "AR017",
+    "No public evidence that payment changes rankings; Arena states its method treats public models equally",
+    "Verified as reported"
+  ],
+  [
+    "cases\\essilorluxottica-meta",
+    "EL020",
+    "September 2026 launch of Ray-Ban Meta Audio at $349 (audio only, no camera), Ray-Ban Meta Gen 3 at $449 and Ray-Ban Meta",
+    "Verified"
+  ]
+]
