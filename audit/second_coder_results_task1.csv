@@ -1,41 +1,41 @@
 ﻿entity,dimension,tag,claim_id,lead_judgment,coder_judgment
-Chatbase,pricing,subscription,CB014,,
-Explorium,business_model,usage-based-platform,XB008,,
-Gradient,deliverable,completed-work,G004,,
-Polsia,deliverable,completed-work,PS007,,
-Light Anchor,human_relationship,human-supervised,LA012,,
-Bindwell,ai_position,back-office,BD008,,
-Coconote,pricing,subscription,C011,,
-Base44,pricing,subscription,XB008,,
-Polsia,deliverable,completed-work,PS005,,
-Explorium,ai_position,data-infrastructure,XB003,,
-Higgsfield,pricing,subscription,HG009,,
-essilorluxottica-meta,deliverable,physical-device,EL020,,
-naive,economic_value_capture_mechanism,application-delivery,NV019,,
-Arena,ai_position,data-infrastructure,AR012,,
-Enjamb Labs,customer_type,research-lab,E006,,
-Bizmark,business_model,ai-native-service,BZ008,,
-Copperlane,business_model,ai-native-service,CP003,,
-Gradient,economic_value_capture_mechanism,professional-augmentation,G012,,
-Gradient,deliverable,completed-work,G005,,
-Enjamb Labs,deliverable,data,E005,,
-Coconote,ai_position,front-office,C003,,
-Coconote,deliverable,completed-work,C015,,
-Doola,deliverable,completed-work,DL004,,
-Bizmark,customer_type,smb,BZ018,,
-essilorluxottica-meta,deliverable,physical-device,EL021,,
-Arena,pricing,usage-based,AR009,,
-Jasper,business_model,ai-enabled-service,J004,,
-Polsia,human_relationship,human-supervised,PS003,,
-Chatbase,deliverable,software,CB017,,
-Polsia,ai_position,end-to-end,PS004,,
-mobvoi,economic_value_capture_mechanism,application-delivery,MV004,,
-Copperlane,ai_position,workflow,CP009,,
-Coconote,business_model,subscription,C011,,
-Copperlane,economic_value_capture_mechanism,workflow-automation,CP003,,
-Bizmark,ai_position,execution-layer,BZ009,,
-Light Anchor,customer_type,smb,LA005,,
-fathom-ai,human_relationship,human-supervised,FH009,,
-Gradient,ai_position,back-office,G005,,
-mianbi-pineapi,business_model,ai-tooling,MP001,,
-fathom-ai,business_model,subscription,FH013,,
+Chatbase,pricing,subscription,CB014,Agree,Disagree
+Explorium,business_model,usage-based-platform,XB008,Disagree,Disagree
+Gradient,deliverable,completed-work,G004,Agree,Disagree
+Polsia,deliverable,completed-work,PS007,Agree,Disagree
+Light Anchor,human_relationship,human-supervised,LA012,Agree,Disagree
+Bindwell,ai_position,back-office,BD008,Agree,Disagree
+Coconote,pricing,subscription,C011,Agree,Agree
+Base44,pricing,subscription,XB008,Agree,Agree
+Polsia,deliverable,completed-work,PS005,Agree,Disagree
+Explorium,ai_position,data-infrastructure,XB003,Disagree,Disagree
+Higgsfield,pricing,subscription,HG009,Agree,Agree
+essilorluxottica-meta,deliverable,physical-device,EL020,Agree,Agree
+naive,economic_value_capture_mechanism,application-delivery,NV019,Agree,Disagree
+Arena,ai_position,data-infrastructure,AR012,Agree,Disagree
+Enjamb Labs,customer_type,research-lab,E006,Agree,Disagree
+Bizmark,business_model,ai-native-service,BZ008,Agree,Disagree
+Copperlane,business_model,ai-native-service,CP003,Agree,Disagree
+Gradient,economic_value_capture_mechanism,professional-augmentation,G012,Agree,Disagree
+Gradient,deliverable,completed-work,G005,Agree,Agree
+Enjamb Labs,deliverable,data,E005,Agree,Disagree
+Coconote,ai_position,front-office,C003,Agree,Disagree
+Coconote,deliverable,completed-work,C015,Agree,Disagree
+Doola,deliverable,completed-work,DL004,Agree,Agree
+Bizmark,customer_type,smb,BZ018,Agree,Disagree
+essilorluxottica-meta,deliverable,physical-device,EL021,Agree,Agree
+Arena,pricing,usage-based,AR009,Agree,Disagree
+Jasper,business_model,ai-enabled-service,J004,Agree,Disagree
+Polsia,human_relationship,human-supervised,PS003,Agree,Disagree
+Chatbase,deliverable,software,CB017,Agree,Agree
+Polsia,ai_position,end-to-end,PS004,Agree,Disagree
+mobvoi,economic_value_capture_mechanism,application-delivery,MV004,Agree,Disagree
+Copperlane,ai_position,workflow,CP009,Agree,Agree
+Coconote,business_model,subscription,C011,Agree,Agree
+Copperlane,economic_value_capture_mechanism,workflow-automation,CP003,Agree,Disagree
+Bizmark,ai_position,execution-layer,BZ009,Agree,Disagree
+Light Anchor,customer_type,smb,LA005,Agree,Disagree
+fathom-ai,human_relationship,human-supervised,FH009,Agree,Disagree
+Gradient,ai_position,back-office,G005,Agree,Disagree
+mianbi-pineapi,business_model,ai-tooling,MP001,Agree,Disagree
+fathom-ai,business_model,subscription,FH013,Agree,Disagree
