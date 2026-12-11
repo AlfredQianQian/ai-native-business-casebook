@@ -34,6 +34,18 @@ description: "Immutable release tags and citation guidance."
 
 The tag points to a specific commit and does not move. `main` does.
 
+After the v2.4.8 tag, `analysis/leave_one_entity_out.py` was added to `main` (reproduces the leave-one-entity-out sensitivity check from `audit/coverage_audit.csv` and `analysis/verified_claim_split.csv`; no data change). It ships with the next release tag; the check is also reproducible by hand from the two v2.4.8 files.
+
+Also added to `main` after the v2.4.8 tag, with no change to any case, register, or audit data:
+
+- `analysis/second_coder_scoring.xlsx` — the completed second-coder scoring workbook (summary plus per-row detail for the 40-pair link check and the 60-claim evidence-type re-adjudication, scored 2026-12-11 against the frozen v2.4.8 sample).
+- `audit/second_coder_results_task1.csv` and `audit/second_coder_results_task2.csv` — the previously blank result templates, now filled with the completed judgments (row order and claim text unchanged from the frozen sample).
+- `analysis/second_coder_results.md` — the scoring report: raw agreement 12/40 (30.0%, AC1 −0.346) for the link check and 41/60 (68.3%, AC1 0.626) for the type re-adjudication, with the disagreement tables and scoring conventions.
+- `analysis/sensitivity_round10.py` / `analysis/sensitivity_round10.md` — the MP012-exclusion sensitivity check (strict coverage 9/189 = 4.8%; private group 1/168 = 0.6%).
+- `analysis/conservative_link_round11.py` / `analysis/conservative_link_round11.md` — the conservative-link sensitivity scenarios (S6 contested-link removal, S7 plus EL020 downgrade, S8 plus MP012 exclusion) and the Task-1 AC1 audit, computed from released files only.
+
+All of these are reproducible from the released v2.4.8 files plus the scoring workbook; they ship with the next release tag. The original v2.4.8 coding remains frozen — the sensitivity scenarios are alternative reporting lenses, not corrections.
+
 There are two citation targets, and they intentionally use different tags:
 
 - **The original five case texts** — cite `v0.2.0`. Those five files have not changed since that release, and their Evidence Register IDs are stable.
