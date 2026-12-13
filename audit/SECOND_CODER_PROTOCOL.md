@@ -51,12 +51,20 @@ Results will be reported in the revised manuscript §3.4.
 
 ## Follow-Up Addendum: Symmetric Blind Claim-to-Tag Check (40 Fresh Pairs)
 
-Because Task 1 used an endorsement design (38 active author-linked pairs plus 2 corrected pairs), it tested only the deletion direction and left the addition direction (unlinked false negatives) untested. To close this gap without modifying frozen v2.4.8 coding, a follow-up **dimension-stratified symmetric blind sample** (`audit/second_coder_symmetric_sample.json`, fixed seed `20261213`, zero overlap with Task 1) was drawn proportionally to the 181 active non-NA units (3 pairs per arm per 27-unit dimension, 2 per arm for 19-unit pricing): 20 fresh active author-linked pairs (from the 205 remaining linked pairs) and 20 within-entity unlinked pairs (from 3,486 eligible non-links across 20 entities), randomly shuffled without disclosing the arm balance.
+Because Task 1 used an endorsement design (38 active author-linked pairs plus 2 corrected pairs), it tested only link deletion and left the addition direction (unlinked false negatives) untested. To close this gap without modifying frozen v2.4.8 coding, a follow-up **dimension-stratified symmetric blind sample** (`audit/second_coder_symmetric_sample.json`, reproducible via `python analysis/reproduce_symmetric_blind.py`) was constructed from the frozen v2.4.8 repository files as follows:
 
-An independent doctoral-level coder (engineering and management training), blind to the author's links, evidence tiers and arm balance, judged all 40 pairs under the identical Task 1 literal single-claim rule. Executed results (`analysis/second_coder_symmetric_scoring.xlsx`):
-
-- **Overall raw agreement:** 28 / 40 (**70.0%**)
-- **Gwet's AC1 (`q = 2`):** **0.450** (`p_e = 0.455`; Cohen's kappa = 0.400)
-- **Linked arm (deletion direction):** 8 / 20 endorsed (40.0%), 12 / 20 rejected (60.0%)
-- **Unlinked arm (addition / false-negative direction):** 20 / 20 confirmed non-links (**100.0%**), **0 / 20** added (0.0%)
-- **Sensitivity impact:** 11 of the 12 newly rejected links sit on P or H units; the sole broad-Verified rejection (`EL020` on `essilorluxottica-meta / pricing`) is already downgraded in S7–S9, leaving all strict Verified counts across S6–S9 unchanged.
+1. **Sampling universe (all 27 entities, 181 active non-NA units):**
+   - Total active v2.4.8 linked claim–tag pairs in `audit/coverage_audit.csv`: **243**. Excluding the **38** active pairs already audited in Task 1 (`audit/second_coder_sample.json`, which also holds 2 removed Explorium links) yields **205** remaining active linked pairs.
+   - Total eligible within-entity non-links across **all 27 entities** (181 active non-NA units): **3,486** pairs (using each entity's own claims in `cases/*.md`, respecting the `Entity` column in the paired `cases/explorium-base44.md` register, excluding the Wix-group-only claim `XB010`, and excluding all 40 Task 1 pairs). Every entity contributes eligible non-links (range: 26–513 per entity).
+2. **Stratified draw (`seed = 20261213`) and blinding:**
+   - Allocated proportionally by largest remainder to the 181 active units: 3 pairs per arm for each of the six 27-unit dimensions (`ai_position`, `business_model`, `human_relationship`, `customer_type`, `deliverable`, `economic_value_capture_mechanism`) and 2 pairs per arm for 19-unit `pricing`, yielding **20 linked + 20 unlinked = 40 pairs** with **0 overlap** against Task 1, spanning **20 of the 27 entities** (15 in the linked arm, 13 in the unlinked arm).
+   - For the unlinked arm, the required number of active units per dimension was drawn uniformly without replacement (equal unit weight matching the manuscript's entity-level analysis), then one eligible within-entity unlinked claim was drawn uniformly at random per chosen unit.
+   - All 40 rows were randomly shuffled under the same seed into a blind workbook containing only entity, dimension, tag, bilingual `TAXONOMY.md` definitions, verbatim claim text and source descriptions, with **zero author stance, zero V/P/H codes, zero evidence types, and no disclosure of the 20/20 arm balance**.
+3. **Procedural independence:**
+   - The second coder is a doctoral-level non-coauthor who had no involvement in compiling the casebook or designing the audit, received only the frozen blind workbook and the identical Task 1 literal single-claim rule, and had no discussion of any case with the author before returning completed judgments.
+4. **Executed results (`analysis/second_coder_symmetric_scoring.xlsx`, verified via `analysis/reproduce_symmetric_blind.py`):**
+   - **Overall raw agreement:** 28 / 40 (**70.0%**)
+   - **Gwet's AC1 (`q = 2`):** **0.450** (`p_e = 0.455`; Cohen's kappa = 0.400)
+   - **Linked arm (deletion direction):** 8 / 20 endorsed (40.0%), 12 / 20 rejected (60.0%)
+   - **Unlinked arm (addition / false-negative direction):** 20 / 20 confirmed non-links (**100.0%**), **0 / 20** added (0.0%)
+   - **Sensitivity impact and `EL020` convergence:** 11 of the 12 newly rejected links sit on P or H units. The sole broad-Verified rejection is `EL020` on `essilorluxottica-meta / pricing` (Class B; rejected on the link-level ground that the claim states launch prices rather than a transaction-based pricing rule). That link-level rejection is independent of S7's evidence-type downgrade of `EL020` (single-media pricing source, `Verified` → `Verified as reported`), yet both grounds converge on the same unit-level outcome: removing broad Verified support on that Class B unit (lowering S6 broad coverage by one unit to 27 of 189 if applied before S7) while leaving S7–S9 broad counts and all S6–S9 strict counts unchanged.
